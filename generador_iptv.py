@@ -215,6 +215,95 @@ def procesar_contenido():
     print(f"  -> {ruta_series}")
     print(f"  -> {ruta_completo}")
 
+SUPABASE_URL = "https://iqebalrrvjmbtemlrigt.supabase.co"
+SUPABASE_KEY = "sb_publishable_5F3Ibkd28C_LtIGzcB3gAA__c4On729"
+
+def procesar_desde_supabase():
+    print("\n--- 🌐 EXTRAYENDO PELÍCULAS Y SERIES DIRECTO DE SUPABASE (PELISPLUS STUDIO) ---")
+    headers = {
+        "apikey": SUPABASE_KEY,
+        "Authorization": f"Bearer {SUPABASE_KEY}",
+        "Accept": "application/json"
+    }
+    
+    # 1. Obtener Películas de Supabase
+    url_p = f"{SUPABASE_URL}/rest/v1/peliculas?select=id,titulo,anio,poster_url,generos,tmdb_id,pelicula_servidores(servidor,url,idioma)&order=created_at.desc&limit=1000"
+    req_p = urllib.request.Request(url_p, headers=headers)
+    lineas_peliculas = ["#EXTM3U\n"]
+
+    try:
+        with urllib.request.urlopen(req_p, timeout=15) as resp:
+            pelis = json.loads(resp.read().decode("utf-8"))
+            print(f"[+] {len(pelis)} películas encontradas en Supabase.")
+            for p in pelis:
+                titulo = p.get("titulo", "")
+                anio = p.get("anio", "")
+                poster = p.get("poster_url") or "https://i.imgur.com/8QO9y9q.png"
+                tmdb_id = p.get("tmdb_id") or p.get("id")
+                generos = p.get("generos") or ["Películas"]
+                genero = generos[0] if isinstance(generos, list) and generos else "Películas"
+                
+                servidores = p.get("pelicula_servidores", [])
+                if servidores:
+                    url_stream = servidores[0].get("url", "")
+                    lineas_peliculas.append(
+                        f'#EXTINF:-1 tvg-id="tmdb_{tmdb_id}" tvg-name="{titulo}" tvg-logo="{poster}" group-title="{genero}",{titulo} ({anio})\n{url_stream}\n'
+                    )
+    except Exception as e:
+        print(f"[!] Error al descargar películas de Supabase: {e}")
+
+    # 2. Obtener Series de Supabase
+    url_s = f"{SUPABASE_URL}/rest/v1/series?select=id,titulo,anio,poster_url,generos,tmdb_id,temporadas(numero,episodios(numero,titulo,episodio_servidores(servidor,url,idioma)))&limit=500"
+    req_s = urllib.request.Request(url_s, headers=headers)
+    lineas_series = ["#EXTM3U\n"]
+
+    try:
+        with urllib.request.urlopen(req_s, timeout=15) as resp:
+            series = json.loads(resp.read().decode("utf-8"))
+            print(f"[+] {len(series)} series encontradas en Supabase.")
+            for s in series:
+                titulo_serie = s.get("titulo", "")
+                poster_serie = s.get("poster_url") or "https://i.imgur.com/8QO9y9q.png"
+                temporadas = s.get("temporadas", [])
+                for t in temporadas:
+                    num_temp = t.get("numero", 1)
+                    episodios = t.get("episodios", [])
+                    for ep in episodios:
+                        num_ep = ep.get("numero", 1)
+                        ep_titulo = ep.get("titulo") or f"Episodio {num_ep}"
+                        servidores_ep = ep.get("episodio_servidores", [])
+                        if servidores_ep:
+                            url_ep = servidores_ep[0].get("url", "")
+                            tag_name = f"{titulo_serie} S{num_temp:02d}E{num_ep:02d}"
+                            display_title = f"{tag_name} - {ep_titulo}"
+                            group_title = f"{titulo_serie} (T{num_temp})"
+                            lineas_series.append(
+                                f'#EXTINF:-1 tvg-name="{tag_name}" tvg-logo="{poster_serie}" group-title="{group_title}",{display_title}\n{url_ep}\n'
+                            )
+    except Exception as e:
+        print(f"[!] Error al descargar series de Supabase: {e}")
+
+    # Guardar archivos M3U
+    directorio_actual = os.path.dirname(os.path.abspath(__file__))
+    ruta_pelis = os.path.join(directorio_actual, "peliculas.m3u")
+    ruta_series = os.path.join(directorio_actual, "series.m3u")
+    ruta_completo = os.path.join(directorio_actual, "iptv_completo.m3u")
+
+    with open(ruta_pelis, "w", encoding="utf-8") as f:
+        f.writelines(lineas_peliculas)
+
+    with open(ruta_series, "w", encoding="utf-8") as f:
+        f.writelines(lineas_series)
+
+    with open(ruta_completo, "w", encoding="utf-8") as f:
+        f.writelines(lineas_peliculas)
+        f.write("\n# ==================== SERIES ====================\n\n")
+        f.writelines(lineas_series[1:])
+
+    print("\n[+] ¡Listas M3U actualizadas con todos los datos de Supabase!")
+    print(f"  -> Películas: {len(lineas_peliculas) - 1} enlaces")
+    print(f"  -> Series: {len(lineas_series) - 1} episodios")
+
 def subir_a_github():
     print("\n--- 🚀 SUBIENDO CAMBIOS A GITHUB (flashanaaya18/iptv-pelis) ---")
     directorio = os.path.dirname(os.path.abspath(__file__))
@@ -238,6 +327,9 @@ def subir_a_github():
             print(f"  [!] Falló al ejecutar {cmd}: {e}")
 
 if __name__ == "__main__":
-    procesar_contenido()
+    if "--from-supabase" in sys.argv or "-s" in sys.argv:
+        procesar_desde_supabase()
+    else:
+        procesar_contenido()
     if "--push" in sys.argv or "-p" in sys.argv:
         subir_a_github()

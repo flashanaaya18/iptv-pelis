@@ -1,5 +1,907 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Deadpool y Wolverine" group-title="Películas",Deadpool y Wolverine
-https://ejemplo.com/deadpool_wolverine.m3u8
-#EXTINF:-1 tvg-name="Avatar: El Camino del Agua" group-title="Películas",Avatar: El Camino del Agua
-https://ejemplo.com/avatar_2.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795764010038" tvg-name="El mundo oculto de Sabrina" tvg-logo="https://image.tmdb.org/t/p/w500/frwsOLHKzfCaenY9QtYXpsOBZzX.jpg" group-title="Película",El mundo oculto de Sabrina (2018)
+https://morencius.com/stream/tNCWNjOJWQU1GV37v2Vy5Q/hjkrhuihghfvu/1795807344/12196565/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795762355359" tvg-name="Oscar Shaw" tvg-logo="https://image.tmdb.org/t/p/w500/tsE3nySukwrfUjouz8vzvKTcXNC.jpg" group-title="Película",Oscar Shaw (2026)
+https://morencius.com/stream/5iZqXNZxDZT_k96D1I9gXQ/hjkrhuihghfvu/1795805571/44094886/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795757120995" tvg-name="Avatar: Fuego y ceniza" tvg-logo="https://image.tmdb.org/t/p/w500/coJkkPBDeBsYecxoqMnZm8TKlBL.jpg" group-title="Película",Avatar: Fuego y ceniza (2025)
+https://morencius.com/stream/uuGi2kftGxDef6oUNt1zrA/hjkrhuihghfvu/1795802344/39459390/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795736264003" tvg-name="Jurassic World: Renace" tvg-logo="https://image.tmdb.org/t/p/w500/v49ceVcpW4Vj0tveTWlzrRdsFf4.jpg" group-title="Película",Jurassic World: Renace (2025)
+https://morencius.com/stream/jtDTz509JuE1XkbkUmsNvQ/hjkrhuihghfvu/1795803405/30071676/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795736247083" tvg-name="F1 la película" tvg-logo="https://image.tmdb.org/t/p/w500/yKIG63pXN89EfbTA7yKpwxAU1rf.jpg" group-title="Película",F1 la película (2025)
+https://morencius.com/stream/kZD4reYqpApOErkMhmiUrQ/hjkrhuihghfvu/1795779441/30748982/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795736203971" tvg-name="La Guerra de los Mundos: El Ataque" tvg-logo="https://image.tmdb.org/t/p/w500/h0xF7q5k07BRVJz9Z3A8dGdbpLR.jpg" group-title="Película",La Guerra de los Mundos: El Ataque (2023)
+https://morencius.com/stream/tJEzulREXEveei-mUp3PZQ/hjkrhuihghfvu/1795779398/34127870/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795736151700" tvg-name="La guerra de los mundos" tvg-logo="https://image.tmdb.org/t/p/w500/fjgSlNGECNgVeMJaOdDAXmGh7ZM.jpg" group-title="Película",La guerra de los mundos (2025)
+https://morencius.com/stream/hRsZcVYOmsNJ_csiDuvZSQ/hjkrhuihghfvu/1795804525/29704991/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795732634149" tvg-name="No nos rendimos" tvg-logo="https://image.tmdb.org/t/p/w500/6cHYHIv2tcUAZsyzUi5Hcwa1IAB.jpg" group-title="Película",No nos rendimos (2026)
+https://morencius.com/embed/uuhr2ane77xc
+#EXTINF:-1 tvg-id="tmdb_pel_1795732301005" tvg-name="Baby Boy, Baby Girl" tvg-logo="https://image.tmdb.org/t/p/w500/wbvEE0KghOVBzjy6F3rg5wWuJW2.jpg" group-title="Película",Baby Boy, Baby Girl (2023)
+https://morencius.com/stream/oqLxdfHdn8b7EI9wP5zMLQ/hjkrhuihghfvu/1795775494/37088661/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795731433182" tvg-name="El Abogado de Dios" tvg-logo="https://image.tmdb.org/t/p/w500/lJWLUmRct5ypp2l38s42mB2a0f7.jpg" group-title="Película",El Abogado de Dios (2026)
+https://morencius.com/stream/U1wEhxdoM7dSZNrmyTg4tg/hjkrhuihghfvu/1795774627/44056356/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795730652195" tvg-name="Resident Evil: Noche cero" tvg-logo="https://image.tmdb.org/t/p/w500/ntmaNFJ7O60n45E1E6HZlXeSV5e.jpg" group-title="Película",Resident Evil: Noche cero (2026)
+https://morencius.com/stream/ounO0kHGUVEljeeM82zRuw/hjkrhuihghfvu/1795773845/43883890/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795730379310" tvg-name="Los Juegos del Hambre: Amanecer en la cosecha" tvg-logo="https://image.tmdb.org/t/p/w500/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg" group-title="Película",Los Juegos del Hambre: Amanecer en la cosecha (2026)
+https://morencius.com/stream/9Dz7st5hFT0r7ORZuVgGQQ/hjkrhuihghfvu/1795773569/44025811/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795729132559" tvg-name="Los elegidos" tvg-logo="https://image.tmdb.org/t/p/w500/8HxCkZUk93WqP1J2naEewnjoRmN.jpg" group-title="Película",Los elegidos (2019)
+https://O5czhGNoHwluyZCb.acek-cdn.com/hls2/01/08723/9pv9poilugph_n/master.m3u8?t=IurtjL2Ruw26twlWrLSR9YPAt_zrKCnRNZjEciqFjFE&s=1795729122&e=129600&f=43615612&srv=N9AMlcuPtQ8N&i=0.4&sp=500&p1=N9AMlcuPtQ8N&p2=N9AMlcuPtQ8N&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1795728275683" tvg-name="Sacrificio: Los elegidos" tvg-logo="https://image.tmdb.org/t/p/w500/yTBEtVlCGxZc61JLv82tWNTgewi.jpg" group-title="Película",Sacrificio: Los elegidos (2026)
+https://morencius.com/embed/9pv9poilugph
+#EXTINF:-1 tvg-id="tmdb_1631807" tvg-name="Una Mujer sin Pasado" tvg-logo="https://image.tmdb.org/t/p/w500/bf9ojBGbivquotOyAE2y669rYVO.jpg" group-title="Películas",Una Mujer sin Pasado (2026)
+https://morencius.com/stream/IRi_A_KEvSNeDIFd6YWawA/hjkrhuihghfvu/1795765618/42835739/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_1739202" tvg-name="Al descubierto: Raygun, la breakdancer viral" tvg-logo="https://image.tmdb.org/t/p/w500/3pnlJjsGtrUp3cPEOLzkR0sPQAK.jpg" group-title="Películas",Al descubierto: Raygun, la breakdancer viral (2026)
+https://morencius.com/stream/AB28-4Cw_ZloTVhNwle8gA/hjkrhuihghfvu/1795765520/42893395/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_1742458" tvg-name="Confinement" tvg-logo="https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg" group-title="Películas",Confinement (2026)
+https://m5QqjwpATPzb.acek-cdn.com/hls2/01/08577/ehzwoafyfyde_o/master.m3u8?t=JUkQjC6rCCcBS-XXhjs2fW1aaS2ZyeimLf_3N2sU1xc&s=1795722193&e=129600&f=42885400&srv=EBdeTYQ0wnXYxiZu&i=0.4&sp=500&p1=EBdeTYQ0wnXYxiZu&p2=EBdeTYQ0wnXYxiZu&asn=13999
+#EXTINF:-1 tvg-id="tmdb_1752159" tvg-name="Turning Point: Generation 9/11" tvg-logo="https://image.tmdb.org/t/p/w500/peEW3aQtOacOqGOB88LkDT6QGvQ.jpg" group-title="Películas",Turning Point: Generation 9/11 (2026)
+https://morencius.com/stream/T4zaqDttn4bWzDe_ewU0qQ/hjkrhuihghfvu/1795765272/42878929/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_1791730" tvg-name="Primetime Preacher$" tvg-logo="https://image.tmdb.org/t/p/w500/pnMVyfJevpBCpElzKglYb8pD3hf.jpg" group-title="Películas",Primetime Preacher$ (2026)
+https://h85MclLE5sxF9yF.acek-cdn.com/hls2/01/08810/943yuwfb1uhr_n/master.m3u8?t=siycQDhR5f8AnT28JkBHSDQkqRfIoUA8Hco5U3Vo1nI&s=1795721789&e=129600&f=44050569&srv=KurDwBvf3IESNvT&i=0.4&sp=500&p1=KurDwBvf3IESNvT&p2=KurDwBvf3IESNvT&asn=13999
+#EXTINF:-1 tvg-id="tmdb_1351772" tvg-name="Bight" tvg-logo="https://image.tmdb.org/t/p/w500/y1koE0HE4PpI3wEWp0zrOXsEH4J.jpg" group-title="Películas",Bight (2026)
+https://2zo6SB3mYz7fApC.acek-cdn.com/hls2/01/08819/sl8ir6ts5w4x_n/master.m3u8?t=iErkK-GsQCeBIqI-2OZWe9ztYxKhYahbekEh9n6UkwE&s=1795719979&e=129600&f=44097058&srv=GqsnLVZopSCc&i=0.4&sp=500&p1=GqsnLVZopSCc&p2=GqsnLVZopSCc&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1795716535721" tvg-name="Loco México Mágico" tvg-logo="https://image.tmdb.org/t/p/w500/eCUYoQP0tB5mfwVUT3NidnoQCI3.jpg" group-title="Película",Loco México Mágico (2026)
+https://yXqC9C2Vqj7VEPBl.acek-cdn.com/hls2/01/08818/er9ez14eqcsr_n/master.m3u8?t=r3Y_XOU-Wt9l_u4iO2puIHfGtcZwdSjSisF0wXQ4C74&s=1795716528&e=129600&f=44094885&srv=IhRtNEyo46AU6BsV&i=0.4&sp=500&p1=IhRtNEyo46AU6BsV&p2=IhRtNEyo46AU6BsV&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1795716515257" tvg-name="Rivales en la nieve" tvg-logo="https://image.tmdb.org/t/p/w500/1oljTBjhbuIzd6UDRAhVpvbxxnY.jpg" group-title="Película",Rivales en la nieve (2026)
+https://O5czhGNoHwluyZCb.acek-cdn.com/hls2/01/08818/z33pxtvpmk0t_n/master.m3u8?t=ODAodZ8Apuk2GafKIcIY22eT2MRCPD-xdrFLnMub_EU&s=1795716507&e=129600&f=44094891&srv=QuzDGIUOroqdH83C&i=0.4&sp=500&p1=QuzDGIUOroqdH83C&p2=QuzDGIUOroqdH83C&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1795716492368" tvg-name="El poder de la red" tvg-logo="https://image.tmdb.org/t/p/w500/dAkcOJcxOn7Drw1gtbI48XbPT8s.jpg" group-title="Película",El poder de la red (2026)
+https://h85MclLE5sxF9yF.acek-cdn.com/hls2/01/08818/dsegeyyy10sv_n/master.m3u8?t=BY1tQnpUzYh4EWsG3i84ojVnP02Pse0WlP55V_SuaIM&s=1795716482&e=129600&f=44094875&srv=KurDwBvf3IESNvT&i=0.4&sp=500&p1=KurDwBvf3IESNvT&p2=KurDwBvf3IESNvT&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1795716466591" tvg-name="The Mosquito Bowl" tvg-logo="https://image.tmdb.org/t/p/w500/yWhMnr8pkhgZ1rGlj4z2dxLbS99.jpg" group-title="Película",The Mosquito Bowl (2026)
+https://ESrZaEKj9iFIuE8.dramiyos-cdn.com/hls2/01/08818/ddi9vnn6nhw0_n/master.m3u8?t=qiaNILpWAofDu53Kj-CFp3-d5-aos7pHhFbOuNHztdA&s=1795716460&e=129600&f=44094928&srv=yBYPq7qTAXaZkdT2&i=0.4&sp=500&p1=yBYPq7qTAXaZkdT2&p2=yBYPq7qTAXaZkdT2&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1795716444433" tvg-name="El último gran golpe" tvg-logo="https://image.tmdb.org/t/p/w500/r0ZuhQn3v1INDUavdAPY7tPWR96.jpg" group-title="Película",El último gran golpe (2026)
+https://HI3THh5OxxWw.acek-cdn.com/hls2/01/08818/wrcqdxp35jq1_n/master.m3u8?t=fxL_5y0-QSoa3RAUa3i2obFsjyrdqyMElDJ2pk3Oivo&s=1795716438&e=129600&f=44094888&srv=KurDwBvf3IESNvT&i=0.4&sp=500&p1=KurDwBvf3IESNvT&p2=KurDwBvf3IESNvT&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1795716422662" tvg-name="Oscar Shaw" tvg-logo="https://image.tmdb.org/t/p/w500/tsE3nySukwrfUjouz8vzvKTcXNC.jpg" group-title="Película",Oscar Shaw (2026)
+https://h85MclLE5sxF9yF.acek-cdn.com/hls2/01/08818/a0zuqcdwkv1d_n/master.m3u8?t=vSQc04orm1MHcTBMiq6opKDcQDipqrdxv4Lru6iJgzg&s=1795716416&e=129600&f=44094886&srv=GqsnLVZopSCc&i=0.4&sp=500&p1=GqsnLVZopSCc&p2=GqsnLVZopSCc&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1795716400165" tvg-name="2073" tvg-logo="https://image.tmdb.org/t/p/w500/l67ir3kU53FYd6Vjwhqrkih1H1P.jpg" group-title="Película",2073 (2024)
+https://HGc0USwxhNN8.acek-cdn.com/hls2/01/08818/1tg34pksia8n_n/master.m3u8?t=NcMFoLPA1K9jdjleADtyXHf5xEh2Fp6KB1OvpeGRWtw&s=1795716393&e=129600&f=44094884&srv=IhRtNEyo46AU6BsV&i=0.4&sp=500&p1=IhRtNEyo46AU6BsV&p2=IhRtNEyo46AU6BsV&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1795676033648" tvg-name="Mi villano favorito" tvg-logo="https://image.tmdb.org/t/p/w500/opIScoQb0ODZzatdwC9xcsjeXmz.jpg" group-title="Película",Mi villano favorito (2010)
+https://morencius.com/stream/4_MYOTAVG80C3FZKaiATAA/hjkrhuihghfvu/1795719228/26835278/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795676016807" tvg-name="¿... Y dónde están las rubias?" tvg-logo="https://image.tmdb.org/t/p/w500/9oXAJaR58sukn59HmFZzDCy79E5.jpg" group-title="Película",¿... Y dónde están las rubias? (2004)
+https://morencius.com/stream/7O_SE_tOdzjhcVzTvpnGJA/hjkrhuihghfvu/1795719210/25896925/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795675982382" tvg-name="Batman: Ataque a Arkham" tvg-logo="https://image.tmdb.org/t/p/w500/6eCyJHdj6XiW0PVyj7WWPlgmQ9H.jpg" group-title="Película",Batman: Ataque a Arkham (2014)
+https://morencius.com/stream/e9KY_ue6SvvBiQvOzI1HEQ/hjkrhuihghfvu/1795719176/26665375/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795675955061" tvg-name="Batman contra Robin" tvg-logo="https://image.tmdb.org/t/p/w500/aGjDRWVQEZzJ7ZmGXmTEnVSf6YL.jpg" group-title="Película",Batman contra Robin (2015)
+https://morencius.com/stream/FI22-2MEAySAPHDSBp_UCw/hjkrhuihghfvu/1795719150/26126550/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795675925313" tvg-name="Batman: El caballero de la noche" tvg-logo="https://image.tmdb.org/t/p/w500/vLFCrzI3V4kbze877tP1H7TqppL.jpg" group-title="Película",Batman: El caballero de la noche (2008)
+https://morencius.com/stream/HgA1Y2COidLOI_rX_NT6iw/hjkrhuihghfvu/1795719118/26045001/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795643382695" tvg-name="Henry Danger, La Película" tvg-logo="https://image.tmdb.org/t/p/w500/dTHEq2PIRAIq4COayxraiGiaajX.jpg" group-title="Película",Henry Danger, La Película (2025)
+https://morencius.com/stream/41Uy-Qi8FKga81vJaSaP-w/hjkrhuihghfvu/1795686576/19595707/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795642175274" tvg-name="Una película de Minecraft" tvg-logo="https://image.tmdb.org/t/p/w500/rZYYmjgyF5UP1AVsvhzzDOFLCwG.jpg" group-title="Película",Una película de Minecraft (2025)
+https://morencius.com/stream/AQwXAUUjZGMea-YWJAN_Aw/hjkrhuihghfvu/1795685364/21647558/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795642127514" tvg-name="Super Agente Cody Banks 2: Destino Londres" tvg-logo="https://image.tmdb.org/t/p/w500/coilU4upFqm82U2yQqDFsmPgbKj.jpg" group-title="Película",Super Agente Cody Banks 2: Destino Londres (2004)
+https://morencius.com/stream/r4oXN7Bhf-aFQy2y6kRfMg/hjkrhuihghfvu/1795685321/25819061/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795642066025" tvg-name="Los viajes de Gulliver (Gulliver&#39;s Travels)" tvg-logo="https://image.tmdb.org/t/p/w500/qty5QXxTyXWI4Rmn9m9348c8HSz.jpg" group-title="Película",Los viajes de Gulliver (Gulliver&#39;s Travels) (2010)
+https://morencius.com/embed/fe2ukhxon2bv
+#EXTINF:-1 tvg-id="tmdb_pel_1795641977214" tvg-name="Pinocho: Sin cuerdas" tvg-logo="https://image.tmdb.org/t/p/w500/7NpaoOzGDRKJ53znEucFpF2IszT.jpg" group-title="Película",Pinocho: Sin cuerdas (2026)
+https://morencius.com/stream/mR_iHSptc2-XzI2AVncewA/hjkrhuihghfvu/1795685169/40881202/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795641955629" tvg-name="Socias por accidente" tvg-logo="https://image.tmdb.org/t/p/w500/j0CIVzeR7hRAPBPGR54qDZoOQpp.jpg" group-title="Película",Socias por accidente (2026)
+https://morencius.com/stream/S1WwJSODMligSAtc5bLIIg/hjkrhuihghfvu/1795685150/40881054/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795641925628" tvg-name="Minions & Monstruos" tvg-logo="https://image.tmdb.org/t/p/w500/uNtBRRLNsCiCcqccv3CMWPx5Xz.jpg" group-title="Película",Minions & Monstruos (2026)
+https://morencius.com/stream/OikSGqvBop6dD5xGuJYdmQ/hjkrhuihghfvu/1795685120/42603369/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795641892700" tvg-name="La isla olvidada" tvg-logo="https://image.tmdb.org/t/p/w500/clw1EmN6OA0AtogU6iFCwBZSCp1.jpg" group-title="Película",La isla olvidada (2026)
+https://morencius.com/stream/vRFtDEe6jLSoAloppdQOMA/hjkrhuihghfvu/1795685087/43786233/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795640643120" tvg-name="Ouija" tvg-logo="https://image.tmdb.org/t/p/w500/gwjHlGjK2xXKpjd65BWyAMwzTWC.jpg" group-title="Película",Ouija (2014)
+https://morencius.com/stream/UlQ7ki5tJeeRwPW6WXQw3g/hjkrhuihghfvu/1795683835/26045384/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795640576669" tvg-name="Háblame" tvg-logo="https://image.tmdb.org/t/p/w500/tukqsGK9a0ScPP1UaPUEkNf9Cqx.jpg" group-title="Película",Háblame (2023)
+https://morencius.com/stream/B9qJVVAWYpYlaMwNyDXvgA/hjkrhuihghfvu/1795683695/34791000/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795587181314" tvg-name="Los invasores" tvg-logo="https://image.tmdb.org/t/p/w500/xhBPesN5le704O0Cg8WUXutLRe2.jpg" group-title="Película",Los invasores (2017)
+https://morencius.com/stream/s85Qo1YgmaTM5KVeQ94SgA/hjkrhuihghfvu/1795630377/34932889/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795587142481" tvg-name="Los Simpson en Plusniversario" tvg-logo="https://image.tmdb.org/t/p/w500/y48Hg3jyL0TljAlRdSa0AX2PbcQ.jpg" group-title="Película",Los Simpson en Plusniversario (2021)
+https://morencius.com/stream/ft6yXUJ0NUK1GdcrPa-huA/hjkrhuihghfvu/1795630339/36350269/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795586976342" tvg-name="CATO" tvg-logo="https://image.tmdb.org/t/p/w500/lTCsGvAjqBbqp7T5ziK28SeDfVT.jpg" group-title="Película",CATO (2021)
+https://morencius.com/stream/MXTmIgLAZeNIfEX7tKFTEQ/hjkrhuihghfvu/1795630171/38414513/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795586815645" tvg-name="Terror en la parada de camiones" tvg-logo="https://image.tmdb.org/t/p/w500/eSOkqebUL4mZWS6hyxFZaDGen1R.jpg" group-title="Película",Terror en la parada de camiones (2023)
+https://morencius.com/stream/UnxBm2HK9YZqpSUfVfSMhw/hjkrhuihghfvu/1795630012/31084050/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795586785096" tvg-name="Hart: Duro de entrenar" tvg-logo="https://image.tmdb.org/t/p/w500/lXkS6kSA0W3c0zVr3QrCBseaNgc.jpg" group-title="Película",Hart: Duro de entrenar (2023)
+https://morencius.com/stream/nzxZ8GQRunqu5S-w-NabFw/hjkrhuihghfvu/1795629981/32539691/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795585061193" tvg-name="LEGO Star Wars: The Mandalorian" tvg-logo="https://image.tmdb.org/t/p/w500/6sUsn029xHGQxO8VAJXfYcHmKB7.jpg" group-title="Película",LEGO Star Wars: The Mandalorian (2026)
+https://morencius.com/stream/mcjtETB8JofMR4Ypl1_O3Q/hjkrhuihghfvu/1795628250/42895442/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795573237386" tvg-name="Él te ve mientras duermes" tvg-logo="https://image.tmdb.org/t/p/w500/j97JGPvmhn6jeKAPwjxOQ4iOKmZ.jpg" group-title="Película",Él te ve mientras duermes (2024)
+https://morencius.com/stream/A_h8J4ebtibwyVT2S6QvsQ/hjkrhuihghfvu/1795616414/40109503/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_pel_1795561517759" tvg-name="Spider-Man: Sin camino a casa" tvg-logo="https://image.tmdb.org/t/p/w500/9OGkKMnYgSc0TzSIErcOOiKllrK.jpg" group-title="Película",Spider-Man: Sin camino a casa (2021)
+https://2zo6SB3mYz7fApC.acek-cdn.com/hls2/01/06368/zfwtn1qym2oi_,l,n,.urlset/master.m3u8?t=phkoTL2NAo4G6UKBCbSYbTAxWEyy-AyENNU_SlgtyMM&s=1795561511&e=129600&f=31840877&srv=ocmb8ssa8kyo&i=0.4&sp=500&p1=ocmb8ssa8kyo&p2=ocmb8ssa8kyo&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1795561166164" tvg-name="Deadpool & Wolverine" tvg-logo="https://image.tmdb.org/t/p/w500/6aY3OzCIdxoBMYdiH5s17rWFFFA.jpg" group-title="Película",Deadpool & Wolverine (2024)
+https://h85MclLE5sxF9yF.acek-cdn.com/hls2/01/02341/gaakactfipl6_,l,n,.urlset/master.m3u8?t=NUBXzIWdZV48ez8ZJpyk4VOZ4JdRo1n9--lNpOQqQjE&s=1795561160&e=129600&f=11709176&srv=gK157cSXFOMYx&i=0.4&sp=500&p1=gK157cSXFOMYx&p2=gK157cSXFOMYx&asn=13999
+#EXTINF:-1 tvg-id="tmdb_991833" tvg-name="La Cuadrilla Cat, un evento exclusivo de Paw Patrol" tvg-logo="https://image.tmdb.org/t/p/w500/dISGpQk5AdAbijIFoU9W90teMkU.jpg" group-title="Películas",La Cuadrilla Cat, un evento exclusivo de Paw Patrol (2022)
+https://morencius.com/stream/l-Q8-r9SDSfwmTooUquUUQ/hjkrhuihghfvu/1795598590/12512927/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_1015602" tvg-name="Bienvenidos al Club" tvg-logo="https://image.tmdb.org/t/p/w500/sj3PGomvhxTpBdbnTwenKd8SSUO.jpg" group-title="Películas",Bienvenidos al Club (2022)
+https://morencius.com/stream/RUrwa9PBPKh6Z_-Edp4kCA/hjkrhuihghfvu/1795598158/36350271/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_1011566" tvg-name="Depredadores virtuales" tvg-logo="https://image.tmdb.org/t/p/w500/x8d9XCnYe6EudEjyx5Asc1dpgJl.jpg" group-title="Películas",Depredadores virtuales (2022)
+https://i60k6cbfsa8z.premilkyway.com/hls2/01/11788/k76yfn2mwwbf_,l,n,h,.urlset/master.m3u8?t=X_7NQxFnMHmOXDADAg86b0yty3C-_bFEHka-gWrxqTs&s=1795510124&e=129600&f=58944778&srv=R7khaR4Jtgqr&i=0.4&sp=500&p1=R7khaR4Jtgqr&p2=R7khaR4Jtgqr&asn=13999
+#EXTINF:-1 tvg-id="tmdb_453395" tvg-name="Doctor Strange en el multiverso de la locura" tvg-logo="https://image.tmdb.org/t/p/w500/PnF6nvTRGLWOiLpUYnJSYGOZHx.jpg" group-title="Películas",Doctor Strange en el multiverso de la locura (2022)
+https://embedwish.com/stream/-KkTZ-RZGoncL767K2qlZA/kjhhiuahiuhgihdf/1795553525/61111127/master.m3u8
+#EXTINF:-1 tvg-id="tmdb_990593" tvg-name="Thor dios del trueno" tvg-logo="https://image.tmdb.org/t/p/w500/1QNmhk80atO4Bp2AojyGj9WIcby.jpg" group-title="Películas",Thor dios del trueno (2022)
+https://dD2STLiWT0bC.dramiyos-cdn.com/hls2/01/07285/4t9frhj5iuue_,l,n,.urlset/master.m3u8?t=Lqt76nqMwgockt7PDVwHxfLzK3vIQXa38eYLhmb85u4&s=1795507894&e=129600&f=36429160&srv=ooaspwn8m2mgrobx&i=0.4&sp=500&p1=ooaspwn8m2mgrobx&p2=ooaspwn8m2mgrobx&asn=13999
+#EXTINF:-1 tvg-id="tmdb_931405" tvg-name="¡Corre, Tiger, corre!" tvg-logo="https://image.tmdb.org/t/p/w500/ilRnmU5JOWnpg8qR6EbI11yiEKR.jpg" group-title="Películas",¡Corre, Tiger, corre! (2022)
+https://pfabiWMFmEza.dramiyos-cdn.com/hls2/01/07285/0a395vo9gcl5_,l,n,h,.urlset/master.m3u8?t=t_kgPTraYa_R0Z8pTZ7UQEpaNehPC-ge7euuRkQS7m0&s=1795507237&e=129600&f=36429156&srv=saxUmh9ijq3T&i=0.4&sp=500&p1=saxUmh9ijq3T&p2=saxUmh9ijq3T&asn=13999
+#EXTINF:-1 tvg-id="tmdb_1153470" tvg-name="La última chispa de esperanza" tvg-logo="https://image.tmdb.org/t/p/w500/audJM8LV4rJDD0Z7mvAGMS9KciG.jpg" group-title="Películas",La última chispa de esperanza (2023)
+https://dD2STLiWT0bC.dramiyos-cdn.com/hls2/01/07498/grjftrs6um5i_,l,n,.urlset/master.m3u8?t=ZJfL2BkisOGt8qF5PsodZ-X6aM37oURCFdcjqkqZlXI&s=1795506766&e=129600&f=37494677&srv=JVW37qsJlOto&i=0.4&sp=500&p1=JVW37qsJlOto&p2=JVW37qsJlOto&asn=13999
+#EXTINF:-1 tvg-id="tmdb_1097046" tvg-name="Baby Boy, Baby Girl" tvg-logo="https://image.tmdb.org/t/p/w500/wbvEE0KghOVBzjy6F3rg5wWuJW2.jpg" group-title="Películas",Baby Boy, Baby Girl (2023)
+https://pfabiWMFmEza.dramiyos-cdn.com/hls2/01/07417/eyg73ck6kw0x_,l,n,h,.urlset/master.m3u8?t=BRYQH_V0C6yWd8SLY29GWP1z_0tgSv92p396LG-XSOE&s=1795506624&e=129600&f=37088661&srv=JVW37qsJlOto&i=0.4&sp=500&p1=JVW37qsJlOto&p2=JVW37qsJlOto&asn=13999
+#EXTINF:-1 tvg-id="tmdb_1314829" tvg-name="El Carrusel Mágico De Monkey" tvg-logo="https://image.tmdb.org/t/p/w500/rMJ4hIdvCCmBGXGASLLV08q8Z07.jpg" group-title="Películas",El Carrusel Mágico De Monkey (2026)
+https://h85MclLE5sxF9yF.acek-cdn.com/hls2/01/08803/j0s98nzyfy30_n/master.m3u8?t=a2keY5npthPaOsrB85y9Uv1qPhOXaYm1F_-HvHO5aiE&s=1795490847&e=129600&f=44019032&srv=KurDwBvf3IESNvT&i=0.4&sp=500&p1=KurDwBvf3IESNvT&p2=KurDwBvf3IESNvT&asn=13999
+#EXTINF:-1 tvg-id="tmdb_1416391" tvg-name="La tostadora" tvg-logo="https://image.tmdb.org/t/p/w500/2tTUscTlshVovvUnk1qlkQrkbum.jpg" group-title="Películas",La tostadora (2026)
+https://WPvsAhSVL0YO.dramiyos-cdn.com/hls2/01/07951/8obn7iytt2cp_,l,n,h,.urlset/master.m3u8?t=A7f0OI4YtiswjBdLhFyRiEvScqhpK3BsNRPlJ0Ld9gw&s=1795488144&e=129600&f=39758849&srv=INa0gc7tIeGN&i=0.4&sp=500&p1=INa0gc7tIeGN&p2=INa0gc7tIeGN&asn=13999
+#EXTINF:-1 tvg-id="tmdb_890216" tvg-name="Pacífico" tvg-logo="https://image.tmdb.org/t/p/w500/nB1Hq2Gz8Q5lUQAGDHNdXbyfoIF.jpg" group-title="Películas",Pacífico (2026)
+https://RNzT2t4XVKU08.acek-cdn.com/hls2/01/08815/4y9169n9jbsv_n/master.m3u8?t=01EjjteBmOxgeKSq-HMAwS_Asr2GZVFlyD8FtxoOzx8&s=1795480472&e=129600&f=44075984&srv=IhRtNEyo46AU6BsV&i=0.4&sp=500&p1=IhRtNEyo46AU6BsV&p2=IhRtNEyo46AU6BsV&asn=13999
+#EXTINF:-1 tvg-id="tmdb_1753205" tvg-name="Rammstein: Live in Mexico City" tvg-logo="https://image.tmdb.org/t/p/w500/jWASRyL51gUMeQJuZLdgDC3rTKa.jpg" group-title="Películas",Rammstein: Live in Mexico City (2026)
+https://yXqC9C2Vqj7VEPBl.acek-cdn.com/hls2/01/08815/s4goww0gef46_n/master.m3u8?t=l5HvKIs49qV9i5jXcoK4WQDMN-OXZcETn4EmMBjFmAM&s=1795480370&e=129600&f=44075989&srv=KurDwBvf3IESNvT&i=0.4&sp=500&p1=KurDwBvf3IESNvT&p2=KurDwBvf3IESNvT&asn=13999
+#EXTINF:-1 tvg-id="tmdb_1792069" tvg-name="La última semana de Jesús" tvg-logo="https://image.tmdb.org/t/p/w500/vyydLcjP4KJqeQENYmcajZ2bfIN.jpg" group-title="Películas",La última semana de Jesús (2026)
+https://yXqC9C2Vqj7VEPBl.acek-cdn.com/hls2/01/08815/hd03y4cl95rw_n/master.m3u8?t=15RxD5Y6QK5ueqV9mtPoyj2Q2c-dcULYhpRL13Ey5vA&s=1795480276&e=129600&f=44075980&srv=IhRtNEyo46AU6BsV&i=0.4&sp=500&p1=IhRtNEyo46AU6BsV&p2=IhRtNEyo46AU6BsV&asn=13999
+#EXTINF:-1 tvg-id="tmdb_1470424" tvg-name="Asistente virtual" tvg-logo="https://image.tmdb.org/t/p/w500/lniBd0rTtCMi0g4rQL9liHoBGq3.jpg" group-title="Películas",Asistente virtual (2025)
+https://RNzT2t4XVKU08.acek-cdn.com/hls2/01/08815/wvs106p338na_n/master.m3u8?t=jDbzwTbgE4R3qABg-MDosoRmu2EGVM1m8glvyyaedT4&s=1795480191&e=129600&f=44075976&srv=FSaCEkUMsJgageo&i=0.4&sp=500&p1=FSaCEkUMsJgageo&p2=FSaCEkUMsJgageo&asn=13999
+#EXTINF:-1 tvg-id="tmdb_1377267" tvg-name="Una Navidad para escribir y amar" tvg-logo="https://image.tmdb.org/t/p/w500/uuIde1cXpFzoTuJXIMFFSLS7umz.jpg" group-title="Películas",Una Navidad para escribir y amar (2024)
+https://h85MclLE5sxF9yF.acek-cdn.com/hls2/01/08815/v6mcs0sjitcv_n/master.m3u8?t=yG-xhMTWa1Th3acS5yJDrB2q9bEGZl_sQuC_k0nr5UQ&s=1795480014&e=129600&f=44075975&srv=F6vE2P5Wjncn&i=0.4&sp=500&p1=F6vE2P5Wjncn&p2=F6vE2P5Wjncn&asn=13999
+#EXTINF:-1 tvg-id="tmdb_323694" tvg-name="Nina Forever" tvg-logo="https://image.tmdb.org/t/p/w500/irGQl6O755RBuZvOOcgt3wFc1ZW.jpg" group-title="Películas",Nina Forever (2016)
+https://h85MclLE5sxF9yF.acek-cdn.com/hls2/01/08815/bwh5fory9cwj_n/master.m3u8?t=29BM1yCvtVSmafxcsmwIvFF3J-44b8QVOL9Rk9jfLGE&s=1795475475&e=129600&f=44075978&srv=F6vE2P5Wjncn&i=0.4&sp=500&p1=F6vE2P5Wjncn&p2=F6vE2P5Wjncn&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1561834" tvg-name="La última cena" tvg-logo="https://image.tmdb.org/t/p/w500/gEnlXUpFG2dK8Roakyxcy69yphw.jpg" group-title="Películas",La última cena (2026)
+https://RNzT2t4XVKU08.acek-cdn.com/hls2/01/08811/zgewzkopxjnj_n/master.m3u8?t=-HhoBzNA13AZvzPpSd9VILUiEvwoFRsbOFUGwEnV044&s=1795466731&e=129600&f=44056353&srv=GqsnLVZopSCc&i=0.4&sp=500&p1=GqsnLVZopSCc&p2=GqsnLVZopSCc&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_660360" tvg-name="Noryang: la batalla final" tvg-logo="https://image.tmdb.org/t/p/w500/pYUGx3ARSPL3i9V53P6Z6t0v04x.jpg" group-title="Películas",Noryang: la batalla final (2023)
+https://HGc0USwxhNN8.acek-cdn.com/hls2/01/08801/20y3kjw9y67y_n/master.m3u8?t=kh659HO7QvRiHYcP49YcpA7zdVrOg7I_2XACpDKTNg0&s=1795466565&e=129600&f=44008360&srv=N9AMlcuPtQ8N&i=0.4&sp=500&p1=N9AMlcuPtQ8N&p2=N9AMlcuPtQ8N&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1307474" tvg-name="Las disculpas de Vicentina" tvg-logo="https://image.tmdb.org/t/p/w500/vdjmlH6UXpMffEBa4qRQq8Xj0Lo.jpg" group-title="Películas",Las disculpas de Vicentina (2026)
+https://wt4PjIIVE9AGjPL.dramiyos-cdn.com/hls2/01/08811/b9v9djx3c5cf_n/master.m3u8?t=fzn5QP7YU7oEBTZu__1BBSvZHMM0I9udXoi4RGzTK_M&s=1795464830&e=129600&f=44056344&srv=V2JQgNtMJhwHbZKu&i=0.4&sp=500&p1=V2JQgNtMJhwHbZKu&p2=V2JQgNtMJhwHbZKu&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1595124" tvg-name="Hermanastras" tvg-logo="https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg" group-title="Películas",Hermanastras (2026)
+https://morencius.com/embed/oi5v5jvak5vi
+#EXTINF:-1 tvg-id="tmdb_pel_1083615" tvg-name="Hermosa Justicia" tvg-logo="https://image.tmdb.org/t/p/w500/1YlQ4V4uNtZMBoXV8I0g8z5mUgi.jpg" group-title="Películas",Hermosa Justicia (2023)
+https://morencius.com/embed/ojyw0qj3gb04
+#EXTINF:-1 tvg-id="tmdb_pel_1568060" tvg-name="Perfectos mentirosos" tvg-logo="https://image.tmdb.org/t/p/w500/1amYmUeoBi23kGcR2pWQclEzXk2.jpg" group-title="Películas",Perfectos mentirosos (2026)
+https://morencius.com/embed/06g75j7tdm76
+#EXTINF:-1 tvg-id="tmdb_pel_1131943" tvg-name="Madden" tvg-logo="https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg" group-title="Películas",Madden (2026)
+https://morencius.com/embed/znrdnvm1981y
+#EXTINF:-1 tvg-id="tmdb_pel_1300968" tvg-name="Los Juegos del Hambre: Amanecer en la cosecha" tvg-logo="https://image.tmdb.org/t/p/w500/aGFIoSGOv5iJGCviwGQJEfnHXIv.jpg" group-title="Películas",Los Juegos del Hambre: Amanecer en la cosecha (2026)
+https://hglink.to/e/qtii4heux6sv
+#EXTINF:-1 tvg-id="tmdb_pel_1381221" tvg-name="Verde Brumoso" tvg-logo="https://image.tmdb.org/t/p/w500/j8NF67FguTCH8tGu7Du6n8DMcSt.jpg" group-title="Películas",Verde Brumoso (2026)
+https://morencius.com/embed/kf5in4tt60n9
+#EXTINF:-1 tvg-id="tmdb_pel_1548369" tvg-name="Gungo y Los Juegos Cavernícolas" tvg-logo="https://image.tmdb.org/t/p/w500/gv9Mmo1jhwtHfEoNKIUVy1EWzpg.jpg" group-title="Películas",Gungo y Los Juegos Cavernícolas (2026)
+https://morencius.com/embed/02dlhpmuomvr
+#EXTINF:-1 tvg-id="tmdb_pel_1c851c498db5" tvg-name="Asesino Kung Fu" tvg-logo="https://image.tmdb.org/t/p/w780/7IRm1un1QdSkWKaEsw0wn9kNqAn.jpg" group-title="Acción",Asesino Kung Fu (2014)
+https://WPvsAhSVL0YO.dramiyos-cdn.com/hls2/01/05411/3fp6z66mljld_,l,n,.urlset/master.m3u8?t=FKbwrzw5eNXZni4-7gQcm6Fe_M6rIEGfqfEWINkj3Co&s=1795490378&e=129600&f=27059265&srv=uF5mV3V6kKME&i=0.4&sp=500&p1=uF5mV3V6kKME&p2=uF5mV3V6kKME&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1283d1a02c7a" tvg-name="Kung Fu Panda 3" tvg-logo="https://image.tmdb.org/t/p/w780/t11f8palNbICK9Ip5QLrUfhLJYq.jpg" group-title="Animación",Kung Fu Panda 3 (2016)
+https://m5QqjwpATPzb.acek-cdn.com/hls2/01/05585/ir9pi5ttjb4b_,l,n,.urlset/master.m3u8?t=paZScuCywcSuIBVMkZqC0pA2dM-BXxqdv-0VaH4Ba20&s=1795467114&e=129600&f=27929538&srv=FaZ2vo3Wda5G&i=0.4&sp=500&p1=FaZ2vo3Wda5G&p2=FaZ2vo3Wda5G&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_90ea428cb681" tvg-name="Saltamontes" tvg-logo="https://image.tmdb.org/t/p/w780/s4EGBr7qzjyEXO4vWT18pBf9uBO.jpg" group-title="Drama",Saltamontes (2025)
+https://hglink.to/e/3f1qtywzft0m
+#EXTINF:-1 tvg-id="tmdb_pel_1202673c1f1f" tvg-name="El deshielo" tvg-logo="https://image.tmdb.org/t/p/w780/qia4SpH0shPlNboorBgbFnfIhKf.jpg" group-title="Misterio",El deshielo (2026)
+https://hglink.to/e/uzd64r8eq00a
+#EXTINF:-1 tvg-id="tmdb_pel_7221d564a229" tvg-name="La boda maldita" tvg-logo="https://image.tmdb.org/t/p/w780/ArIS4vwUxdhm3j7tsTHmffdfU8W.jpg" group-title="Terror",La boda maldita (2026)
+https://hglink.to/e/fz42p1qh0gfl
+#EXTINF:-1 tvg-id="tmdb_pel_f45ee76b4cf1" tvg-name="Los Croods" tvg-logo="https://image.tmdb.org/t/p/w780/3X3qtBTgKt5mCB30RJwbIjgjzdw.jpg" group-title="Animación",Los Croods (2013)
+https://dD2STLiWT0bC.dramiyos-cdn.com/hls2/01/04340/i773f21fg86t_,l,n,.urlset/master.m3u8?t=LZah7_w6fPs_7laL5N_lGtIoZbmx-GbYsZ4XiyV1qo0&s=1795490436&e=129600&f=21701817&srv=lWe8CcvljpC03&i=0.4&sp=500&p1=lWe8CcvljpC03&p2=lWe8CcvljpC03&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_72deb9a884a4" tvg-name="La Granja" tvg-logo="https://image.tmdb.org/t/p/w780/7WyvRj7nUQK8SXmQ4zF1u9MurFg.jpg" group-title="Terror",La Granja (2019)
+https://vidhidepro.com/v/8l2pn8o40fo4
+#EXTINF:-1 tvg-id="tmdb_pel_6289ecc5c753" tvg-name="Mahou Shoujo Madoka★Magica la Película (Parte 2) - La historia Eterna" tvg-logo="https://image.tmdb.org/t/p/w780/2hNDlsO0rFy10kY8vnbuIrMmcaJ.jpg" group-title="Suspense",Mahou Shoujo Madoka★Magica la Película (Parte 2) - La historia Eterna (2012)
+https://hglink.to/e/g3wjn9n7cboq
+#EXTINF:-1 tvg-id="tmdb_pel_73eac1f0e950" tvg-name="En Ruta de Escape" tvg-logo="https://image.tmdb.org/t/p/w780/1lqV0i0bRFfgpxEmkCH54787Y6J.jpg" group-title="Acción",En Ruta de Escape (2026)
+https://hglink.to/e/i2xugcsd1vu7
+#EXTINF:-1 tvg-id="tmdb_pel_6a18975ebf9f" tvg-name="Peleas a Domicilio" tvg-logo="https://image.tmdb.org/t/p/w780/hYXBihLdaZdszwyULySLYsHPcLp.jpg" group-title="Acción",Peleas a Domicilio (2026)
+https://hglink.to/e/vx4cqye4dxva
+#EXTINF:-1 tvg-id="tmdb_pel_d75915b42939" tvg-name="A Proud Family Wizmas" tvg-logo="https://image.tmdb.org/t/p/w780/8JY6G5DSp8NUweUz5xJ5NtyqSp3.jpg" group-title="Animación",A Proud Family Wizmas (2026)
+https://hglink.to/e/pgbvd9519eqw
+#EXTINF:-1 tvg-id="tmdb_pel_1737199" tvg-name="Dead Janitors Club" tvg-logo="https://image.tmdb.org/t/p/w500/tqV3uCYbJzHJofC3Jzs8SgWDvKY.jpg" group-title="Películas",Dead Janitors Club (2026)
+https://dr0pstream.com/e/yafozdpisut6
+#EXTINF:-1 tvg-id="tmdb_pel_1823907" tvg-name="Russell Brand: Un Secreto a Voces" tvg-logo="https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg" group-title="Películas",Russell Brand: Un Secreto a Voces (2026)
+https://lulustream.com/e/3n9kkvrwe849
+#EXTINF:-1 tvg-id="tmdb_pel_1379486" tvg-name="Victorian Psycho" tvg-logo="https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg" group-title="Películas",Victorian Psycho (2026)
+https://streamwish.to/e/nnrfyko2oj5d
+#EXTINF:-1 tvg-id="tmdb_pel_1567605" tvg-name="Scrooge y los fantasmas de la Navidad" tvg-logo="https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg" group-title="Películas",Scrooge y los fantasmas de la Navidad (2026)
+https://lulustream.com/e/vw3ytfc72izu
+#EXTINF:-1 tvg-id="tmdb_pel_1562642" tvg-name="El Ángel Guardián" tvg-logo="https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg" group-title="Películas",El Ángel Guardián (2026)
+https://vidara.to/e/8vIB5s8TwvGUL
+#EXTINF:-1 tvg-id="tmdb_pel_1559984" tvg-name="A.J y su extraño colegio" tvg-logo="https://image.tmdb.org/t/p/w500/y0rRAxg4WBC91IKRAaGckQysrG0.jpg" group-title="Películas",A.J y su extraño colegio (2025)
+https://hglink.to/e/72on5tkcdp31
+#EXTINF:-1 tvg-id="tmdb_pel_1329673" tvg-name="El sol nace para todos" tvg-logo="https://image.tmdb.org/t/p/w500/wUXFMv8ElNIIGjxrORF9SdLGiVk.jpg" group-title="Películas",El sol nace para todos (2025)
+https://hglink.to/e/ugor4qtu5afs
+#EXTINF:-1 tvg-id="tmdb_pel_1757324" tvg-name="Insecta" tvg-logo="https://image.tmdb.org/t/p/w500/qTnP6MKVuhPeSnpU4hl2I9uwmzK.jpg" group-title="Películas",Insecta (2026)
+https://hglink.to/e/wjeinzfndw1j
+#EXTINF:-1 tvg-id="tmdb_pel_1543469" tvg-name="Heartland" tvg-logo="https://image.tmdb.org/t/p/w500/zhxlzxBlO1sWB1rPn7RmAoeQ2na.jpg" group-title="Películas",Heartland (2026)
+https://hglink.to/e/w9r3ird3pjwt
+#EXTINF:-1 tvg-id="tmdb_pel_1447053" tvg-name="Mi niñera es una bruja" tvg-logo="https://image.tmdb.org/t/p/w500/mYyIQJ67EBpgPcQlDgF6yF4izlH.jpg" group-title="Películas",Mi niñera es una bruja (2025)
+https://hglink.to/e/7hg5oo0uqtx1
+#EXTINF:-1 tvg-id="tmdb_pel_1397485" tvg-name="Girls Like Girls" tvg-logo="https://image.tmdb.org/t/p/w500/xSqTUmD1gABnhQ0ciT735y1IVlF.jpg" group-title="Películas",Girls Like Girls (2026)
+https://hglink.to/e/ibks53uz3zsb
+#EXTINF:-1 tvg-id="tmdb_pel_1513319" tvg-name="Secuestro en Hollywood" tvg-logo="https://image.tmdb.org/t/p/w500/uImKVUa0IGSC670QhcWadT5Eh9p.jpg" group-title="Películas",Secuestro en Hollywood (2025)
+https://hglink.to/e/1ym64jw7laey
+#EXTINF:-1 tvg-id="tmdb_pel_1050981" tvg-name="Siendo Heumann" tvg-logo="https://image.tmdb.org/t/p/w500/2NcNYzSD436UlV7Ar8D2Fr5790.jpg" group-title="Películas",Siendo Heumann (2026)
+https://hglink.to/e/bcjea4r5d2sl
+#EXTINF:-1 tvg-id="tmdb_pel_24238" tvg-name="Mary and Max" tvg-logo="https://image.tmdb.org/t/p/w500/dKm9FtaH4PRumBF20X3Y6qETePH.jpg" group-title="Películas",Mary and Max (2009)
+https://hglink.to/e/42ad6cv4ekza
+#EXTINF:-1 tvg-id="tmdb_pel_1381273" tvg-name="Paper Tiger. Negocios de familia" tvg-logo="https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg" group-title="Películas",Paper Tiger. Negocios de familia (2026)
+https://vsembed.com/l4la8
+#EXTINF:-1 tvg-id="tmdb_pel_1616419" tvg-name="Un buen abogado" tvg-logo="https://image.tmdb.org/t/p/w500/tVJITyPQXww6DypTDlpILM0Ppzi.jpg" group-title="Películas",Un buen abogado (2026)
+https://hglink.to/e/k1bcxy7zg0cz
+#EXTINF:-1 tvg-id="tmdb_pel_1559980" tvg-name="Góspel de Navidad" tvg-logo="https://image.tmdb.org/t/p/w500/kzTJg0zhWJRDHJPYEpSqxkFigTv.jpg" group-title="Películas",Góspel de Navidad (2026)
+https://hglink.to/e/6lijip710mq5
+#EXTINF:-1 tvg-id="tmdb_pel_1449400" tvg-name="Ajuste de cuentas" tvg-logo="https://image.tmdb.org/t/p/w500/m9eKFDSRFkCBoFw2oPRAUvTEUCH.jpg" group-title="Películas",Ajuste de cuentas (2026)
+https://morencius.com/embed/bptoehysiwji
+#EXTINF:-1 tvg-id="tmdb_pel_1727734" tvg-name="Ali G: Kién es yo?" tvg-logo="https://image.tmdb.org/t/p/w500/hAEYrq657G7oeNWDQBnRNPZMlxh.jpg" group-title="Películas",Ali G: Kién es yo? (2026)
+https://VyY3AyGtEHNQnhdR.acek-cdn.com/hls2/01/08762/p4au42143co2_n/master.m3u8?t=afmkXA2yB57OQ1Eqn15GcY3wFbkbLcB22ZjsNHNvWIo&s=1795508250&e=129600&f=43811353&srv=e4RHfFUBYeX4H3m&i=0.4&sp=500&p1=e4RHfFUBYeX4H3m&p2=e4RHfFUBYeX4H3m&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_1518204" tvg-name="Allen" tvg-logo="https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg" group-title="Películas",Allen (2026)
+https://hgplaycdn.com/e/81xmw1ffstbp
+#EXTINF:-1 tvg-id="tmdb_pel_1616687" tvg-name="No nos rendimos" tvg-logo="https://image.tmdb.org/t/p/w500/6cHYHIv2tcUAZsyzUi5Hcwa1IAB.jpg" group-title="Películas",No nos rendimos (2026)
+https://lulustream.com/e/jqxstvjy1cah
+#EXTINF:-1 tvg-id="tmdb_pel_0e0298ab9d6e" tvg-name="Guasón" tvg-logo="https://image.tmdb.org/t/p/w780/hKBFDwAcYMZWflc3Cj0lpbBxHue.jpg" group-title="Películas",Guasón (2019)
+https://hglink.to/e/cpkhvwq4b1sj
+#EXTINF:-1 tvg-id="tmdb_pel_6685ccb29e2a" tvg-name="Cars 3" tvg-logo="https://image.tmdb.org/t/p/w780/6485g21CJuFmekWchDFf3EtVU82.jpg" group-title="Películas",Cars 3 (2017)
+https://hglink.to/e/zxl8plfnehn0
+#EXTINF:-1 tvg-id="tmdb_pel_fb6b1c308150" tvg-name="Cars" tvg-logo="https://image.tmdb.org/t/p/w780/oWNiWzEG8R94dXwXbYtm5YBqmRQ.jpg" group-title="Películas",Cars (2006)
+https://pfabiWMFmEza.dramiyos-cdn.com/hls2/01/05047/yakk2kntfs0t_,l,n,h,.urlset/master.m3u8?t=dhRuIM7PxRwe6k7vgCzh5LWhTkTbNY3sT9qtD1RNYSI&s=1795488428&e=129600&f=25237687&srv=FaZ2vo3Wda5G&i=0.4&sp=500&p1=FaZ2vo3Wda5G&p2=FaZ2vo3Wda5G&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_4a6609c6afb8" tvg-name="Cars 2" tvg-logo="https://image.tmdb.org/t/p/w780/eQo1LQs5Vo9RHVHYUhNSfMZa3VB.jpg" group-title="Películas",Cars 2 (2011)
+https://hglink.to/e/zaphv1hsxw2m
+#EXTINF:-1 tvg-id="tmdb_pel_6eb42fcfeaa0" tvg-name="Затмение" tvg-logo="https://image.tmdb.org/t/p/w780/dyhMaObNdKS2aki7u8cVTcNLUdK.jpg" group-title="Películas",Затмение (2016)
+https://hglink.to/e/npn2hsjx2ncw
+#EXTINF:-1 tvg-id="tmdb_pel_81b09d8d78bb" tvg-name="Angel and the Badman" tvg-logo="https://image.tmdb.org/t/p/w780/p7k8kcBWZT2Vr9utq0f99BiLPG5.jpg" group-title="Películas",Angel and the Badman (2026)
+https://hglink.to/e/53hiy1nz8r2z
+#EXTINF:-1 tvg-id="tmdb_pel_900f22177969" tvg-name="Festival of the Living Dead" tvg-logo="https://image.tmdb.org/t/p/w780/85iZ4LWNcsAOZhVxf8xYscDKIQe.jpg" group-title="Películas",Festival of the Living Dead (2024)
+https://hglink.to/e/qghqmykvdkve
+#EXTINF:-1 tvg-id="tmdb_pel_f311db5d1f9d" tvg-name="Madre siniestra" tvg-logo="https://image.tmdb.org/t/p/w780/5yUwsjgWlYCIF5ck1NaUr5zEGg7.jpg" group-title="Películas",Madre siniestra (2026)
+https://morencius.com/embed/fit95h5lv0tg
+#EXTINF:-1 tvg-id="tmdb_pel_1231695" tvg-name="A metros de distancia" tvg-logo="https://image.tmdb.org/t/p/w500/A3tEYeLijo1PWXZLTckVSM05YVX.jpg" group-title="Películas",A metros de distancia (2025)
+https://medixiru.com/e/6lted51qnewa
+#EXTINF:-1 tvg-id="tmdb_pel_619798" tvg-name="7 Days to Vegas" tvg-logo="https://image.tmdb.org/t/p/w500/lKafLgFxGsQ4izP17T5CowbD4iw.jpg" group-title="Películas",7 Days to Vegas (2019)
+https://streamwish.to/e/40rekaor3stx
+#EXTINF:-1 tvg-id="tmdb_pel_1800082" tvg-name="A Richer Christmas" tvg-logo="https://image.tmdb.org/t/p/w500/7loIc9EfN8isJmgQWHZeigJ86FC.jpg" group-title="Películas",A Richer Christmas (2026)
+https://streamwish.to/e/1sl6w22ajhr6
+#EXTINF:-1 tvg-id="tmdb_pel_1291202" tvg-name="Eleonora Duse, La Divina" tvg-logo="https://image.tmdb.org/t/p/w500/hA5apg2ezZiUzgEFhP0Opab4i8i.jpg" group-title="Películas",Eleonora Duse, La Divina (2025)
+https://vibuxer.com/e/lmghfkkr9ndr
+#EXTINF:-1 tvg-id="tmdb_pel_1278335" tvg-name="Lula" tvg-logo="https://image.tmdb.org/t/p/w500/yzPvOomzVuxP306KJmzyH7ZjIu0.jpg" group-title="Películas",Lula (2024)
+https://streamwish.to/e/m3bqtkxss8s0
+#EXTINF:-1 tvg-id="tmdb_pel_1754364" tvg-name="Making Marie Antoinette" tvg-logo="https://image.tmdb.org/t/p/w500/1vt7dhpq5dYA5H5VDEf7IITMbSg.jpg" group-title="Películas",Making Marie Antoinette (2026)
+https://streamwish.to/e/39dfvtj6ivrx
+#EXTINF:-1 tvg-id="tmdb_pel_f480fec7fc87" tvg-name="Mirreyes contra Godínez: Un Especial de Navidad" tvg-logo="https://image.tmdb.org/t/p/w780/bsuS0Wuik77w3MFysqHBpdyButc.jpg" group-title="Películas",Mirreyes contra Godínez: Un Especial de Navidad (2025)
+https://hglink.to/e/masxr91z0k3k
+#EXTINF:-1 tvg-id="tmdb_pel_939541" tvg-name="Christmas at the Kringles" tvg-logo="https://image.tmdb.org/t/p/w500/oVxkhheRVWSacimUZBuMemQX85E.jpg" group-title="Películas",Christmas at the Kringles (2026)
+https://streamwish.to/e/zcr1y7acqyd7
+#EXTINF:-1 tvg-id="tmdb_pel_1329471" tvg-name="Carolina Caroline" tvg-logo="https://image.tmdb.org/t/p/w500/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg" group-title="Películas",Carolina Caroline (2026)
+https://morencius.com/embed/yum938bbni3f
+#EXTINF:-1 tvg-id="tmdb_pel_5e330ebcb558" tvg-name="Toy Story 5" tvg-logo="https://image.tmdb.org/t/p/w780/zkQmhKTszD48vEcjIfwAlqLnGSr.jpg" group-title="Películas",Toy Story 5 (2026)
+https://O5czhGNoHwluyZCb.acek-cdn.com/hls2/01/08534/pj0pjq3cucvt_n/master.m3u8?t=a3knxW105T1SV5mpnpRZKAdMQDzIbUOJPvuIlGF91xo&s=1795480769&e=129600&f=42671584&srv=N9AMlcuPtQ8N&i=0.4&sp=500&p1=N9AMlcuPtQ8N&p2=N9AMlcuPtQ8N&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_6446a6016557" tvg-name="Premoniciones" tvg-logo="https://image.tmdb.org/t/p/w780/4moBOPqMFXP3n78YobuJ9c4IokH.jpg" group-title="Películas",Premoniciones (2007)
+https://hglink.to/e/vy15bl5xpceo
+#EXTINF:-1 tvg-id="tmdb_pel_9252d47ca69c" tvg-name="Amor a segunda vista" tvg-logo="https://image.tmdb.org/t/p/w780/j3T7kNne6AKVmTZ1Blf3F84APAk.jpg" group-title="Películas",Amor a segunda vista (2002)
+https://hglink.to/e/6p3156xam8fj
+#EXTINF:-1 tvg-id="tmdb_pel_d5a4bd009577" tvg-name="Madison" tvg-logo="https://image.tmdb.org/t/p/w780/hlZUHqnwcOv5yPXW7BmguKedNP.jpg" group-title="Películas",Madison (2005)
+https://hglink.to/e/muzsybuwzzbf
+#EXTINF:-1 tvg-id="tmdb_pel_0de5a970915c" tvg-name="Cosa De Hombres" tvg-logo="https://image.tmdb.org/t/p/w780/39QGhaf0wO0Hl00V1mhJsoLiq3a.jpg" group-title="Películas",Cosa De Hombres (2003)
+https://hglink.to/e/fv30bh62px7v
+#EXTINF:-1 tvg-id="tmdb_pel_488411" tvg-name="Prometo no enamorarme" tvg-logo="https://image.tmdb.org/t/p/w500/g5FcZuPq43PiAz5iZChj72vacJ.jpg" group-title="Películas",Prometo no enamorarme (2018)
+https://streamwish.to/e/rj2hmbup207r
+#EXTINF:-1 tvg-id="tmdb_pel_400535" tvg-name="Sicario: El día del soldado" tvg-logo="https://image.tmdb.org/t/p/w500/ySqkGvL7TS9U3u6rtaVZsd89wU5.jpg" group-title="Películas",Sicario: El día del soldado (2018)
+https://streamwish.to/e/hxzzumxo81z6
+#EXTINF:-1 tvg-id="tmdb_pel_cc7802a6bd3a" tvg-name="Eres mi pasión" tvg-logo="https://image.tmdb.org/t/p/w780/p3kWrIV4vdkFQ5XGLvbsZDZFaKm.jpg" group-title="Películas",Eres mi pasión (2018)
+https://hglink.to/e/sr3gnqm55p8n
+#EXTINF:-1 tvg-id="tmdb_pel_470541" tvg-name="Plan V" tvg-logo="https://image.tmdb.org/t/p/w500/boMu8r6qo2jOyrzGp0c4vhFPior.jpg" group-title="Películas",Plan V (2018)
+https://streamwish.to/e/oxnj7sd8bvai
+#EXTINF:-1 tvg-id="tmdb_pel_553848" tvg-name="Ni tú ni yo" tvg-logo="https://image.tmdb.org/t/p/w500/aKE1YrtQm78LsSH4EJ57O2BGw8l.jpg" group-title="Películas",Ni tú ni yo (2018)
+https://streamwish.to/e/fffkw16jpbjx
+#EXTINF:-1 tvg-id="tmdb_pel_e949748327b9" tvg-name="No manches, Frida" tvg-logo="https://image.tmdb.org/t/p/w780/6HfyXfIEywLa2HvcswKi44dDKxL.jpg" group-title="Películas",No manches, Frida (2016)
+https://dD2STLiWT0bC.dramiyos-cdn.com/hls2/01/05747/o3jaiqg7stdx_,l,n,h,.urlset/master.m3u8?t=xn2FLcVJbxnIs2PAz9zu0TxtfnRIZK0_qiUUSDK26Vk&s=1795508321&e=129600&f=28735856&srv=sosNVcMrPrym&i=0.4&sp=500&p1=sosNVcMrPrym&p2=sosNVcMrPrym&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_ee8a0bbb7a9d" tvg-name="No manches, Frida 2: paraíso destruido" tvg-logo="https://image.tmdb.org/t/p/w780/rG7rDoTe1ZEa936eonDCkV76nkx.jpg" group-title="Películas",No manches, Frida 2: paraíso destruido (2019)
+https://dD2STLiWT0bC.dramiyos-cdn.com/hls2/01/06166/w6c3n9h6lw6z_,l,n,.urlset/master.m3u8?t=l47jpUAkA9LAwS_8pv3PC74z38Sz72D7cTMfa2BVICw&s=1795508332&e=129600&f=30833714&srv=Qt9MDOYehjgb&i=0.4&sp=500&p1=Qt9MDOYehjgb&p2=Qt9MDOYehjgb&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_430223" tvg-name="México bárbaro 2" tvg-logo="https://image.tmdb.org/t/p/w500/z2CQf8iJQL69FL8FcGvO9MZQDFv.jpg" group-title="Películas",México bárbaro 2 (2017)
+https://streamwish.to/e/tpeze7wsp9fq
+#EXTINF:-1 tvg-id="tmdb_pel_388096" tvg-name="El que busca, encuentra" tvg-logo="https://image.tmdb.org/t/p/w500/sMTTFOHUgMHmaxsvonNyB8JL8mq.jpg" group-title="Películas",El que busca, encuentra (2017)
+https://streamwish.to/e/occmxyee2bje
+#EXTINF:-1 tvg-id="tmdb_pel_269588" tvg-name="KM 31: Sin retorno" tvg-logo="https://image.tmdb.org/t/p/w500/UhihZIu4krs3TVIqoQevAha0ij.jpg" group-title="Películas",KM 31: Sin retorno (2016)
+https://streamwish.to/e/hk4ghp0x95xc
+#EXTINF:-1 tvg-id="tmdb_pel_346034" tvg-name="3 idiotas" tvg-logo="https://image.tmdb.org/t/p/w500/hZB9NvNLcxdmoiAh58ZfG8vdXjf.jpg" group-title="Películas",3 idiotas (2017)
+https://streamwish.to/e/1u47fdtr40gx
+#EXTINF:-1 tvg-id="tmdb_pel_711842" tvg-name="Tramposo y seductor" tvg-logo="https://image.tmdb.org/t/p/w500/lAbgwHTKV0ArRB6KwEPEXNn8xm1.jpg" group-title="Películas",Tramposo y seductor (2014)
+https://morencius.com/embed/3vrozlylfcur
+#EXTINF:-1 tvg-id="tmdb_pel_29826" tvg-name="La leyenda de la Nahuala" tvg-logo="https://image.tmdb.org/t/p/w500/nQ94eTRXQogJTDwlbq0R8VXSNMZ.jpg" group-title="Películas",La leyenda de la Nahuala (2007)
+https://morencius.com/embed/dmkp3pma3yam
+#EXTINF:-1 tvg-id="tmdb_pel_114168" tvg-name="Perras" tvg-logo="https://image.tmdb.org/t/p/w500/jrJrgwFjAyzkZLiaU5dA8o1hcUA.jpg" group-title="Películas",Perras (2011)
+https://vidhideplus.com/v/wxs388hqmcv2
+#EXTINF:-1 tvg-id="tmdb_pel_ccc2b9980f0b" tvg-name="Los diamantes de Amberes: El robo del siglo" tvg-logo="https://image.tmdb.org/t/p/w780/aqZOJkBd3DR6ioacm136lP7BGvi.jpg" group-title="Películas",Los diamantes de Amberes: El robo del siglo (2025)
+https://hglink.to/e/sj1tcr1bv8bh
+#EXTINF:-1 tvg-id="tmdb_pel_9414fe3ebc13" tvg-name="Obispo Rojo" tvg-logo="https://image.tmdb.org/t/p/w780/5OspBxdBUawM3f7WWAQFsMUGA5p.jpg" group-title="Películas",Obispo Rojo (2026)
+https://hglink.to/e/49crf9v6j0o8
+#EXTINF:-1 tvg-id="tmdb_pel_10b101476903" tvg-name="Schumacher ’94 – Die Geburt einer Legende" tvg-logo="https://image.tmdb.org/t/p/w780/tTup4U76sGi5om7BUiMYwKWHvvl.jpg" group-title="Películas",Schumacher ’94 – Die Geburt einer Legende (2026)
+https://hglink.to/e/vambxtelipgo
+#EXTINF:-1 tvg-id="tmdb_pel_77809a725168" tvg-name="La Liga De La Justicia: Crisis En Las Tierras Infinitas Parte 1" tvg-logo="https://image.tmdb.org/t/p/w780/kr36D6FiF8mNrsPz4fL6OUAvrrJ.jpg" group-title="Películas",La Liga De La Justicia: Crisis En Las Tierras Infinitas Parte 1 (2024)
+https://hglink.to/e/l8pcv3l3m7gz
+#EXTINF:-1 tvg-id="tmdb_pel_11ce85fbbd67" tvg-name="Megamente contra el sindicato de la perdición" tvg-logo="https://image.tmdb.org/t/p/w780/jf0VOTuKY2UUqK8NtXrxhtY9CVP.jpg" group-title="Películas",Megamente contra el sindicato de la perdición (2024)
+https://hglink.to/e/ertlwut8ldhh
+#EXTINF:-1 tvg-id="tmdb_pel_6626b63eb06c" tvg-name="Kung Fu Panda 4" tvg-logo="https://image.tmdb.org/t/p/w780/7JspmokDnpm8SEg28wtstfGps0K.jpg" group-title="Películas",Kung Fu Panda 4 (2024)
+https://hglink.to/e/zlq98mvknn9s
+#EXTINF:-1 tvg-id="tmdb_pel_b55afbeb9c26" tvg-name="El Pájaro Loco se va de campamento" tvg-logo="https://image.tmdb.org/t/p/w780/x7QXH6T8oTKlUbKt8TD1rPimzCr.jpg" group-title="Películas",El Pájaro Loco se va de campamento (2024)
+https://hglink.to/e/xc2i78rhdg4m
+#EXTINF:-1 tvg-id="tmdb_pel_1480613" tvg-name="La silla" tvg-logo="https://image.tmdb.org/t/p/w500/9aAABL8r22S1bOSeknfjrODuKME.jpg" group-title="Películas",La silla (2026)
+https://morencius.com/embed/w88v1wyvmrc9
+#EXTINF:-1 tvg-id="tmdb_pel_1623376" tvg-name="Blue Lock" tvg-logo="https://image.tmdb.org/t/p/w500/is62bAmW4fHrJtbn0sjxWRb6psq.jpg" group-title="Películas",Blue Lock (2026)
+https://streamwish.to/e/zb7swihq9vt3
+#EXTINF:-1 tvg-id="tmdb_pel_1248832" tvg-name="Digger" tvg-logo="https://image.tmdb.org/t/p/w500/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg" group-title="Películas",Digger (2026)
+https://vibuxer.com/e/jftu2pz3qbbj
+#EXTINF:-1 tvg-id="tmdb_pel_494656" tvg-name="La Leyenda del Charro Negro" tvg-logo="https://image.tmdb.org/t/p/w500/fDLJ5vIeRL68cIHlob11w2pBzH0.jpg" group-title="Películas",La Leyenda del Charro Negro (2018)
+https://streamwish.to/e/6d4r5k3pwvdo
+#EXTINF:-1 tvg-id="tmdb_pel_1400837" tvg-name="La otra madre" tvg-logo="https://image.tmdb.org/t/p/w500/vsde9OnhjFMlJz8Wi6Z6drZ7GG5.jpg" group-title="Películas",La otra madre (2026)
+https://morencius.com/embed/u0x3xxtt1f1t
+#EXTINF:-1 tvg-id="tmdb_pel_9b97de430d95" tvg-name="Lilo, Lilo, cocodrilo" tvg-logo="https://image.tmdb.org/t/p/w780/piJK8RL8YBP4QZ2ZY1hLGS5uMa4.jpg" group-title="Películas",Lilo, Lilo, cocodrilo (2022)
+https://hglink.to/e/f3i7swm8vnfd
+#EXTINF:-1 tvg-id="tmdb_pel_b0ce2c62343e" tvg-name="Cocoon" tvg-logo="https://image.tmdb.org/t/p/w780/osyR4zl0hBivH7leFTy11vFGjhX.jpg" group-title="Películas",Cocoon (1985)
+https://hglink.to/e/0pa5opiltfbf
+#EXTINF:-1 tvg-id="tmdb_pel_b193b70c36fb" tvg-name="Coco" tvg-logo="https://image.tmdb.org/t/p/w780/oburjHqzOrTtDLYbLunKLwUHhk1.jpg" group-title="Películas",Coco (2017)
+https://hglink.to/e/dwnzwycbta4k
+#EXTINF:-1 tvg-id="tmdb_pel_189179740dc1" tvg-name="La venganza de Popeye" tvg-logo="https://image.tmdb.org/t/p/w780/AqBieJrkR9htALulMmwzTPIuqvJ.jpg" group-title="Películas",La venganza de Popeye (2025)
+https://hglink.to/e/wloxjo329hjx
+#EXTINF:-1 tvg-id="tmdb_pel_354ab1b9302b" tvg-name="La venganza de Cenicienta" tvg-logo="https://image.tmdb.org/t/p/w780/aViZPvTfDkfFCxuj3fhKgw37lRf.jpg" group-title="Películas",La venganza de Cenicienta (2024)
+https://hglink.to/e/e8agmuqmyvl6
+#EXTINF:-1 tvg-id="tmdb_pel_2e6320250cdc" tvg-name="En Busca De Venganza 2: Ciudad De Lobos" tvg-logo="https://image.tmdb.org/t/p/w780/yBg2t8vuqrE8nqrxS3VzW3Qvzh3.jpg" group-title="Películas",En Busca De Venganza 2: Ciudad De Lobos (2025)
+https://hglink.to/e/7vp4xq0d3dnc
+#EXTINF:-1 tvg-id="tmdb_pel_12745c2e7dd4" tvg-name="Venganza" tvg-logo="https://image.tmdb.org/t/p/w780/9HHfoYIE2hQeMwZauKYaxqH6V7U.jpg" group-title="Películas",Venganza (2026)
+https://hglink.to/e/tsneqrnwxkby
+#EXTINF:-1 tvg-id="tmdb_pel_1700680" tvg-name="Loco México Mágico" tvg-logo="https://image.tmdb.org/t/p/w500/aLufkmtCKCHwN6zrfQQ1jaJae9T.jpg" group-title="Películas",Loco México Mágico (2026)
+https://vibuxer.com/e/327e69r08quj
+#EXTINF:-1 tvg-id="tmdb_pel_674668" tvg-name="La piel pulpo" tvg-logo="https://image.tmdb.org/t/p/w500/gRttsjWGTcKyV8um8RJ147tYS6A.jpg" group-title="Películas",La piel pulpo (2026)
+https://morencius.com/embed/ziqv0qdgnzwx
+#EXTINF:-1 tvg-id="tmdb_pel_1743695" tvg-name="El Club del Pie Izquierdo" tvg-logo="https://image.tmdb.org/t/p/w500/v6b6cclN83KM8AM6NLSphumlstO.jpg" group-title="Películas",El Club del Pie Izquierdo (2026)
+https://streamwish.to/e/8xujavgxopb2
+#EXTINF:-1 tvg-id="tmdb_pel_8f9d6bdb1be5" tvg-name="Toy Story Toons: Pequeño Gran Buzz" tvg-logo="https://image.tmdb.org/t/p/w780/fyLKw1MzdpBsYtZxESLf4xqSSvR.jpg" group-title="Películas",Toy Story Toons: Pequeño Gran Buzz (2011)
+https://hglink.to/e/09lq5811hhz9
+#EXTINF:-1 tvg-id="tmdb_pel_7099cb54e302" tvg-name="Toy Story: Vida de lámpara" tvg-logo="https://image.tmdb.org/t/p/w780/kBIkCS3PQlHY86agofKY411jLM7.jpg" group-title="Películas",Toy Story: Vida de lámpara (2020)
+https://hglink.to/e/gq5xxx9ewh3m
+#EXTINF:-1 tvg-id="tmdb_pel_2672168ec63d" tvg-name="Toy Story 4" tvg-logo="https://image.tmdb.org/t/p/w780/yF1vPDuHVrAUMX5dy1tVMbAjkEL.jpg" group-title="Películas",Toy Story 4 (2019)
+https://hglink.to/e/jfgig5h1e0os
+#EXTINF:-1 tvg-id="tmdb_pel_1d40df75978a" tvg-name="Toy Story de Terror" tvg-logo="https://image.tmdb.org/t/p/w780/95DhuBXvxILLcNpmbF2CeTnZYzC.jpg" group-title="Películas",Toy Story de Terror (2013)
+https://hglink.to/e/t487v2blfiyq
+#EXTINF:-1 tvg-id="tmdb_pel_9d7d9ce8f876" tvg-name="Toy Story: Olvidados en el Tiempo" tvg-logo="https://image.tmdb.org/t/p/w780/3m8SkdSzWOkNodITnuqXCGaIdFG.jpg" group-title="Películas",Toy Story: Olvidados en el Tiempo (2014)
+https://hglink.to/e/qwsbn6vqjn2k
+#EXTINF:-1 tvg-id="tmdb_pel_2855b0387269" tvg-name="Toy Story 3" tvg-logo="https://image.tmdb.org/t/p/w780/ntoCb04GqfsGHyeGvYygvWp4VMP.jpg" group-title="Películas",Toy Story 3 (2010)
+https://hglink.to/e/gpaeboto4orz
+#EXTINF:-1 tvg-id="tmdb_pel_1fe68fe19128" tvg-name="Toy Story 2" tvg-logo="https://image.tmdb.org/t/p/w780/ig04sol7lYflNuEsoAjKGjf5hIL.jpg" group-title="Películas",Toy Story 2 (1999)
+https://hglink.to/e/6f14xvtykj10
+#EXTINF:-1 tvg-id="tmdb_pel_d8327d701d50" tvg-name="Toy Story" tvg-logo="https://image.tmdb.org/t/p/w780/p05ZMpMiigegGLqS5XxnmyG15iH.jpg" group-title="Películas",Toy Story (1995)
+https://O5czhGNoHwluyZCb.acek-cdn.com/hls2/01/05392/qanu69pw8sq3_,l,n,h,.urlset/master.m3u8?t=h5trT3mxkg_HeqFWWDY4oZeQ1T9oUmAjIJaBRg3BoZw&s=1795480796&e=129600&f=26964433&srv=os1i9vbvddq9&i=0.4&sp=500&p1=os1i9vbvddq9&p2=os1i9vbvddq9&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_b2861f6c02c8" tvg-name="Rockstar: DUKI desde el fin del mundo" tvg-logo="https://image.tmdb.org/t/p/w780/asX6sfbdTNIty3dcKJrX5b5N8u8.jpg" group-title="Películas",Rockstar: DUKI desde el fin del mundo (2025)
+https://hglink.to/e/vp192ohnv7cm
+#EXTINF:-1 tvg-id="tmdb_pel_99c3793983ca" tvg-name="Maldito 2: El ritual" tvg-logo="https://image.tmdb.org/t/p/w780/AiXD4BAb5BdQ2NiC7iybIHbofgh.jpg" group-title="Películas",Maldito 2: El ritual (2020)
+https://hglink.to/e/fq5i235sprp2
+#EXTINF:-1 tvg-id="tmdb_pel_d53a724f88d1" tvg-name="Sentimental" tvg-logo="https://image.tmdb.org/t/p/w780/6ZGVXcxPzaJGH0KVvacHOqUiG6u.jpg" group-title="Películas",Sentimental (2020)
+https://hglink.to/e/omwd54l9b5u2
+#EXTINF:-1 tvg-id="tmdb_pel_1814761" tvg-name="Last Stream" tvg-logo="https://image.tmdb.org/t/p/w500/nVeaI1TXR6ROjJJY29U61M45rY4.jpg" group-title="Películas",Last Stream (2026)
+https://vsembed.su/embed/movie?tmdb=1814761&ds_lang=es&sub_url=https%3A%2F%2Fproxy.cors.dev%2Fhttps%3A%2F%2Fwww.subtitlecat.com%2Fsubs%2F1769%2FLast.Stream.2026.1080p.WEBRip.x264.AAC-%255BYTS.GG%2520-%2520YTS.BZ%255D-es.srt&sub_label=Espa%C3%B1ol&sub_lang=es
+#EXTINF:-1 tvg-id="tmdb_pel_656908" tvg-name="Ramayana: El Nacimiento de una Leyenda" tvg-logo="https://image.tmdb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg" group-title="Películas",Ramayana: El Nacimiento de una Leyenda (2026)
+https://streamwish.to/e/2ujiq22d9yir
+#EXTINF:-1 tvg-id="tmdb_pel_1615596" tvg-name="Best Pancakes in the County" tvg-logo="https://image.tmdb.org/t/p/w500/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg" group-title="Películas",Best Pancakes in the County (2026)
+https://streamwish.to/e/07bpvgbvrsjr
+#EXTINF:-1 tvg-id="tmdb_pel_1286656" tvg-name="Yo soy Rocky" tvg-logo="https://image.tmdb.org/t/p/w500/6ItqVHcsb2swkE7ajS6EVCH2mpd.jpg" group-title="Películas",Yo soy Rocky (2026)
+https://RNzT2t4XVKU08.acek-cdn.com/hls2/01/08793/6k5d5jbz8v4n_n/master.m3u8?t=3TMbiVTnJJNCTRd3EAVZ_seNzvWVENNcy8KtF63atag&s=1795467742&e=129600&f=43967320&srv=N9AMlcuPtQ8N&i=0.4&sp=500&p1=N9AMlcuPtQ8N&p2=N9AMlcuPtQ8N&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_fd95261b86fc" tvg-name="Nuestro Video Prohibido" tvg-logo="https://image.tmdb.org/t/p/w780/36kL3taCgBSHDf1Eb6N8iQJ5Zj0.jpg" group-title="Películas",Nuestro Video Prohibido (2014)
+https://hglink.to/e/12ec273pfafb
+#EXTINF:-1 tvg-id="tmdb_pel_a2678a634611" tvg-name="Ellos Volvieron" tvg-logo="https://image.tmdb.org/t/p/w780/55yGcOUcLyp0HyKIOPMmAepGCpl.jpg" group-title="Películas",Ellos Volvieron (2015)
+https://hglink.to/e/lyvrfr2w8ldb
+#EXTINF:-1 tvg-id="tmdb_pel_69be4ffe7e61" tvg-name="Bajo La Misma Estrella" tvg-logo="https://image.tmdb.org/t/p/w780/wWtK2Kg4afUaQ2LVzQKsdcvJnLa.jpg" group-title="Películas",Bajo La Misma Estrella (2014)
+https://hglink.to/e/eqekjwt08fg3
+#EXTINF:-1 tvg-id="tmdb_pel_0205d41e37f8" tvg-name="La aflicción" tvg-logo="https://image.tmdb.org/t/p/w780/bMkRWgAvwe0XkpL8swG7UA4N4Q8.jpg" group-title="Películas",La aflicción (2014)
+https://hglink.to/e/rsz9op6lby1e
+#EXTINF:-1 tvg-id="tmdb_pel_cdd77fe122db" tvg-name="Lovelace: Garganta Profunda" tvg-logo="https://image.tmdb.org/t/p/w780/9KnGvPeMi98J52hOO13XFGcOXfW.jpg" group-title="Películas",Lovelace: Garganta Profunda (2013)
+https://hglink.to/e/yinwzyn49508
+#EXTINF:-1 tvg-id="tmdb_pel_46997db17890" tvg-name="Capitán América: El Primer Vengador" tvg-logo="https://image.tmdb.org/t/p/w780/82ucHZ4ioVGiweT1XMl1mUZaodq.jpg" group-title="Películas",Capitán América: El Primer Vengador (2011)
+https://hglink.to/e/xd3xsb7oqy5e
+#EXTINF:-1 tvg-id="tmdb_pel_b7db4db2234e" tvg-name="Relatos salvajes" tvg-logo="https://image.tmdb.org/t/p/w780/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg" group-title="Películas",Relatos salvajes (2014)
+https://hglink.to/e/4ml8du16ih7l
+#EXTINF:-1 tvg-id="tmdb_pel_7a48fe93c08a" tvg-name="Boudica: La Reina de la Guerra" tvg-logo="https://image.tmdb.org/t/p/w780/lvrifbvSDeS1RWRHK58Id6UxFbH.jpg" group-title="Películas",Boudica: La Reina de la Guerra (2023)
+https://hglink.to/e/t4v4me1cqo5t
+#EXTINF:-1 tvg-id="tmdb_pel_af0a92e4cf1d" tvg-name="Arena Wars" tvg-logo="https://image.tmdb.org/t/p/w780/1Tn1JSWLGvUn5tNRC1HaMUNTEUx.jpg" group-title="Películas",Arena Wars (2024)
+https://hglink.to/e/1xbtw7cmfytl
+#EXTINF:-1 tvg-id="tmdb_pel_2c803def6f42" tvg-name="Flechas de la venganza" tvg-logo="https://image.tmdb.org/t/p/w780/gDfvWy6uL9eZnRdrYQHYBB54lze.jpg" group-title="Películas",Flechas de la venganza (2022)
+https://hglink.to/e/e93jipqeg0m0
+#EXTINF:-1 tvg-id="tmdb_pel_735e9f2eefe6" tvg-name="El Conjuro 4: Últimos ritos" tvg-logo="https://image.tmdb.org/t/p/w780/mCzTN28knc7dNFFwBPyQ3MVXzU8.jpg" group-title="Películas",El Conjuro 4: Últimos ritos (2025)
+https://hglink.to/e/e40vyxe976z7
+#EXTINF:-1 tvg-id="tmdb_pel_76105a79e7aa" tvg-name="The Codes of War" tvg-logo="https://image.tmdb.org/t/p/w780/oXeiQAfRK90pxxhP5iKPXQqAIN1.jpg" group-title="Películas",The Codes of War (2025)
+https://hglink.to/e/zv8l0488uqp3
+#EXTINF:-1 tvg-id="tmdb_pel_4401dc86f73b" tvg-name="La Dama del Silencio: El caso Mataviejitas" tvg-logo="https://image.tmdb.org/t/p/w780/wB6ez9v9HzSLplIy6m00SPIkuH7.jpg" group-title="Películas",La Dama del Silencio: El caso Mataviejitas (2023)
+https://hglink.to/e/zz53mpfpdsj1
+#EXTINF:-1 tvg-id="tmdb_pel_523638" tvg-name="Prisioneros de Ghostland" tvg-logo="https://image.tmdb.org/t/p/w500/vKlgyOKltuaY7QaYQi1sSmgdpBa.jpg" group-title="Películas",Prisioneros de Ghostland (2021)
+https://streamwish.to/e/2hlo4aps93xb
+#EXTINF:-1 tvg-id="tmdb_pel_65c25647c8e2" tvg-name="Un poco de compañía antes de morir" tvg-logo="https://image.tmdb.org/t/p/w780/4mdyjojUihFbw76GBl6ZO8E8bCh.jpg" group-title="Películas",Un poco de compañía antes de morir (2026)
+https://hglink.to/e/q6o6y9m2lqoc
+#EXTINF:-1 tvg-id="tmdb_pel_1314786" tvg-name="Zeta" tvg-logo="https://image.tmdb.org/t/p/w500/tEFMZGcmxBDCodbLAqmrjdjCTwm.jpg" group-title="Películas",Zeta (2026)
+https://medixiru.com/e/kjhrqngi2lrm
+#EXTINF:-1 tvg-id="tmdb_pel_975335" tvg-name="Magallanes" tvg-logo="https://image.tmdb.org/t/p/w500/foN8ncD7QNAQcP7eCE2NyNcfIzB.jpg" group-title="Películas",Magallanes (2025)
+https://hglamioz.com/e/mk6imjoy24og
+#EXTINF:-1 tvg-id="tmdb_pel_901060" tvg-name="Seven Cemeteries" tvg-logo="https://image.tmdb.org/t/p/w500/jHdmMiS35fN0zLJBXNg3VHLJk9y.jpg" group-title="Películas",Seven Cemeteries (2024)
+https://niramirus.com/e/i7pk9j6pu63h
+#EXTINF:-1 tvg-id="tmdb_pel_1474225" tvg-name="Viva" tvg-logo="https://image.tmdb.org/t/p/w500/wz7HsO4RQ5hCkW0Aavv6PoqR0Wo.jpg" group-title="Películas",Viva (2026)
+https://medixiru.com/e/ubd612bc85oi
+#EXTINF:-1 tvg-id="tmdb_pel_1688804" tvg-name="Caída libre: Toda la verdad sobre Boeing" tvg-logo="https://image.tmdb.org/t/p/w500/wDxu2TejJAfvWdu8jOFZMPqisI5.jpg" group-title="Películas",Caída libre: Toda la verdad sobre Boeing (2026)
+https://morencius.com/embed/4ic5g8mca0ym
+#EXTINF:-1 tvg-id="tmdb_pel_1124142" tvg-name="Los rivales de Amziah King" tvg-logo="https://image.tmdb.org/t/p/w500/gINcZnpbBboaT5cMYGJiWi6Og3Y.jpg" group-title="Películas",Los rivales de Amziah King (2026)
+https://morencius.com/embed/2uzhfwqmtu5r
+#EXTINF:-1 tvg-id="tmdb_pel_1741207" tvg-name="La maldicion del tiburon" tvg-logo="https://image.tmdb.org/t/p/w500/oYtFCIpA2tR6N4I3miE2qw2hdBG.jpg" group-title="Películas",La maldicion del tiburon (2026)
+https://streamwish.to/e/i6bkmvgw2306
+#EXTINF:-1 tvg-id="tmdb_pel_1222064" tvg-name="El río de la muerte" tvg-logo="https://image.tmdb.org/t/p/w500/cVrVthlGie7bnW5ex8SjLyeiebO.jpg" group-title="Películas",El río de la muerte (2024)
+https://playnixes.com/e/boi59scrjqm6
+#EXTINF:-1 tvg-id="tmdb_pel_248576" tvg-name="Sanatorium" tvg-logo="https://image.tmdb.org/t/p/w500/jj7TMNaAztYYl64JpWRMVsJpBho.jpg" group-title="Películas",Sanatorium (2013)
+https://medixiru.com/e/jsytaj2rotxh
+#EXTINF:-1 tvg-id="tmdb_pel_977942" tvg-name="El hombre que desafió al rey" tvg-logo="https://image.tmdb.org/t/p/w500/rveEjlQQ0LlyyPk8ev2pHBmQPZZ.jpg" group-title="Películas",El hombre que desafió al rey (2026)
+https://morencius.com/embed/e7m3znb3wpci
+#EXTINF:-1 tvg-id="tmdb_pel_1280856" tvg-name="Oro sin ley" tvg-logo="https://image.tmdb.org/t/p/w500/bsrd6ItRwNrg3DGlUDYrEy1S9C1.jpg" group-title="Películas",Oro sin ley (2026)
+https://morencius.com/embed/n9y0ioms9051
+#EXTINF:-1 tvg-id="tmdb_pel_1760040" tvg-name="102 minutos dentro de las torres" tvg-logo="https://image.tmdb.org/t/p/w500/z17OwhLVB3oMiFZ21Op4fM2QIUP.jpg" group-title="Películas",102 minutos dentro de las torres (2026)
+https://morencius.com/embed/x25ud8zbz65w
+#EXTINF:-1 tvg-id="tmdb_pel_1375161" tvg-name="Don't Move" tvg-logo="https://image.tmdb.org/t/p/w500/uh0ZSdM8iOQgHwnUlhhanP8Dkl6.jpg" group-title="Películas",Don't Move (2026)
+https://morencius.com/embed/nihn3vkrbib1
+#EXTINF:-1 tvg-id="tmdb_pel_1514863" tvg-name="Las mejores" tvg-logo="https://image.tmdb.org/t/p/w500/lb9jgdWnpl7BDX66R3LHRdOATcQ.jpg" group-title="Películas",Las mejores (2026)
+https://morencius.com/embed/ogk5fr00eqvv
+#EXTINF:-1 tvg-id="tmdb_pel_1236045" tvg-name="Animales" tvg-logo="https://image.tmdb.org/t/p/w500/hhycOr6ji35RMGHnstHN4UKAvR4.jpg" group-title="Películas",Animales (2026)
+https://morencius.com/embed/s3lo81u2a7ff
+#EXTINF:-1 tvg-id="tmdb_pel_1570467" tvg-name="Frecuencia explosiva" tvg-logo="https://image.tmdb.org/t/p/w500/4sIRIKRO4QJgSQKb0ALTk7kUveU.jpg" group-title="Películas",Frecuencia explosiva (2026)
+https://vibuxer.com/e/p5yb6po6xpoz
+#EXTINF:-1 tvg-id="tmdb_pel_c03dbea4e0a8" tvg-name="Un amor posible" tvg-logo="https://image.tmdb.org/t/p/w780/y6tr4niJo46r8txkdQYCAJBeZEN.jpg" group-title="Películas",Un amor posible (2026)
+https://hglink.to/e/59ne4oiaqved
+#EXTINF:-1 tvg-id="tmdb_pel_70d213f670b8" tvg-name="La milicia" tvg-logo="https://image.tmdb.org/t/p/w780/yUa5I0Wb4pVbKcrIRBYrLF4guje.jpg" group-title="Películas",La milicia (2026)
+https://hglink.to/e/o4q94o6hmfds
+#EXTINF:-1 tvg-id="tmdb_pel_9a6a5830f484" tvg-name="Otro día para matar" tvg-logo="https://image.tmdb.org/t/p/w780/mHJX5D5FKKoC0GWUAWFq2qJZrPv.jpg" group-title="Películas",Otro día para matar (2014)
+https://hglink.to/e/7uv6qfvx3dyn
+#EXTINF:-1 tvg-id="tmdb_pel_3f7af40679d0" tvg-name="El Precio del Mañana" tvg-logo="https://image.tmdb.org/t/p/w780/aNK0Pn4PegJeSkCuvBHgFdTbHlw.jpg" group-title="Películas",El Precio del Mañana (2011)
+https://hglink.to/e/tsu93pois7w6
+#EXTINF:-1 tvg-id="tmdb_pel_c6f99ef358fc" tvg-name="Los 4 Fantásticos y Silver Surfer" tvg-logo="https://image.tmdb.org/t/p/w780/pRXgCDTRKEIUy5cySYA4zC5to5B.jpg" group-title="Películas",Los 4 Fantásticos y Silver Surfer (2007)
+https://hglink.to/e/g8fpdppktmbe
+#EXTINF:-1 tvg-id="tmdb_pel_1763619" tvg-name="Ricos sin dinero" tvg-logo="https://image.tmdb.org/t/p/w500/bATrCc4HVGOkJyPb0GzEnBJrNQ0.jpg" group-title="Películas",Ricos sin dinero (2026)
+https://morencius.com/embed/ylmqw999axbe
+#EXTINF:-1 tvg-id="tmdb_pel_1786400" tvg-name="Cars: Spooky Halloween Adventure" tvg-logo="https://image.tmdb.org/t/p/w500/n6rYvDmGAbXs0rRveyUEDbgtdBC.jpg" group-title="Películas",Cars: Spooky Halloween Adventure (2026)
+https://streamwish.to/e/4bv2bp2cgvh9
+#EXTINF:-1 tvg-id="tmdb_pel_d6e2becf0eba" tvg-name="El hombre araña 3" tvg-logo="https://image.tmdb.org/t/p/w780/yqQRaD0uBWKLvSVe6LuMveb0ZLv.jpg" group-title="Películas",El hombre araña 3 (2007)
+https://hglink.to/e/pneszwcu4lzs
+#EXTINF:-1 tvg-id="tmdb_pel_304721ae657e" tvg-name="Spider-Man: Un nuevo universo" tvg-logo="https://image.tmdb.org/t/p/w780/9l9exwzYsEtSbtuLHJQoNQVQGp7.jpg" group-title="Películas",Spider-Man: Un nuevo universo (2018)
+https://hglink.to/e/sazxb1sg6al8
+#EXTINF:-1 tvg-id="tmdb_pel_979224be0c81" tvg-name="Policias en Actuación" tvg-logo="https://image.tmdb.org/t/p/w780/bHZ0o9nXyHS9aw4jnJjV6BbGB8T.jpg" group-title="Películas",Policias en Actuación (2026)
+https://hglink.to/e/fq4azad66n3f
+#EXTINF:-1 tvg-id="tmdb_pel_a7f8a5923bb3" tvg-name="Godzilla Minus Zero" tvg-logo="https://image.tmdb.org/t/p/w780/8VKjocpP0EiUiUzTPWwz7TV2kWP.jpg" group-title="Películas",Godzilla Minus Zero (2026)
+https://hglink.to/e/lanvhz24hal6
+#EXTINF:-1 tvg-id="tmdb_pel_7cb0a6813f3c" tvg-name="¡Qué Huevos, Sofía!" tvg-logo="https://image.tmdb.org/t/p/w780/zLiI1brT9rQgMKZpQvlagNpSohQ.jpg" group-title="Películas",¡Qué Huevos, Sofía! (2025)
+https://hglink.to/e/grrnju8r7h1e
+#EXTINF:-1 tvg-id="tmdb_pel_1630420" tvg-name="¡Vaya numerito!" tvg-logo="https://image.tmdb.org/t/p/w500/bA9gZIKZURHgOnQnE3UNVgv8JkR.jpg" group-title="Películas",¡Vaya numerito! (2026)
+https://hgplaycdn.com/e/m3490ehnboy1
+#EXTINF:-1 tvg-id="tmdb_pel_d938d5914f64" tvg-name="Dora: Aventuras mágicas en el Reino de las Sirenas" tvg-logo="https://image.tmdb.org/t/p/w780/8rN5AD747CBhzBBaVR9LaEWylgF.jpg" group-title="Películas",Dora: Aventuras mágicas en el Reino de las Sirenas (2025)
+https://hglink.to/e/kh2qm8hfyu4g
+#EXTINF:-1 tvg-id="tmdb_pel_24c41c14816e" tvg-name="Superheroicos" tvg-logo="https://image.tmdb.org/t/p/w780/5AcJFpvxcqjLNADrCNAUYOsIrQP.jpg" group-title="Películas",Superheroicos (2020)
+https://hglink.to/e/w6o3iyur2y4o
+#EXTINF:-1 tvg-id="tmdb_pel_9705004849b0" tvg-name="Heroico" tvg-logo="https://image.tmdb.org/t/p/w780/tRD18JW9iKqmwkQKvzPYDQetRoI.jpg" group-title="Películas",Heroico (2023)
+https://hglink.to/e/o2avofj4ch00
+#EXTINF:-1 tvg-id="tmdb_pel_28c256af28cb" tvg-name="My Hero Academia: Ahora es tu turno" tvg-logo="https://image.tmdb.org/t/p/w780/8yhktB00MJOO0bztN66SFaJJ7G4.jpg" group-title="Películas",My Hero Academia: Ahora es tu turno (2024)
+https://hglink.to/e/9281qtgz5flw
+#EXTINF:-1 tvg-id="tmdb_pel_1e4ca32bd104" tvg-name="Moana 2" tvg-logo="https://image.tmdb.org/t/p/w780/mLAGAFUrRw9pphjnbnhtG1hASSN.jpg" group-title="Películas",Moana 2 (2024)
+https://hglink.to/e/44f5uwdj9owi
+#EXTINF:-1 tvg-id="tmdb_pel_6b65c75be947" tvg-name="Watchmen: Capítulo 2" tvg-logo="https://image.tmdb.org/t/p/w780/mIYN3HP6U2X7ZkDXT8xM47tXvOx.jpg" group-title="Películas",Watchmen: Capítulo 2 (2024)
+https://hglink.to/e/jso88f4kk0zg
+#EXTINF:-1 tvg-id="tmdb_pel_4052f27f464b" tvg-name="Los Simpson: Santa Homero" tvg-logo="https://image.tmdb.org/t/p/w780/q4nny4lnjnLYzN10EvBBRsJComp.jpg" group-title="Películas",Los Simpson: Santa Homero (2024)
+https://hglink.to/e/w7rhsxp49d3h
+#EXTINF:-1 tvg-id="tmdb_pel_728f1ea383b6" tvg-name="Las aventuras de Dog Man" tvg-logo="https://image.tmdb.org/t/p/w780/lkN3NXopv5QjxgfsKWtXM8cArUj.jpg" group-title="Películas",Las aventuras de Dog Man (2025)
+https://hglink.to/e/yf23wrz25cyb
+#EXTINF:-1 tvg-id="tmdb_pel_258216" tvg-name="Nymphomaniac. Volumen 1" tvg-logo="https://image.tmdb.org/t/p/w500/y3pyIkcXMUv8ToIa3hShqKXDi8F.jpg" group-title="Películas",Nymphomaniac. Volumen 1 (2013)
+https://streamwish.to/e/xdz3g6cu7e9h
+#EXTINF:-1 tvg-id="tmdb_pel_249397" tvg-name="Nymphomaniac. Volumen 2" tvg-logo="https://image.tmdb.org/t/p/w500/bx6iyY3uf1Wn3wUNEFnvAGe5sgW.jpg" group-title="Películas",Nymphomaniac. Volumen 2 (2013)
+https://streamwish.to/e/syzy3djuij5y
+#EXTINF:-1 tvg-id="tmdb_pel_1817773" tvg-name="Alta gama: El caso relojes" tvg-logo="https://image.tmdb.org/t/p/w500/4PpaTlM3cgjfGZJi0Trefjax01L.jpg" group-title="Películas",Alta gama: El caso relojes (2026)
+https://vibuxer.com/e/5qn1g8h7d4ju
+#EXTINF:-1 tvg-id="tmdb_pel_9ae78087e405" tvg-name="Attack on Titan: EL ATAQUE FINAL" tvg-logo="https://image.tmdb.org/t/p/w780/2vKweKp6Nynd4kBiKhOGyP0iSdO.jpg" group-title="Películas",Attack on Titan: EL ATAQUE FINAL (2024)
+https://hglink.to/e/fbyn9mmjtzpd
+#EXTINF:-1 tvg-id="tmdb_pel_b4f0089a17cf" tvg-name="Batman Ninja vs La Liga Yakuza" tvg-logo="https://image.tmdb.org/t/p/w780/3hVjnB5FE4gBrR5rqk42qiBFgGe.jpg" group-title="Películas",Batman Ninja vs La Liga Yakuza (2025)
+https://hglink.to/e/r534kqbcczet
+#EXTINF:-1 tvg-id="tmdb_pel_1570488" tvg-name="La razón de estar contigo: Una Navidad perfecta" tvg-logo="https://image.tmdb.org/t/p/w500/eixA3LDfxqMKpz2L8uIM1kTIJ8g.jpg" group-title="Películas",La razón de estar contigo: Una Navidad perfecta (2026)
+https://morencius.com/embed/a2adi298ni21
+#EXTINF:-1 tvg-id="tmdb_pel_9389c96ceb82" tvg-name="The Simpsons: Yellow Planet" tvg-logo="https://image.tmdb.org/t/p/w154/vshMKR0CMTCQLjbSWN8seEVgPK5.jpg" group-title="Películas",The Simpsons: Yellow Planet (2025)
+https://hglink.to/e/4kfap8pt74s6
+#EXTINF:-1 tvg-id="tmdb_pel_828f493f58f9" tvg-name="Las guerreras k-pop" tvg-logo="https://image.tmdb.org/t/p/w780/6EQMqEmdG5HoGe2zT1WwWUMvVhv.jpg" group-title="Películas",Las guerreras k-pop (2025)
+https://hglink.to/e/2z29zwpegmaf
+#EXTINF:-1 tvg-id="tmdb_pel_271c75d5ffe0" tvg-name="Ben Gen 10" tvg-logo="https://image.tmdb.org/t/p/w780/nxWAw5kaYjSH8EIcUz6VtHj8jyd.jpg" group-title="Películas",Ben Gen 10 (2021)
+https://hglink.to/e/dw32utvieyho
+#EXTINF:-1 tvg-id="tmdb_pel_7249539c7931" tvg-name="Valiente: Una Historia de Tracker" tvg-logo="https://image.tmdb.org/t/p/w780/r3U9MCWTOFtqfdsgyXblOXFEYgy.jpg" group-title="Películas",Valiente: Una Historia de Tracker (2025)
+https://hglink.to/e/je02gi8jlun3
+#EXTINF:-1 tvg-id="tmdb_pel_e05e62175ce6" tvg-name="Batman Azteca: Choque de imperios" tvg-logo="https://image.tmdb.org/t/p/w780/2nifUnsraLRfZL4vWCTi7A92DiN.jpg" group-title="Películas",Batman Azteca: Choque de imperios (2025)
+https://hglink.to/e/ks9yngycdfx6
+#EXTINF:-1 tvg-id="tmdb_pel_828c21e81264" tvg-name="Los Cretinos" tvg-logo="https://image.tmdb.org/t/p/w780/fAeHnC35RtbYLm5tRGLveLa0YvH.jpg" group-title="Películas",Los Cretinos (2025)
+https://hglink.to/e/05dlgzgjoled
+#EXTINF:-1 tvg-id="tmdb_pel_51facbfb33fb" tvg-name="Frankie y Los Monstruos" tvg-logo="https://image.tmdb.org/t/p/w780/cDVSujmGgfDc2lcLX3viGFDcwr.jpg" group-title="Películas",Frankie y Los Monstruos (2025)
+https://hglink.to/e/4clr3bq3tpdh
+#EXTINF:-1 tvg-id="tmdb_pel_0a34fd39888d" tvg-name="El diario de Greg: ¡Esto es el colmo!" tvg-logo="https://image.tmdb.org/t/p/w780/xg6hPJGl130XkJgwWpBagMHojWz.jpg" group-title="Películas",El diario de Greg: ¡Esto es el colmo! (2025)
+https://hglink.to/e/yu3g043klmuk
+#EXTINF:-1 tvg-id="tmdb_pel_adb6528422c7" tvg-name="Zoopocalipsis" tvg-logo="https://image.tmdb.org/t/p/w780/dq9HNsQchADVbzFU3pkkjevuQeM.jpg" group-title="Películas",Zoopocalipsis (2025)
+https://hglink.to/e/0lg9072bmdiy
+#EXTINF:-1 tvg-id="tmdb_pel_6cf59bf8cc49" tvg-name="A Loud House Christmas Movie: Naughty or Nice" tvg-logo="https://image.tmdb.org/t/p/w780/x8etkE8pdopoHx8B8PJrinU01Wz.jpg" group-title="Películas",A Loud House Christmas Movie: Naughty or Nice (2025)
+https://hglink.to/e/fl3ls1j12q9g
+#EXTINF:-1 tvg-id="tmdb_pel_1075cd4581a2" tvg-name="PAW Patrol especial de Navidad" tvg-logo="https://image.tmdb.org/t/p/w780/Aq71BI9YAEhO6GBvsLFjd3SGSDT.jpg" group-title="Películas",PAW Patrol especial de Navidad (2025)
+https://hglink.to/e/3wq8ezjfk7nd
+#EXTINF:-1 tvg-id="tmdb_pel_d9fd1b827638" tvg-name="Super agente Hitpig" tvg-logo="https://image.tmdb.org/t/p/w780/tEpL23MRZGB4nlqeSushk0bIHLg.jpg" group-title="Películas",Super agente Hitpig (2024)
+https://hglink.to/e/vv5kvl92ljty
+#EXTINF:-1 tvg-id="tmdb_pel_82bd5f531911" tvg-name="Wallace y Gromit: La Batalla de los Vegetales" tvg-logo="https://image.tmdb.org/t/p/w780/8qTrKbP4SR8wPllFngvmpK8F9pt.jpg" group-title="Películas",Wallace y Gromit: La Batalla de los Vegetales (2005)
+https://hglink.to/e/ev3mw114odpg
+#EXTINF:-1 tvg-id="tmdb_pel_3c95bd3b00a4" tvg-name="La Familia del Barrio: La Película" tvg-logo="https://image.tmdb.org/t/p/w780/9mOEVJCKUWMxTABooY1U0FSwfi6.jpg" group-title="Películas",La Familia del Barrio: La Película (2024)
+https://hglink.to/e/lf9fivj275uw
+#EXTINF:-1 tvg-id="tmdb_pel_5e4503ad2d1c" tvg-name="Zootopia 2" tvg-logo="https://image.tmdb.org/t/p/w780/LrMBxFwnsMgXTnaWqHYinn3vDN.jpg" group-title="Películas",Zootopia 2 (2025)
+https://hglink.to/e/24b37dkajbdm
+#EXTINF:-1 tvg-id="tmdb_pel_936a96b911cf" tvg-name="GOAT: La cabra que cambió el juego" tvg-logo="https://image.tmdb.org/t/p/w780/3dH7p6eAfzDElYYFKfYWpf9xlsG.jpg" group-title="Películas",GOAT: La cabra que cambió el juego (2026)
+https://hglink.to/e/xwykewyjga2r
+#EXTINF:-1 tvg-id="tmdb_pel_d32682f4093b" tvg-name="Hoppers: Operación castor" tvg-logo="https://image.tmdb.org/t/p/w780/7NRpCaksHX0FEsXCNITOvhq7cZ3.jpg" group-title="Películas",Hoppers: Operación castor (2026)
+https://hglink.to/e/0kl8h1xrn9h5
+#EXTINF:-1 tvg-id="tmdb_pel_f87cd24e3e46" tvg-name="Ne Zha 2: El Renacer del Alma" tvg-logo="https://image.tmdb.org/t/p/w780/rSBlnopTGL6aGpD2gTG1Bfqb2Om.jpg" group-title="Películas",Ne Zha 2: El Renacer del Alma (2025)
+https://hglink.to/e/4d0l35nu831o
+#EXTINF:-1 tvg-id="tmdb_pel_1c2050366d9d" tvg-name="La Gatástrofe de Rocky" tvg-logo="https://image.tmdb.org/t/p/w780/tGOjSMs2S1YFNuJm6YTdoeOxAyi.jpg" group-title="Películas",La Gatástrofe de Rocky (2026)
+https://hglink.to/e/v8qywol6k3lm
+#EXTINF:-1 tvg-id="tmdb_pel_359e4649f33c" tvg-name="Intercambiados" tvg-logo="https://image.tmdb.org/t/p/w780/cFMqLI43ybVFyarJTnfV9YO9KUC.jpg" group-title="Películas",Intercambiados (2026)
+https://hglink.to/e/ktdodzq6d7xp
+#EXTINF:-1 tvg-id="tmdb_pel_e3fe90549846" tvg-name="Gravity Falls: Between the Pines" tvg-logo="https://image.tmdb.org/t/p/w780/ijAvJgPw2zf2LYy56fbFkPiZQDa.jpg" group-title="Películas",Gravity Falls: Between the Pines (2016)
+https://hglink.to/e/kr8hd9unwvfc
+#EXTINF:-1 tvg-id="tmdb_pel_c78b649ea312" tvg-name="La Ladrona Del Tiempo" tvg-logo="https://image.tmdb.org/t/p/w780/rXdvk4yaGD8opGCPgchje5bCrgP.jpg" group-title="Películas",La Ladrona Del Tiempo (2025)
+https://hglink.to/e/2bhnrmpo9kl7
+#EXTINF:-1 tvg-id="tmdb_pel_7e5e54747955" tvg-name="Solo necesitas matar" tvg-logo="https://image.tmdb.org/t/p/w780/6ILkBzgLiwDfhpyWBWKvh8iA35X.jpg" group-title="Películas",Solo necesitas matar (2026)
+https://hglink.to/e/fg1apbxsdbyj
+#EXTINF:-1 tvg-id="tmdb_pel_aaf63460074f" tvg-name="El Drama" tvg-logo="https://image.tmdb.org/t/p/w780/oEdNEIO7641g6ZXJEe6zhQC4Jsj.jpg" group-title="Películas",El Drama (2026)
+https://hglink.to/e/u1f82tjv53vi
+#EXTINF:-1 tvg-id="tmdb_pel_a9bb2befa3a6" tvg-name="¡Ay, mamá!" tvg-logo="https://image.tmdb.org/t/p/w780/7dMgVI5JqbjLloknsF1Vhchenir.jpg" group-title="Películas",¡Ay, mamá! (2026)
+https://hglink.to/e/8u6xjqfvw6tt
+#EXTINF:-1 tvg-id="tmdb_pel_ceb3f0d6788e" tvg-name="Couture: Vidas Entrelazadas" tvg-logo="https://image.tmdb.org/t/p/w780/ld4qJIbe5uYpadtqhxdv7A4173B.jpg" group-title="Películas",Couture: Vidas Entrelazadas (2026)
+https://hglink.to/e/po9k1v6nxylc
+#EXTINF:-1 tvg-id="tmdb_pel_097225f5bbf1" tvg-name="El cuarto pasajero" tvg-logo="https://image.tmdb.org/t/p/w780/nJNxJdD5F3cAXglCtwjumTB5tl7.jpg" group-title="Películas",El cuarto pasajero (2022)
+https://hglink.to/e/0g77g0tibmsf
+#EXTINF:-1 tvg-id="tmdb_pel_07a249abe60f" tvg-name="Michael" tvg-logo="https://image.tmdb.org/t/p/w780/zm0KAbOjlt9eR5y7vDiL2dEOwMl.jpg" group-title="Películas",Michael (2026)
+https://hglink.to/e/ybh43dfagxwk
+#EXTINF:-1 tvg-id="tmdb_pel_2d9696bc8e57" tvg-name="La nana mágica: Nanny McPhee" tvg-logo="https://image.tmdb.org/t/p/w780/i9WlbFMs3PJzopqw4DpmZtxf2FN.jpg" group-title="Películas",La nana mágica: Nanny McPhee (2005)
+https://hglink.to/e/fixvgi1s89mn
+#EXTINF:-1 tvg-id="tmdb_pel_08306b583c64" tvg-name="Mortal Kombat II" tvg-logo="https://image.tmdb.org/t/p/w780/niXSl8jLAZu9fL1ywfNyLGCRXLh.jpg" group-title="Películas",Mortal Kombat II (2026)
+https://hglink.to/e/01e2zs5r337r
+#EXTINF:-1 tvg-id="tmdb_pel_2c8024d47af8" tvg-name="Buena suerte, diviértete, no mueras" tvg-logo="https://image.tmdb.org/t/p/w780/blfTYXDP1luoeku48pVkrZ6Zjwv.jpg" group-title="Películas",Buena suerte, diviértete, no mueras (2026)
+https://hglink.to/e/vjf3r8grs5ag
+#EXTINF:-1 tvg-id="tmdb_pel_ce28b6b6d391" tvg-name="Sueños galácticos" tvg-logo="https://image.tmdb.org/t/p/w780/yeXvd6Sx5CG5NfYHUiNUQEMh6z7.jpg" group-title="Películas",Sueños galácticos (2026)
+https://hglink.to/e/slzf7poq5b4u
+#EXTINF:-1 tvg-id="tmdb_pel_cf19f9bb28fc" tvg-name="Hasta el Límite" tvg-logo="https://image.tmdb.org/t/p/w780/281waI6TPsYIJadE6tjp3Qw6h1a.jpg" group-title="Películas",Hasta el Límite (1997)
+https://hglink.to/e/r9gn4ledsdnq
+#EXTINF:-1 tvg-id="tmdb_pel_75f24dc9a5eb" tvg-name="El Golpe Final - Misdirection" tvg-logo="https://image.tmdb.org/t/p/w780/vJgosLzzHbny5Kls82LnAA3iTfa.jpg" group-title="Películas",El Golpe Final - Misdirection (2026)
+https://hglink.to/e/nfdpu7tcuufh
+#EXTINF:-1 tvg-id="tmdb_pel_6017fb101e7b" tvg-name="Los Simpson: Extreme Makeover: Edición Homero" tvg-logo="https://image.tmdb.org/t/p/w780/s5dbZoWZUmZBYLuq1swTwofygc3.jpg" group-title="Películas",Los Simpson: Extreme Makeover: Edición Homero (2026)
+https://hglink.to/e/xqhhzbdr27u2
+#EXTINF:-1 tvg-id="tmdb_pel_d1a551feb993" tvg-name="La Familia Del Barrio: La Maldición del Quinto Partido" tvg-logo="https://image.tmdb.org/t/p/w780/lGZavJahqfBhaopeeiI4samtqyt.jpg" group-title="Películas",La Familia Del Barrio: La Maldición del Quinto Partido (2026)
+https://hglink.to/e/p9f1vlff71bt
+#EXTINF:-1 tvg-id="tmdb_pel_f05568fc297e" tvg-name="Temporada de Sangre" tvg-logo="https://image.tmdb.org/t/p/w780/lZZu0UEPtEeZ90fkX6i1pmEHOs8.jpg" group-title="Películas",Temporada de Sangre (2025)
+https://hglink.to/e/dlw4bmvbc3b6
+#EXTINF:-1 tvg-id="tmdb_pel_9d93a136305b" tvg-name="Los Simpson: Simpsley" tvg-logo="https://image.tmdb.org/t/p/w780/e0ienqvJZUPbVH7ym0ShQOwhb5z.jpg" group-title="Películas",Los Simpson: Simpsley (2026)
+https://hglink.to/e/c0xshyqe408f
+#EXTINF:-1 tvg-id="tmdb_pel_c8507129bbcf" tvg-name="Proyecto: El Internado" tvg-logo="https://image.tmdb.org/t/p/w780/a2NYMWSDYQPfYYJnu0hK6ZhjA8T.jpg" group-title="Películas",Proyecto: El Internado (2026)
+https://hglink.to/e/6oidbtfyc1vv
+#EXTINF:-1 tvg-id="tmdb_pel_a85317abc416" tvg-name="Normal" tvg-logo="https://image.tmdb.org/t/p/w780/rHjnkuwEdfh31X0E0MofBfMUgi1.jpg" group-title="Películas",Normal (2026)
+https://hglink.to/e/krh0su2yej0k
+#EXTINF:-1 tvg-id="tmdb_pel_87e86fa2d38e" tvg-name="23 000 vidas" tvg-logo="https://image.tmdb.org/t/p/w780/AnNQDqCXcdJrWknQtbBIlvMDboE.jpg" group-title="Películas",23 000 vidas (2026)
+https://hglink.to/e/e3dmdk6mli1a
+#EXTINF:-1 tvg-id="tmdb_pel_d307b308ff19" tvg-name="¡Nunca cambies!" tvg-logo="https://image.tmdb.org/t/p/w780/irO75Uv12rjb9Vao0Me4OJ2NP04.jpg" group-title="Películas",¡Nunca cambies! (2026)
+https://hglink.to/e/n3b5wxrxfoby
+#EXTINF:-1 tvg-id="tmdb_pel_fd53d9d15a3d" tvg-name="The Dink: Pasión por el pickleball" tvg-logo="https://image.tmdb.org/t/p/w780/8zKenqYB6vP8LltnOxfWptpH0vG.jpg" group-title="Películas",The Dink: Pasión por el pickleball (2026)
+https://hglink.to/e/dnrb5a0zzsau
+#EXTINF:-1 tvg-id="tmdb_pel_ace81fbca867" tvg-name="72 horas" tvg-logo="https://image.tmdb.org/t/p/w780/uxUrEaqf7WnDj7UcEWcIE3Xo8hY.jpg" group-title="Películas",72 horas (2026)
+https://hglink.to/e/8px8etz8u3zc
+#EXTINF:-1 tvg-id="tmdb_pel_33c3e9335aaa" tvg-name="Supergirl" tvg-logo="https://image.tmdb.org/t/p/w780/xhei2GX9L2H1eQlrHeFw44VNLd1.jpg" group-title="Películas",Supergirl (2026)
+https://ESrZaEKj9iFIuE8.dramiyos-cdn.com/hls2/01/08478/6k1efp1zon5k_n/master.m3u8?t=TCqZk3uRY_zMgs3mnXw-DJdwZG10Inw2jI8uWhcNays&s=1795490194&e=129600&f=42392869&srv=lwe8cfmjpc03&i=0.4&sp=500&p1=lwe8cfmjpc03&p2=lwe8cfmjpc03&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_570b1df230a9" tvg-name="Soulm8te" tvg-logo="https://image.tmdb.org/t/p/w780/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg" group-title="Películas",Soulm8te (2026)
+https://hglink.to/e/46azdswuodpw
+#EXTINF:-1 tvg-id="tmdb_pel_59d23cacc800" tvg-name="Snoopy presenta: Hogar, dulce hogar" tvg-logo="https://image.tmdb.org/t/p/w780/d4yUl1kF9CvC5izhDAPEeBqrd9C.jpg" group-title="Películas",Snoopy presenta: Hogar, dulce hogar (2026)
+https://hglink.to/e/0g1t7h0o0e0q
+#EXTINF:-1 tvg-id="tmdb_pel_d7c940b10e5c" tvg-name="Evil Dead: En llamas" tvg-logo="https://image.tmdb.org/t/p/w780/p6Fe34oDVmyE4LYp6sRQr8lZ45N.jpg" group-title="Películas",Evil Dead: En llamas (2026)
+https://hglink.to/e/v52nuu441a17
+#EXTINF:-1 tvg-id="tmdb_pel_de157d86786d" tvg-name="La Última Casa" tvg-logo="https://image.tmdb.org/t/p/w780/we7cyd4WZrXlAa5vEU0RZ9vX5DU.jpg" group-title="Películas",La Última Casa (2026)
+https://hglink.to/e/4dy26xespw9v
+#EXTINF:-1 tvg-id="tmdb_pel_8367ff0715dd" tvg-name="Engendro" tvg-logo="https://image.tmdb.org/t/p/w780/cVQFWGIt5PNw3p7AcQOq2Eg39G.jpg" group-title="Películas",Engendro (2026)
+https://hglink.to/e/861qgaur9q7x
+#EXTINF:-1 tvg-id="tmdb_pel_355689f896a4" tvg-name="Un hijo propio" tvg-logo="https://image.tmdb.org/t/p/w780/AqFRon8p9ffsxD55tp6gKi24cMc.jpg" group-title="Películas",Un hijo propio (2026)
+https://hglink.to/e/is35t2rz4l9h
+#EXTINF:-1 tvg-id="tmdb_pel_08c74e73bf4d" tvg-name="Mi mejor amigo, su novia y yo" tvg-logo="https://image.tmdb.org/t/p/w780/slZ1c32UqVgl94XV3CMDFjiZdTZ.jpg" group-title="Películas",Mi mejor amigo, su novia y yo (2026)
+https://hglink.to/e/s0dsjnbxvqzo
+#EXTINF:-1 tvg-id="tmdb_pel_5a8b534d74a2" tvg-name="Jackass: La última y nos vamos" tvg-logo="https://image.tmdb.org/t/p/w780/15Hs6RG2V4zOEJKi8zRazYqQ5PQ.jpg" group-title="Películas",Jackass: La última y nos vamos (2026)
+https://hglink.to/e/55rf8b8s528z
+#EXTINF:-1 tvg-id="tmdb_pel_d235bc2375fc" tvg-name="Nando entre dos mundos: Una película de Sintonía" tvg-logo="https://image.tmdb.org/t/p/w780/je4LBf3DYnGmZSqWmTPdk8H0k8g.jpg" group-title="Películas",Nando entre dos mundos: Una película de Sintonía (2026)
+https://hglink.to/e/6u3thjtipfw1
+#EXTINF:-1 tvg-id="tmdb_pel_f0a4ecc3b12a" tvg-name="Minions & Monstruos" tvg-logo="https://image.tmdb.org/t/p/w780/uNtBRRLNsCiCcqccv3CMWPx5Xz.jpg" group-title="Películas",Minions & Monstruos (2026)
+https://hglink.to/e/at1q63b2zr47
+#EXTINF:-1 tvg-id="tmdb_pel_9bf7b7447750" tvg-name="Quinze Dias" tvg-logo="https://image.tmdb.org/t/p/w780/f52tZybwHnomYCkRhe9rHMSEz5j.jpg" group-title="Películas",Quinze Dias (2026)
+https://hglink.to/e/lkbdcd012v7q
+#EXTINF:-1 tvg-id="tmdb_pel_bb07a950e06c" tvg-name="La captura" tvg-logo="https://image.tmdb.org/t/p/w780/my8euQR37XeJ8lfLz3XgBR03R45.jpg" group-title="Películas",La captura (2026)
+https://hglink.to/e/o7shymsy88fy
+#EXTINF:-1 tvg-id="tmdb_pel_9862bc0a30d8" tvg-name="Código: Venganza" tvg-logo="https://image.tmdb.org/t/p/w780/iHPYm59D7kF8yQr03hewusoyNET.jpg" group-title="Películas",Código: Venganza (2026)
+https://hglink.to/e/gshzq2oho5hj
+#EXTINF:-1 tvg-id="tmdb_pel_3cd8361d5a22" tvg-name="Animales" tvg-logo="https://image.tmdb.org/t/p/w780/9fbZdiOI9fRinl44mNm3CYgEtYR.jpg" group-title="Películas",Animales (2026)
+https://hglink.to/e/wc1v6sl8v1be
+#EXTINF:-1 tvg-id="tmdb_pel_9ab30e86ab13" tvg-name="La asistente de la morgue" tvg-logo="https://image.tmdb.org/t/p/w780/6wVW8SnkRhIAPPk8QqFuf45kRt8.jpg" group-title="Películas",La asistente de la morgue (2026)
+https://hglink.to/e/o25z1f2jtg12
+#EXTINF:-1 tvg-id="tmdb_pel_3afb07a66b9c" tvg-name="Una Mujer sin Pasado" tvg-logo="https://image.tmdb.org/t/p/w780/bf9ojBGbivquotOyAE2y669rYVO.jpg" group-title="Películas",Una Mujer sin Pasado (2026)
+https://hglink.to/e/hmdszfirmh2f
+#EXTINF:-1 tvg-id="tmdb_pel_25bedf873c43" tvg-name="Una mirada extendida a Grand Theft Auto VI" tvg-logo="https://image.tmdb.org/t/p/w780/923Rlahei29QkKDFSKXoGAu6Uj7.jpg" group-title="Películas",Una mirada extendida a Grand Theft Auto VI (2026)
+https://hglink.to/e/blvnrnnl0dap
+#EXTINF:-1 tvg-id="tmdb_pel_d02f791c7ece" tvg-name="Coyote vs. Acme" tvg-logo="https://image.tmdb.org/t/p/w780/e4P8CIoffzsyjTm9e6U87Mng2CU.jpg" group-title="Películas",Coyote vs. Acme (2026)
+https://hglink.to/e/d1oru6c8ebwx
+#EXTINF:-1 tvg-id="tmdb_pel_5b3404c0db2f" tvg-name="La Granja" tvg-logo="https://image.tmdb.org/t/p/w780/71ck2GMBJAwrnjUmUxpPyUAp7Yp.jpg" group-title="Películas",La Granja (2006)
+https://hglink.to/e/v28zy9iynibw
+#EXTINF:-1 tvg-id="tmdb_pel_2ca57cd61e1f" tvg-name="Mentes Brillantes" tvg-logo="https://image.tmdb.org/t/p/w780/bc91LcW7Yce2oKJ6K1sOUTTMMHf.jpg" group-title="Películas",Mentes Brillantes (2020)
+https://hglink.to/e/cyiwi8ontbyl
+#EXTINF:-1 tvg-id="tmdb_pel_ab5e535f5c46" tvg-name="Gandhari" tvg-logo="https://image.tmdb.org/t/p/w780/hCHei97aPYCCsh4vicz9X0wmdFV.jpg" group-title="Películas",Gandhari (2026)
+https://hglink.to/e/xpuydh0nmbup
+#EXTINF:-1 tvg-id="tmdb_pel_45394bc03fad" tvg-name="LEGO Star Wars: The Mandalorian" tvg-logo="https://image.tmdb.org/t/p/w780/6sUsn029xHGQxO8VAJXfYcHmKB7.jpg" group-title="Películas",LEGO Star Wars: The Mandalorian (2026)
+https://hglink.to/e/c15w9q9dt4up
+#EXTINF:-1 tvg-id="tmdb_pel_fc7d06a4c67a" tvg-name="Mayday" tvg-logo="https://image.tmdb.org/t/p/w780/i3bkXZa5Ut1uuhKa0f0GmtXdLD3.jpg" group-title="Películas",Mayday (2026)
+https://hglink.to/e/9jezrb6p9qu6
+#EXTINF:-1 tvg-id="tmdb_pel_0854c3ab22e8" tvg-name="Hot Spot" tvg-logo="https://image.tmdb.org/t/p/w780/42egzT6e4CIEdrEo4Xc31DKyGjA.jpg" group-title="Películas",Hot Spot (2026)
+https://hglink.to/e/3l4qlz9dj1fc
+#EXTINF:-1 tvg-id="tmdb_pel_4a7711e0ba43" tvg-name="Paw Patrol: La dino película" tvg-logo="https://image.tmdb.org/t/p/w780/fcBc0yfACuTU9oX9cm54IrFJzEW.jpg" group-title="Películas",Paw Patrol: La dino película (2026)
+https://hglink.to/e/77zdodka93dq
+#EXTINF:-1 tvg-id="tmdb_pel_1aee9f51413f" tvg-name="¿Por Qué Nos Casamos?" tvg-logo="https://image.tmdb.org/t/p/w780/v50wHYlCX57A2tpAmV6NQYrKbvz.jpg" group-title="Películas",¿Por Qué Nos Casamos? (2007)
+https://hglink.to/e/4ce9cnxsppfj
+#EXTINF:-1 tvg-id="tmdb_pel_49bc77de5cae" tvg-name="Supremacía Quántica" tvg-logo="https://image.tmdb.org/t/p/w780/gytLKZR6X3w8iwpgPuzILY77Wda.jpg" group-title="Películas",Supremacía Quántica (2026)
+https://hglink.to/e/lxbetl9stscp
+#EXTINF:-1 tvg-id="tmdb_pel_bc3816a667df" tvg-name="Moana" tvg-logo="https://image.tmdb.org/t/p/w780/6WWJiE7Dwj63H122IOG2htJsCGP.jpg" group-title="Películas",Moana (2026)
+https://hglink.to/e/smu1ewvd22j2
+#EXTINF:-1 tvg-id="tmdb_pel_a8a8a2c40ad0" tvg-name="Gracias, equipo" tvg-logo="https://image.tmdb.org/t/p/w780/8qDW83ImLRREI5PruuZvl4crm99.jpg" group-title="Películas",Gracias, equipo (2026)
+https://hglink.to/e/mf3cf9ooagoy
+#EXTINF:-1 tvg-id="tmdb_pel_8e61c212a7ca" tvg-name="Hasta el Fin del Mundo" tvg-logo="https://image.tmdb.org/t/p/w780/kwuQPxbJPfjU0TKXcVpdzJ0RvJ5.jpg" group-title="Películas",Hasta el Fin del Mundo (2026)
+https://hglink.to/e/cujfbd6gqm0f
+#EXTINF:-1 tvg-id="tmdb_pel_755790282447" tvg-name="El final de la Calle Oak" tvg-logo="https://image.tmdb.org/t/p/w780/jPBfFTwmgco94oS9ikdt9tqHsxm.jpg" group-title="Películas",El final de la Calle Oak (2026)
+https://hglink.to/e/7cmqswxecuqx
+#EXTINF:-1 tvg-id="tmdb_pel_b13a7d5f698e" tvg-name="La última bala" tvg-logo="https://image.tmdb.org/t/p/w780/eB3hWY62tpjjR8Be8Jl8tQF444A.jpg" group-title="Películas",La última bala (2026)
+https://hglink.to/e/csrw4949x0z4
+#EXTINF:-1 tvg-id="tmdb_pel_52bc23991735" tvg-name="La hipótesis del amor" tvg-logo="https://image.tmdb.org/t/p/w780/ylrSdW6fZYwaInYH6WAqvIEnSiV.jpg" group-title="Películas",La hipótesis del amor (2026)
+https://hglink.to/e/baekhxu7wxgs
+#EXTINF:-1 tvg-id="tmdb_pel_27ebb31b2bb0" tvg-name="Luger" tvg-logo="https://image.tmdb.org/t/p/w780/xGlgD620bvo6vdnb14GJruoHnP2.jpg" group-title="Películas",Luger (2025)
+https://hglink.to/e/e332dl3ywor9
+#EXTINF:-1 tvg-id="tmdb_pel_6a0cb0c86a8c" tvg-name="Rabbit Trap" tvg-logo="https://image.tmdb.org/t/p/w780/sKnwnnmBpjo9BEskHtja6ToXUV1.jpg" group-title="Películas",Rabbit Trap (2025)
+https://hglink.to/e/06jfce5v1hp8
+#EXTINF:-1 tvg-id="tmdb_pel_f0d3c04db000" tvg-name="La muerte de Robin Hood" tvg-logo="https://image.tmdb.org/t/p/w780/pC2hVl4J522GcMVc5OghRHSs0tq.jpg" group-title="Películas",La muerte de Robin Hood (2026)
+https://hglink.to/e/7v9yh76yfj0a
+#EXTINF:-1 tvg-id="tmdb_pel_4b10d7632368" tvg-name="Spidey y Los Vengadores: ¡Superequipo Halloween!" tvg-logo="https://image.tmdb.org/t/p/w780/nLhj8GhpL7njlalnIW4DIZyXyaa.jpg" group-title="Películas",Spidey y Los Vengadores: ¡Superequipo Halloween! (2026)
+https://hglink.to/e/9mrlwv6i0b7z
+#EXTINF:-1 tvg-id="tmdb_pel_381240be3975" tvg-name="LifeHack" tvg-logo="https://image.tmdb.org/t/p/w780/ab8uFG6L3gKnog7ntrUdgo28hzK.jpg" group-title="Películas",LifeHack (2026)
+https://hglink.to/e/7lwz7k0mjkyd
+#EXTINF:-1 tvg-id="tmdb_pel_bda656c10768" tvg-name="Entrega al límite" tvg-logo="https://image.tmdb.org/t/p/w780/gxrGVQdFmc3xxVn6UyY31ZjqM0s.jpg" group-title="Películas",Entrega al límite (2026)
+https://hglink.to/e/l986rrxk88ig
+#EXTINF:-1 tvg-id="tmdb_pel_2db44af10c3f" tvg-name="No dejes a los niños solos" tvg-logo="https://image.tmdb.org/t/p/w780/w01yTCLE2nCSj8IMxUjrc8vIwQ9.jpg" group-title="Películas",No dejes a los niños solos (2026)
+https://hglink.to/e/j2g2t876sel4
+#EXTINF:-1 tvg-id="tmdb_pel_2c63298cafb8" tvg-name="La negociación" tvg-logo="https://image.tmdb.org/t/p/w780/s3jwAo3eqhfjcqwaztGXUfRk8aJ.jpg" group-title="Películas",La negociación (2026)
+https://hglink.to/e/fxtjvdqt9929
+#EXTINF:-1 tvg-id="tmdb_pel_340795bec403" tvg-name="El Guardián del Zoológico" tvg-logo="https://image.tmdb.org/t/p/w780/LAQu2Duelc6cYtg19uT6DAYR56.jpg" group-title="Películas",El Guardián del Zoológico (2011)
+https://hglink.to/e/euvy04ufqs18
+#EXTINF:-1 tvg-id="tmdb_pel_927068510276" tvg-name="Las chicas solo quieren venganza" tvg-logo="https://image.tmdb.org/t/p/w780/h1Pwk8HPWKjtUnqgGbbdjGe37rh.jpg" group-title="Películas",Las chicas solo quieren venganza (2026)
+https://hglink.to/e/1fi2nwtpf3ib
+#EXTINF:-1 tvg-id="tmdb_pel_bda71e656a7a" tvg-name="Quiero Tu Sexo" tvg-logo="https://image.tmdb.org/t/p/w780/mxR2Zyp8prEnjgBFzqZnaWZI73W.jpg" group-title="Películas",Quiero Tu Sexo (2026)
+https://hglink.to/e/e3sxa7euahvs
+#EXTINF:-1 tvg-id="tmdb_pel_94c42b8052e6" tvg-name="Relajadas y muy peligrosas" tvg-logo="https://image.tmdb.org/t/p/w780/A4U09EKvmST1aj1mFmaEweVOKPc.jpg" group-title="Películas",Relajadas y muy peligrosas (2026)
+https://hglink.to/e/g21tbsa20ll4
+#EXTINF:-1 tvg-id="tmdb_pel_140192ce2a37" tvg-name="La señal del apocalipsis" tvg-logo="https://image.tmdb.org/t/p/w780/m9DdeZxtfuHNz3Dv9RWS1KFo5uz.jpg" group-title="Películas",La señal del apocalipsis (2026)
+https://hglink.to/e/g2zbajztjedj
+#EXTINF:-1 tvg-id="tmdb_pel_588cae6ca2ad" tvg-name="Devorador de Almas" tvg-logo="https://image.tmdb.org/t/p/w780/7rbcPfN9nOWMCTbeIJvTed5prBi.jpg" group-title="Películas",Devorador de Almas (2026)
+https://hglink.to/e/xlyprialgnhp
+#EXTINF:-1 tvg-id="tmdb_pel_b8aa19b0c5bb" tvg-name="Esto no es un simulacro" tvg-logo="https://image.tmdb.org/t/p/w780/w9hlWR9jOVQPiWuMrWqDBirkfmI.jpg" group-title="Películas",Esto no es un simulacro (2026)
+https://hglink.to/e/aja32lw7e36k
+#EXTINF:-1 tvg-id="tmdb_pel_7e206ae86c7b" tvg-name="Barbie en El Cascanueces" tvg-logo="https://image.tmdb.org/t/p/w780/3M5fjV6Pze7zC6suGQAG2MWI2fk.jpg" group-title="Películas",Barbie en El Cascanueces (2001)
+https://hglink.to/e/5herzsu5pobc
+#EXTINF:-1 tvg-id="tmdb_pel_93285aec5371" tvg-name="The Isolate Thief" tvg-logo="https://image.tmdb.org/t/p/w780/8pTezPLXdP6wz3Vh9y0kBy6W5R1.jpg" group-title="Películas",The Isolate Thief (2026)
+https://hglink.to/e/27sxzs8j1u8l
+#EXTINF:-1 tvg-id="tmdb_pel_14f71961a4e7" tvg-name="Lars y la chica real" tvg-logo="https://image.tmdb.org/t/p/w780/vFSHXRpFQe0nni585tdrCKQfJwR.jpg" group-title="Películas",Lars y la chica real (2007)
+https://hglink.to/e/4o1r41tt0x5h
+#EXTINF:-1 tvg-id="tmdb_pel_b72267bd403a" tvg-name="Los Tuyos, Los Míos y Los Nuestros" tvg-logo="https://image.tmdb.org/t/p/w780/dcFDtjzr9XDoRoWBtHKlq9Ii99Q.jpg" group-title="Películas",Los Tuyos, Los Míos y Los Nuestros (2005)
+https://hglink.to/e/ifgo54rl19yp
+#EXTINF:-1 tvg-id="tmdb_pel_a6fb3920fee7" tvg-name="Luna de miel en familia" tvg-logo="https://image.tmdb.org/t/p/w780/uKxwN7cNbRlgBR1Rmny58Jd5wut.jpg" group-title="Películas",Luna de miel en familia (2014)
+https://hglink.to/e/8f2jj9146v5b
+#EXTINF:-1 tvg-id="tmdb_pel_6236c4056936" tvg-name="Guardianes de la galaxia" tvg-logo="https://image.tmdb.org/t/p/w780/zqZNnuMtrmK99Xux91KiCdnZxgb.jpg" group-title="Películas",Guardianes de la galaxia (2014)
+https://hglink.to/e/kh1h8ve23vh9
+#EXTINF:-1 tvg-id="tmdb_pel_52588bbbfc91" tvg-name="Un hombre abandonado" tvg-logo="https://image.tmdb.org/t/p/w780/thCxPHUksWBiPDJ0Kj4zrzYhQvo.jpg" group-title="Películas",Un hombre abandonado (2025)
+https://hglink.to/e/k83r7n5plok7
+#EXTINF:-1 tvg-id="tmdb_pel_4ab4c67cd97e" tvg-name="El Grinch" tvg-logo="https://image.tmdb.org/t/p/w780/eCHNCoat9L0Q3p4XjBQqV2Zn7Ux.jpg" group-title="Películas",El Grinch (2018)
+https://hglink.to/e/skol5kle5har
+#EXTINF:-1 tvg-id="tmdb_pel_73e865589a65" tvg-name="Mi villano favorito 4" tvg-logo="https://image.tmdb.org/t/p/w780/iE9Pi1hkiLUm88uF7o9L9Yzl4lW.jpg" group-title="Películas",Mi villano favorito 4 (2024)
+https://hglink.to/e/fuf109t37bmc
+#EXTINF:-1 tvg-id="tmdb_pel_c78d2b529b14" tvg-name="Piratas del Caribe 5: La Venganza de Salazar" tvg-logo="https://image.tmdb.org/t/p/w780/net3hZOe33XbieLzVkfJsQEdig2.jpg" group-title="Películas",Piratas del Caribe 5: La Venganza de Salazar (2017)
+https://hglink.to/e/o5uq9bgo01h9
+#EXTINF:-1 tvg-id="tmdb_pel_829f4de95168" tvg-name="Plankton: La película" tvg-logo="https://image.tmdb.org/t/p/w780/fCvwQJVcbjNub2PiKzZmQXR7i1I.jpg" group-title="Películas",Plankton: La película (2025)
+https://hglink.to/e/rtp6pf1xareh
+#EXTINF:-1 tvg-id="tmdb_pel_c96d55e9bb36" tvg-name="Avatar: Aang, El último Maestro Aire" tvg-logo="https://image.tmdb.org/t/p/w780/e2VzQmZufeY3BPH0zWtIyr07Z7w.jpg" group-title="Películas",Avatar: Aang, El último Maestro Aire (2026)
+https://hglink.to/e/hbum9ni5cyij
+#EXTINF:-1 tvg-id="tmdb_pel_b0306b9469e2" tvg-name="El cadáver de la novia" tvg-logo="https://image.tmdb.org/t/p/w780/nf58Ni0DPP9KY5tEMo2lAyUIYU3.jpg" group-title="Películas",El cadáver de la novia (2005)
+https://hglink.to/e/07odc30cs0hi
+#EXTINF:-1 tvg-id="tmdb_pel_c5493ec6d7bd" tvg-name="365 días: Aquel Día" tvg-logo="https://image.tmdb.org/t/p/w780/k3J2GdYxhR6U2RfsHZOsmHVKW7m.jpg" group-title="Películas",365 días: Aquel Día (2022)
+https://hglink.to/e/m8ojd3j07gj5
+#EXTINF:-1 tvg-id="tmdb_pel_49c07adfcd8f" tvg-name="Scream 6" tvg-logo="https://image.tmdb.org/t/p/w780/lZZxaXiHhm47gpq9iJgstDbiSlY.jpg" group-title="Películas",Scream 6 (2023)
+https://hglink.to/e/fmmwz2v0ijil
+#EXTINF:-1 tvg-id="tmdb_pel_384f9e02085f" tvg-name="The Punisher: La última muerte" tvg-logo="https://image.tmdb.org/t/p/w780/qkyqQqQN8HAkLezR6xWTYzz6Icv.jpg" group-title="Películas",The Punisher: La última muerte (2026)
+https://hglink.to/e/3oo4vpf80pjx
+#EXTINF:-1 tvg-id="tmdb_pel_07215f77e536" tvg-name="Amos del Universo" tvg-logo="https://image.tmdb.org/t/p/w780/bY9y1kR336h94xBiNvzkhG8FyP.jpg" group-title="Películas",Amos del Universo (2026)
+https://hglink.to/e/mpm7cfhlmlnb
+#EXTINF:-1 tvg-id="tmdb_pel_81802938f9e3" tvg-name="Mi villano favorito" tvg-logo="https://image.tmdb.org/t/p/w780/opIScoQb0ODZzatdwC9xcsjeXmz.jpg" group-title="Películas",Mi villano favorito (2010)
+https://hglink.to/e/in7fq79856ld
+#EXTINF:-1 tvg-id="tmdb_pel_1a580b98ab7c" tvg-name="Buscando a Nemo" tvg-logo="https://image.tmdb.org/t/p/w780/kffFhbSRF20sY7DiqWcFWAxi58K.jpg" group-title="Películas",Buscando a Nemo (2003)
+https://hglink.to/e/i6vjnpw7l4om
+#EXTINF:-1 tvg-id="tmdb_pel_293300b3732a" tvg-name="Hotel Transylvania" tvg-logo="https://image.tmdb.org/t/p/w780/zvWlwBGQWuJ0wog65q1uS37BApC.jpg" group-title="Películas",Hotel Transylvania (2012)
+https://hglink.to/e/drhxhvl0qdqs
+#EXTINF:-1 tvg-id="tmdb_pel_a2cfbd5d6a62" tvg-name="Shimmer" tvg-logo="https://image.tmdb.org/t/p/w780/fuH4hYtq2WCURX8zy5ez2ijiaBb.jpg" group-title="Películas",Shimmer (2021)
+https://hglink.to/e/f5ibbunis5r6
+#EXTINF:-1 tvg-id="tmdb_pel_1997a243eb62" tvg-name="Scooby-Doo y el monstruo del lago Ness" tvg-logo="https://image.tmdb.org/t/p/w780/xOfR8r6J5wFhuXPly16CVPWONV2.jpg" group-title="Películas",Scooby-Doo y el monstruo del lago Ness (2004)
+https://hglink.to/e/dehnp6ccidkh
+#EXTINF:-1 tvg-id="tmdb_pel_7bd3e4eee055" tvg-name="A Date with Deception" tvg-logo="https://image.tmdb.org/t/p/w780/pO2qwy63X17ii7Qj4zCyZf9v4Mf.jpg" group-title="Películas",A Date with Deception (2023)
+https://hglink.to/e/q1v4eos69dey
+#EXTINF:-1 tvg-id="tmdb_pel_422b097572c9" tvg-name="Metegol" tvg-logo="https://image.tmdb.org/t/p/w780/JsVAm9FAw1A9qlTw3zNNR8zhLP.jpg" group-title="Películas",Metegol (2013)
+https://hglink.to/e/kp5zsvogkxu4
+#EXTINF:-1 tvg-id="tmdb_pel_4dcb2ec03f95" tvg-name="Maléfica" tvg-logo="https://image.tmdb.org/t/p/w780/i8qn2A0Qfjj45EXlZVt92WnX7iH.jpg" group-title="Películas",Maléfica (2014)
+https://hglink.to/e/37h5yxtiu9nv
+#EXTINF:-1 tvg-id="tmdb_pel_7b4a2f9238d1" tvg-name="Al filo del mañana" tvg-logo="https://image.tmdb.org/t/p/w780/vNjwi0STOwzmwE9laZSMYYh2JPE.jpg" group-title="Películas",Al filo del mañana (2014)
+https://hglink.to/e/7ix2ykexp89h
+#EXTINF:-1 tvg-id="tmdb_pel_7022eac98f20" tvg-name="Mickey, Donald, Goofy: Los tres mosqueteros" tvg-logo="https://image.tmdb.org/t/p/w780/5Ksryc9HHjSikRJNaX4LvBThROS.jpg" group-title="Películas",Mickey, Donald, Goofy: Los tres mosqueteros (2004)
+https://hglink.to/e/n3qs01w1kxq1
+#EXTINF:-1 tvg-id="tmdb_pel_19c4479d9a5e" tvg-name="Tammy: Fuera de control" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/efsVMziwE9BNTDX5fNmYVA5oAzJ.jpg" group-title="Películas",Tammy: Fuera de control (2014)
+https://hglink.to/e/bagy5x7l629u
+#EXTINF:-1 tvg-id="tmdb_pel_b145dafcbefd" tvg-name="Avatar: Fuego y ceniza" tvg-logo="https://image.tmdb.org/t/p/w780/coJkkPBDeBsYecxoqMnZm8TKlBL.jpg" group-title="Películas",Avatar: Fuego y ceniza (2025)
+https://hglink.to/e/ihr9tcwnrb7j
+#EXTINF:-1 tvg-id="tmdb_pel_4d140ec6c671" tvg-name="Avengers: Endgame" tvg-logo="https://image.tmdb.org/t/p/w780/uIPTS25whXkAAfRqptuPX4y4XiS.jpg" group-title="Películas",Avengers: Endgame (2019)
+https://hglink.to/e/h5qga04p5nze
+#EXTINF:-1 tvg-id="tmdb_pel_2fdf1f0df274" tvg-name="Avengers: Los Vengadores" tvg-logo="https://image.tmdb.org/t/p/w780/cWNIua1iPA4kGyQxJGvnx7UIzoT.jpg" group-title="Películas",Avengers: Los Vengadores (2012)
+https://hglink.to/e/rwticrrap6vo
+#EXTINF:-1 tvg-id="tmdb_pel_974be29111fb" tvg-name="M3GAN 2.0" tvg-logo="https://image.tmdb.org/t/p/w780/6tPr2pXIpqIldCSTKUt6GCSyvnf.jpg" group-title="Películas",M3GAN 2.0 (2025)
+https://hglink.to/e/c3a2xdqn8z6i
+#EXTINF:-1 tvg-id="tmdb_pel_64a9075e1691" tvg-name="Gato con Botas: El último deseo" tvg-logo="https://image.tmdb.org/t/p/w780/b5Jb7GoQaqIXy4VEdnQa0UrQZI.jpg" group-title="Películas",Gato con Botas: El último deseo (2022)
+https://hglink.to/e/nxlh7yft8sko
+#EXTINF:-1 tvg-id="tmdb_pel_48e2f3788ce6" tvg-name="Scary Movie: Terroríficamente incorrecta" tvg-logo="https://image.tmdb.org/t/p/w780/cAvdDPtiuVCauhjCwqK4EX2woHL.jpg" group-title="Películas",Scary Movie: Terroríficamente incorrecta (2026)
+https://hglink.to/e/vp0m09ktn2tb
+#EXTINF:-1 tvg-id="tmdb_pel_66ed02ee111a" tvg-name="La Odisea" tvg-logo="https://image.tmdb.org/t/p/w780/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg" group-title="Películas",La Odisea (2026)
+https://ESrZaEKj9iFIuE8.dramiyos-cdn.com/hls2/01/08782/a0a2ql048wqo_n/master.m3u8?t=6zz5_f_4OH-8wzVjyuRNk4FzfSQRk-y58Blw8jEpWb8&s=1795480404&e=129600&f=43911286&srv=5TICbOQKpSaA&i=0.4&sp=500&p1=5TICbOQKpSaA&p2=5TICbOQKpSaA&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_675353" tvg-name="Sonic 2: La película" tvg-logo="https://image.tmdb.org/t/p/w500/sJiHVM0A3OXDVxl4Z6a7ihMPHfm.jpg" group-title="Películas",Sonic 2: La película (2022)
+https://callistanise.com/v/aas00sainrsi
+#EXTINF:-1 tvg-id="tmdb_pel_454626" tvg-name="Sonic: La película" tvg-logo="https://image.tmdb.org/t/p/w500/rK25c71fYVi0Bv7RrTChK7NAQjC.jpg" group-title="Películas",Sonic: La película (2020)
+https://peytonepre.com/v/369tsb0uvv7l
+#EXTINF:-1 tvg-id="tmdb_pel_939243" tvg-name="Sonic 3: La película" tvg-logo="https://image.tmdb.org/t/p/w500/3aDWCRXLYOCuxjrjiPfLd79tcI6.jpg" group-title="Películas",Sonic 3: La película (2024)
+https://callistanise.com/v/eys951yh014f
+#EXTINF:-1 tvg-id="tmdb_pel_0d4fab000dbd" tvg-name="Una película de Minecraft" tvg-logo="https://image.tmdb.org/t/p/w780/rZYYmjgyF5UP1AVsvhzzDOFLCwG.jpg" group-title="Películas",Una película de Minecraft (2025)
+https://hglink.to/e/b4whkh9uxwnh
+#EXTINF:-1 tvg-id="tmdb_pel_5ca7ceffc249" tvg-name="Nadie 2" tvg-logo="https://image.tmdb.org/t/p/w780/21agmmYf9mJo8QuphtkZA3R4gsG.jpg" group-title="Películas",Nadie 2 (2025)
+https://hglink.to/e/agewbn974iwc
+#EXTINF:-1 tvg-id="tmdb_pel_13b38bdca4e8" tvg-name="Demon Slayer: Kimetsu no Yaiba Castillo infinito" tvg-logo="https://image.tmdb.org/t/p/w780/6N21gcFbhT4ocdTU4MGREAaM5Vz.jpg" group-title="Películas",Demon Slayer: Kimetsu no Yaiba Castillo infinito (2025)
+https://hglink.to/e/zuawrdqw1gqj
+#EXTINF:-1 tvg-id="tmdb_pel_6aa60222d6da" tvg-name="Christy" tvg-logo="https://image.tmdb.org/t/p/w780/xnrCSPQPIeoCwXfCPo93dK7NqLG.jpg" group-title="Películas",Christy (2025)
+https://hglink.to/e/u6b5dp0o1j6y
+#EXTINF:-1 tvg-id="tmdb_pel_3a676989c733" tvg-name="El Joven Washington" tvg-logo="https://image.tmdb.org/t/p/w780/cpY0vz53hWon3N7zJ4XTSkxAEUd.jpg" group-title="Películas",El Joven Washington (2026)
+https://hglink.to/e/vap95rl2s3az
+#EXTINF:-1 tvg-id="tmdb_pel_3e34ca1513cf" tvg-name="México 86" tvg-logo="https://image.tmdb.org/t/p/w780/ie0evW3npWrB25prNSKOdlEamSd.jpg" group-title="Películas",México 86 (2026)
+https://hglink.to/e/upqvesln8o2m
+#EXTINF:-1 tvg-id="tmdb_pel_ab9d8162b3a3" tvg-name="Ninja Wars: BlackFox vs Shogun's Ninja" tvg-logo="https://image.tmdb.org/t/p/w780/1lkVoZZiZ6LIKCEeCojblCf8eYP.jpg" group-title="Películas",Ninja Wars: BlackFox vs Shogun's Ninja (2026)
+https://hglink.to/e/i21a94cw5lnx
+#EXTINF:-1 tvg-id="tmdb_pel_4b29fdc2fbbd" tvg-name="El hombre que desafió al rey" tvg-logo="https://image.tmdb.org/t/p/w780/f2qc3mE7V8R7yAXBBB822mVZblo.jpg" group-title="Películas",El hombre que desafió al rey (2026)
+https://hglink.to/e/elzmw2vsa1ky
+#EXTINF:-1 tvg-id="tmdb_pel_6e0c732dd758" tvg-name="La Leyenda Del Dragon Blanco" tvg-logo="https://image.tmdb.org/t/p/w780/zCV1Uq4XiBWbKVwmxnSRLya8CZV.jpg" group-title="Películas",La Leyenda Del Dragon Blanco (2026)
+https://hglink.to/e/8necssdsztp7
+#EXTINF:-1 tvg-id="tmdb_pel_882694084fd7" tvg-name="Tadeo Jones y La Lámpara Maravillosa" tvg-logo="https://image.tmdb.org/t/p/w780/71G1b8bqa7gzP9yU7q2fgNf2t0D.jpg" group-title="Películas",Tadeo Jones y La Lámpara Maravillosa (2026)
+https://hglink.to/e/t2ttyvdmfj4s
+#EXTINF:-1 tvg-id="tmdb_pel_42556aaed5a7" tvg-name="Street Fighter" tvg-logo="https://image.tmdb.org/t/p/w780/j9Ukn1hRqSyv5qhHgDHd1s1Dhsg.jpg" group-title="Películas",Street Fighter (2026)
+https://hglink.to/e/yz3yry76yyja
+#EXTINF:-1 tvg-id="tmdb_pel_3fd70a1728ce" tvg-name="Storming Juno" tvg-logo="https://image.tmdb.org/t/p/w780/y6DfjjkebovdbqN0iux9aMS9Ysd.jpg" group-title="Películas",Storming Juno (2010)
+https://hglink.to/e/kvx97kcyg70p
+#EXTINF:-1 tvg-id="tmdb_pel_99838d7bc8cd" tvg-name="Sacrificio: Los elegidos" tvg-logo="https://image.tmdb.org/t/p/w780/yTBEtVlCGxZc61JLv82tWNTgewi.jpg" group-title="Películas",Sacrificio: Los elegidos (2026)
+https://hglink.to/e/4f2mc70vk4k7
+#EXTINF:-1 tvg-id="tmdb_pel_ec2638ef94b5" tvg-name="Super Mario Bros. La película" tvg-logo="https://image.tmdb.org/t/p/w780/zNKs1T0VZuJiVuhuL5GSCNkGdxf.jpg" group-title="Películas",Super Mario Bros. La película (2023)
+https://hglink.to/e/gx21m4875c3q
+#EXTINF:-1 tvg-id="tmdb_pel_d012ff194823" tvg-name="Spider-Man: Un nuevo día" tvg-logo="https://image.tmdb.org/t/p/w780/fBFjaDWfNslvrs6bJjknmG27wOS.jpg" group-title="Películas",Spider-Man: Un nuevo día (2026)
+https://hglink.to/e/1z75n5yk14df
+#EXTINF:-1 tvg-id="tmdb_pel_a752117fba0d" tvg-name="Al final del día" tvg-logo="https://image.tmdb.org/t/p/w780/nc5mm8QG97m4i2shEj9KSuZxa3b.jpg" group-title="Películas",Al final del día (2004)
+https://hglink.to/e/r6lmots3dddh
+#EXTINF:-1 tvg-id="tmdb_pel_b76a8906886d" tvg-name="Entre besos y tiros" tvg-logo="https://image.tmdb.org/t/p/w780/iGMX3xPlJwOgbNWalvSviUZxFsD.jpg" group-title="Películas",Entre besos y tiros (2005)
+https://hglink.to/e/7muwi207863t
+#EXTINF:-1 tvg-id="tmdb_pel_34a2becf5cfa" tvg-name="Cacería voraz" tvg-logo="https://image.tmdb.org/t/p/w780/bapIPCv592p28JGiueijY6TTWmI.jpg" group-title="Películas",Cacería voraz (2005)
+https://hglink.to/e/2yox0eljaugu
+#EXTINF:-1 tvg-id="tmdb_pel_1c6e585d5a0b" tvg-name="Piso 2: El nivel del Pánico" tvg-logo="https://image.tmdb.org/t/p/w780/dXreaFYNKyI7JAAHzOKGOO94lO.jpg" group-title="Películas",Piso 2: El nivel del Pánico (2007)
+https://hglink.to/e/g9u2z1l4ab7r
+#EXTINF:-1 tvg-id="tmdb_pel_12e087cebdbd" tvg-name="Traidor" tvg-logo="https://image.tmdb.org/t/p/w780/xmRrkqLMKbyaiREh3MTdC69sfhx.jpg" group-title="Películas",Traidor (2008)
+https://hglink.to/e/benf59i1ft1c
+#EXTINF:-1 tvg-id="tmdb_pel_8cc95126b163" tvg-name="Monsters 2 - Continente Oscuro" tvg-logo="https://image.tmdb.org/t/p/w780/5hF0Qk9FAU3uLAIcnzHfpeAALwi.jpg" group-title="Películas",Monsters 2 - Continente Oscuro (2014)
+https://hglink.to/e/nlnhfsnn5mdx
+#EXTINF:-1 tvg-id="tmdb_pel_08a57a1794dc" tvg-name="La manzana podrida" tvg-logo="https://image.tmdb.org/t/p/w780/kFQaT7NuZvLx7hFmPhigaTedOOB.jpg" group-title="Películas",La manzana podrida (2026)
+https://hglink.to/e/k4ac4bx2eb5k
+#EXTINF:-1 tvg-id="tmdb_pel_f81b24893cf9" tvg-name="The Great Battle" tvg-logo="https://image.tmdb.org/t/p/w780/4x56c9uf4nAGkcop1jSHf7ytJ2B.jpg" group-title="Películas",The Great Battle (2018)
+https://hglink.to/e/6p6ifsbjejut
+#EXTINF:-1 tvg-id="tmdb_pel_223e7a519f47" tvg-name="Tu corazón será destrozado" tvg-logo="https://image.tmdb.org/t/p/w780/siSnG1h8JKkuHgM0RuOWLcNxSbz.jpg" group-title="Películas",Tu corazón será destrozado (2026)
+https://hglink.to/e/6hurvcsu54u8
+#EXTINF:-1 tvg-id="tmdb_pel_564a5bc67ff7" tvg-name="Clayface" tvg-logo="https://image.tmdb.org/t/p/w780/avCm6vJzdIz9SCIZJ2CuBupGWDQ.jpg" group-title="Películas",Clayface (2026)
+https://hglink.to/e/6kk0dg6qk699
+#EXTINF:-1 tvg-id="tmdb_pel_cbbed7781dce" tvg-name="Incautado: La lucha de Amanda Ogle" tvg-logo="https://image.tmdb.org/t/p/w780/h4UVnm6U4mtx8YPYdBvjiU5Ivkx.jpg" group-title="Películas",Incautado: La lucha de Amanda Ogle (2026)
+https://hglink.to/e/pfvbn7ev99hy
+#EXTINF:-1 tvg-id="tmdb_pel_79478740e57d" tvg-name="Idiotas" tvg-logo="https://image.tmdb.org/t/p/w780/iPBQ9btO6VBX6z8qJUdKBwiEGo8.jpg" group-title="Películas",Idiotas (2026)
+https://hglink.to/e/2dfal5xle98s
+#EXTINF:-1 tvg-id="tmdb_pel_dc1be4d95e36" tvg-name="El heladero: Dulce sabor a muerte" tvg-logo="https://image.tmdb.org/t/p/w780/gLGX7pZO8Xe29yOG5Tjt0AiUYh6.jpg" group-title="Películas",El heladero: Dulce sabor a muerte (2026)
+https://hglink.to/e/rpzr96u67a21
+#EXTINF:-1 tvg-id="tmdb_pel_3993e3b60bf9" tvg-name="La princesa Kaguya del cosmos" tvg-logo="https://image.tmdb.org/t/p/w780/5qdBUtjTZIZA0vfnjb4FiQP9J5G.jpg" group-title="Películas",La princesa Kaguya del cosmos (2026)
+https://hglink.to/e/orp66ol61ea9
+#EXTINF:-1 tvg-id="tmdb_pel_d99cf1b0158d" tvg-name="Emily, ¿dónde estás?" tvg-logo="https://image.tmdb.org/t/p/w780/twBhBmAeWXwy9Og5M4tPFVRVZHH.jpg" group-title="Películas",Emily, ¿dónde estás? (2026)
+https://hglink.to/e/u4g9puc0r40x
+#EXTINF:-1 tvg-id="tmdb_pel_6ae9062509df" tvg-name="La bola negra" tvg-logo="https://image.tmdb.org/t/p/w780/t1azKLExwUxKj6v6m2L535evuRa.jpg" group-title="Películas",La bola negra (2026)
+https://hglink.to/e/f80ar34gy72c
+#EXTINF:-1 tvg-id="tmdb_pel_b34032a06987" tvg-name="Shaun the Sheep: The Beast of Mossy Bottom" tvg-logo="https://image.tmdb.org/t/p/w780/s0glYKWUTBFJ55o1ahOmixmaGnc.jpg" group-title="Películas",Shaun the Sheep: The Beast of Mossy Bottom (2026)
+https://hglink.to/e/2de0mkhm6glj
+#EXTINF:-1 tvg-id="tmdb_pel_b51de27df4e4" tvg-name="Contra el huracán" tvg-logo="https://image.tmdb.org/t/p/w780/lFaMt4I8LiQAGW9Rb5gfGFXbvOY.jpg" group-title="Películas",Contra el huracán (2026)
+https://2zo6SB3mYz7fApC.acek-cdn.com/hls2/01/08741/i3b0nw122cqc_n/master.m3u8?t=GtgS2wIhZJ-2cVCuJGYwDxVrcnKiEjrSo0-CI4pAXn4&s=1795486681&e=129600&f=43706375&srv=Z8VeXJnplmoxw&i=0.4&sp=500&p1=Z8VeXJnplmoxw&p2=Z8VeXJnplmoxw&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_f8668cde730c" tvg-name="Noche fatídica" tvg-logo="https://image.tmdb.org/t/p/w780/un3NZLu9lMneHtRlzdaMonF7qHY.jpg" group-title="Películas",Noche fatídica (2026)
+https://hglink.to/e/2tpk0m1zlccc
+#EXTINF:-1 tvg-id="tmdb_pel_42a92a4b7848" tvg-name="El despertar" tvg-logo="https://image.tmdb.org/t/p/w780/w3YJx1PPPC6aiVKusxfc9QA0uYS.jpg" group-title="Películas",El despertar (2026)
+https://hglink.to/e/p2a5l5d5ooqq
+#EXTINF:-1 tvg-id="tmdb_pel_c1021461ad8c" tvg-name="El beso de Judas" tvg-logo="https://image.tmdb.org/t/p/w780/eX7sEsILS1F9vRGB99sCXvORfr5.jpg" group-title="Películas",El beso de Judas (2025)
+https://hglink.to/e/kvycin7shxib
+#EXTINF:-1 tvg-id="tmdb_pel_cee4c42683de" tvg-name="The Senior Class" tvg-logo="https://image.tmdb.org/t/p/w780/oAqK3Kcm2mavvHfxaNReDP3qlaZ.jpg" group-title="Películas",The Senior Class (2016)
+https://hglink.to/e/gaynj8cyizj1
+#EXTINF:-1 tvg-id="tmdb_pel_eb428c4ab26e" tvg-name="El amante ideal" tvg-logo="https://image.tmdb.org/t/p/w780/epl5pprGt04gAJI8lzbKy83XkbE.jpg" group-title="Películas",El amante ideal (1994)
+https://hglink.to/e/kylifoqj61em
+#EXTINF:-1 tvg-id="tmdb_pel_34b5a6249954" tvg-name="Ela" tvg-logo="https://image.tmdb.org/t/p/w780/87lMRbuJT368AbICNGPsYzoAcTV.jpg" group-title="Películas",Ela (2026)
+https://hglink.to/e/r8n2sn8pshck
+#EXTINF:-1 tvg-id="tmdb_pel_d875c08c1d45" tvg-name="La guerra de los últimos" tvg-logo="https://image.tmdb.org/t/p/w780/flipeYd0sa4y4kpIc7Pn59JeBIj.jpg" group-title="Películas",La guerra de los últimos (2026)
+https://hglink.to/e/crjj5y2kp7pp
+#EXTINF:-1 tvg-id="tmdb_pel_6aeabb7a8cf8" tvg-name="Verity: La sombra de un engaño" tvg-logo="https://image.tmdb.org/t/p/w780/5j1YUuamobLACkzlkzvWfNuzFNg.jpg" group-title="Películas",Verity: La sombra de un engaño (2026)
+https://hglink.to/e/dv6zbkkur8ry
+#EXTINF:-1 tvg-id="tmdb_pel_4a802d0bab61" tvg-name="La isla olvidada" tvg-logo="https://image.tmdb.org/t/p/w780/clw1EmN6OA0AtogU6iFCwBZSCp1.jpg" group-title="Películas",La isla olvidada (2026)
+https://hglink.to/e/z773lo7bqkb2
+#EXTINF:-1 tvg-id="tmdb_pel_10d8f2d07a60" tvg-name="Tony" tvg-logo="https://image.tmdb.org/t/p/w780/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg" group-title="Películas",Tony (2026)
+https://hglink.to/e/525031pjyk39
+#EXTINF:-1 tvg-id="tmdb_pel_f398e776e8a3" tvg-name="Gail Daughtry y el vale por un rollo VIP" tvg-logo="https://image.tmdb.org/t/p/w780/wegZLhuNxocLrjgcYyJDBXk46b5.jpg" group-title="Películas",Gail Daughtry y el vale por un rollo VIP (2026)
+https://hglink.to/e/6ha1lqzhx17d
+#EXTINF:-1 tvg-id="tmdb_pel_e4a1c233a2be" tvg-name="Velocidad y Deseo" tvg-logo="https://image.tmdb.org/t/p/w780/aSvA1Xat045jh8ck7U626PPkzH1.jpg" group-title="Películas",Velocidad y Deseo (2026)
+https://hglink.to/e/386o9f0gozg2
+#EXTINF:-1 tvg-id="tmdb_pel_13e5bb5c9a9c" tvg-name="MAMUT: El regreso de los dinosaurios" tvg-logo="https://image.tmdb.org/t/p/w780/oIMZzqP9scAxPOrlOYA5Vw9nlZn.jpg" group-title="Películas",MAMUT: El regreso de los dinosaurios (2025)
+https://hglink.to/e/swfs6ep4fwpl
+#EXTINF:-1 tvg-id="tmdb_pel_b2cf409d2a5f" tvg-name="Nosotros, Pero Un Poco Mejor" tvg-logo="https://image.tmdb.org/t/p/w780/bxIjfl7NFM9ON8m38bsFhwYaTKC.jpg" group-title="Películas",Nosotros, Pero Un Poco Mejor (2026)
+https://hglink.to/e/32u4orcs5ps6
+#EXTINF:-1 tvg-id="tmdb_pel_fd04da9b8f8d" tvg-name="Ali G: ¿Kién Ez Yo?" tvg-logo="https://image.tmdb.org/t/p/w780/mgsw0NVOn5VX9rA6An8ijwUFX7q.jpg" group-title="Películas",Ali G: ¿Kién Ez Yo? (2026)
+https://hglink.to/e/ogulm7yyu0aj
+#EXTINF:-1 tvg-id="tmdb_pel_e50d470c7b4a" tvg-name="Murder Mouse: Parque de la muerte" tvg-logo="https://image.tmdb.org/t/p/w780/s6ts9TOGZm41FcL4kmSGV8m1XNr.jpg" group-title="Películas",Murder Mouse: Parque de la muerte (2025)
+https://hglink.to/e/9ny3b3z7p0es
+#EXTINF:-1 tvg-id="tmdb_pel_327b4f609fb9" tvg-name="Vecino vs Monstruos [Hold the Fort]" tvg-logo="https://image.tmdb.org/t/p/w780/52d0TSCPYg6B6wQo8DCAoBdVsi4.jpg" group-title="Películas",Vecino vs Monstruos [Hold the Fort] (2025)
+https://hglink.to/e/5d9cambaeqqq
+#EXTINF:-1 tvg-id="tmdb_pel_513c04db3195" tvg-name="Al Borde del Abismo: Atrapados en la Cima" tvg-logo="https://image.tmdb.org/t/p/w780/bjuAx0fTZMOBIcH6v6oPbge4P6V.jpg" group-title="Películas",Al Borde del Abismo: Atrapados en la Cima (2026)
+https://hglink.to/e/ez62swy3fycp
+#EXTINF:-1 tvg-id="tmdb_pel_1285719db7a4" tvg-name="Enterrado Vivo" tvg-logo="https://image.tmdb.org/t/p/w780/ecUjyPn3MtcDb4JMVLoefpDdsU8.jpg" group-title="Películas",Enterrado Vivo (2026)
+https://hglink.to/e/nw8piiaz7t7g
+#EXTINF:-1 tvg-id="tmdb_pel_1084244" tvg-name="Toy Story 5" tvg-logo="https://image.tmdb.org/t/p/w500/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg" group-title="Películas",Toy Story 5 (2026)
+https://morencius.com/embed/pj0pjq3cucvt
+#EXTINF:-1 tvg-id="tmdb_pel_533535" tvg-name="Deadpool y Lobezno" tvg-logo="https://image.tmdb.org/t/p/w500/9TFSqghEHrlBMRR63yTx80Orxva.jpg" group-title="Películas",Deadpool y Lobezno (2024)
+https://morencius.com/embed/gaakactfipl6
+#EXTINF:-1 tvg-id="tmdb_pel_634649" tvg-name="Spider-Man: No Way Home" tvg-logo="https://image.tmdb.org/t/p/w500/accAPImdjUwgNgocDNWXCGFEcvL.jpg" group-title="Películas",Spider-Man: No Way Home (2021)
+https://morencius.com/embed/zfwtn1qym2oi
+#EXTINF:-1 tvg-id="tmdb_pel_502356" tvg-name="Super Mario Bros: La película" tvg-logo="https://image.tmdb.org/t/p/w500/4CDkQMpNDTtVKwS0BBZw5RIXDtY.jpg" group-title="Películas",Super Mario Bros: La película (2023)
+https://morencius.com/embed/0msss8o7s2ti
+#EXTINF:-1 tvg-id="tmdb_pel_1480856" tvg-name="Hanging by a Wire" tvg-logo="https://image.tmdb.org/t/p/w500/bjuAx0fTZMOBIcH6v6oPbge4P6V.jpg" group-title="Películas",Hanging by a Wire (2026)
+https://morencius.com/embed/iedj67lw3iu6
+#EXTINF:-1 tvg-id="tmdb_pel_1788735" tvg-name="Padre de familia: Happy Hell-o-ween" tvg-logo="https://image.tmdb.org/t/p/w500/v4zLBCh6Gl8H4HI2rOBy0WN1qVz.jpg" group-title="Películas",Padre de familia: Happy Hell-o-ween (2026)
+https://morencius.com/embed/p6sr4glglur4
+#EXTINF:-1 tvg-id="tmdb_pel_1187326" tvg-name="Tadeo Jones y La Lámpara Maravillosa" tvg-logo="https://image.tmdb.org/t/p/w500/71G1b8bqa7gzP9yU7q2fgNf2t0D.jpg" group-title="Películas",Tadeo Jones y La Lámpara Maravillosa (2026)
+https://morencius.com/embed/2vuxlpr8zviu
+#EXTINF:-1 tvg-id="tmdb_pel_1476682" tvg-name="Gail Daughtry y el vale por un rollo VIP" tvg-logo="https://image.tmdb.org/t/p/w500/9izcOArtiNWM3Uywt0rz1kX55U0.jpg" group-title="Películas",Gail Daughtry y el vale por un rollo VIP (2026)
+https://morencius.com/embed/ugloxw9jrzwm
+#EXTINF:-1 tvg-id="tmdb_pel_1789549" tvg-name="La isla olvidada" tvg-logo="https://image.tmdb.org/t/p/w500/s6zlUeVNSZcIFt0nBLGdrDbBMMH.jpg" group-title="Películas",La isla olvidada (2026)
+https://morencius.com/embed/5a0nt9rfcnxn
+#EXTINF:-1 tvg-id="tmdb_pel_1596275" tvg-name="¿Por qué me casé, entonces?" tvg-logo="https://image.tmdb.org/t/p/w500/k76VBfJrLMuk25VLVNOyK2fA63G.jpg" group-title="Películas",¿Por qué me casé, entonces? (2026)
+https://morencius.com/embed/akbwrtsf2gom
+#EXTINF:-1 tvg-id="tmdb_pel_1576" tvg-name="Resident Evil" tvg-logo="https://image.tmdb.org/t/p/w500/nlAi9cw2uLZ9hHwhzCMOG6TZMHc.jpg" group-title="Películas",Resident Evil (2002)
+https://streamwish.to/e/znaxh0odb2oi
+#EXTINF:-1 tvg-id="tmdb_pel_7737" tvg-name="Resident Evil III. Extinción" tvg-logo="https://image.tmdb.org/t/p/w500/lP0cconRQqe6O4c6L2mVADDvFyt.jpg" group-title="Películas",Resident Evil III. Extinción (2007)
+https://streamwish.to/e/4kuczc5hoiyk
+#EXTINF:-1 tvg-id="tmdb_pel_294254" tvg-name="El corredor del laberinto: Las pruebas" tvg-logo="https://image.tmdb.org/t/p/w500/43K7XwlFzO5PGdNMFY5s36jXdWo.jpg" group-title="Películas",El corredor del laberinto: Las pruebas (2015)
+https://streamwish.to/e/80phrram4egy
+#EXTINF:-1 tvg-id="tmdb_pel_1384216" tvg-name="La constelación del perro" tvg-logo="https://image.tmdb.org/t/p/w500/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg" group-title="Películas",La constelación del perro (2026)
+https://morencius.com/embed/mj026d9kivw8
+#EXTINF:-1 tvg-id="tmdb_pel_1657630" tvg-name="El despertar" tvg-logo="https://image.tmdb.org/t/p/w500/w3YJx1PPPC6aiVKusxfc9QA0uYS.jpg" group-title="Películas",El despertar (2026)
+https://morencius.com/embed/c2iq2bbm057h
+#EXTINF:-1 tvg-id="tmdb_pel_519182" tvg-name="Gru 4. Mi villano favorito" tvg-logo="https://image.tmdb.org/t/p/w500/b6JX0fBne5yPFNBtdp4Imi3CpiE.jpg" group-title="Películas",Gru 4. Mi villano favorito (2024)
+https://streamwish.to/e/4vxvh7cqeca1
+#EXTINF:-1 tvg-id="tmdb_pel_228165" tvg-name="Bob Esponja: Un héroe fuera del agua" tvg-logo="https://image.tmdb.org/t/p/w500/z5aphafm6OEcAq4jwOs5Ml9F384.jpg" group-title="Películas",Bob Esponja: Un héroe fuera del agua (2015)
+https://streamwish.to/e/y4o5rlp815iv
+#EXTINF:-1 tvg-id="tmdb_pel_11836" tvg-name="Bob Esponja: La película" tvg-logo="https://image.tmdb.org/t/p/w500/CtISczftMz6g7kyk5uLxBben8b.jpg" group-title="Películas",Bob Esponja: La película (2004)
+https://streamwish.to/e/9t5hsa72v6o1
+#EXTINF:-1 tvg-id="tmdb_pel_513736" tvg-name="LEGO DC Super Heroes: Aquaman: la ira de Atlantis" tvg-logo="https://image.tmdb.org/t/p/w500/5S6BbTIu18CLEHRDdNzCLzSKAMq.jpg" group-title="Películas",LEGO DC Super Heroes: Aquaman: la ira de Atlantis (2018)
+https://m5QqjwpATPzb.acek-cdn.com/hls2/01/01255/sfrkqeyxys60_n/master.m3u8?t=rp8bIZSTOAI-fZ7WJHnoE5BR2w8uUpcGk3fSU0of4Ow&s=1795490312&e=129600&f=6279941&srv=uZMYvw8Oc8R7B2ub&i=0.4&sp=500&p1=uZMYvw8Oc8R7B2ub&p2=uZMYvw8Oc8R7B2ub&asn=13999
+#EXTINF:-1 tvg-id="tmdb_pel_823609" tvg-name="Una familia feliz 2" tvg-logo="https://image.tmdb.org/t/p/w500/eReiljCm4Z6v9LgcWlA2Qsfa54U.jpg" group-title="Películas",Una familia feliz 2 (2021)
+https://streamwish.to/e/1pvtd7a6ueay
+#EXTINF:-1 tvg-id="tmdb_pel_1263337" tvg-name="En el corazón de la bestia" tvg-logo="https://image.tmdb.org/t/p/w500/ygerWK11AeNZkzs7UNP36Attv6d.jpg" group-title="Películas",En el corazón de la bestia (2026)
+https://niramirus.com/e/zeju9laqdp33
+#EXTINF:-1 tvg-id="tmdb_pel_1400940" tvg-name="Clayface" tvg-logo="https://image.tmdb.org/t/p/w500/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg" group-title="Películas",Clayface (2026)
+https://hglink.to/e/6kk0dg6qk699
+#EXTINF:-1 tvg-id="tmdb_pel_1802674" tvg-name="Hot Wheels ¡A correr!: El ataque del T-Rex" tvg-logo="https://image.tmdb.org/t/p/w500/7U9AeL58qz0Rx3w4ywCRCuiId5D.jpg" group-title="Películas",Hot Wheels ¡A correr!: El ataque del T-Rex (2026)
+https://morencius.com/embed/4i5rmewlkkqf
+#EXTINF:-1 tvg-id="tmdb_pel_1780005" tvg-name="Contra el huracán" tvg-logo="https://image.tmdb.org/t/p/w500/lFaMt4I8LiQAGW9Rb5gfGFXbvOY.jpg" group-title="Películas",Contra el huracán (2026)
+https://morencius.com/embed/i3b0nw122cqc
+#EXTINF:-1 tvg-id="tmdb_pel_1148365" tvg-name="Matchbox: La película" tvg-logo="https://image.tmdb.org/t/p/w500/ev2GnYar3LUyui8sOu4gqeMXvLi.jpg" group-title="Películas",Matchbox: La película (2026)
+https://vibuxer.com/e/5uk6owajcd2z
+#EXTINF:-1 tvg-id="tmdb_969681" tvg-name="Spider-Man: Un nuevo día" tvg-logo="https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg" group-title="Películas",Spider-Man: Un nuevo día (2026)
+https://niramirus.com/e/bxv60pjdnzpx
+#EXTINF:-1 tvg-id="tmdb_pel_1153576" tvg-name="Street Fighter" tvg-logo="https://image.tmdb.org/t/p/w500/2kdEEUkbkJe08kTDMCUbBrZ71Aw.jpg" group-title="Películas",Street Fighter (2026)
+https://vibuxer.com/e/ggjh2km9ix2z
+#EXTINF:-1 tvg-id="tmdb_pel_1406492" tvg-name="La venganza del Charro Negro" tvg-logo="https://image.tmdb.org/t/p/w500/k60FyAa1FSBVfQQkJ0gSXZzoD7B.jpg" group-title="Películas",La venganza del Charro Negro (2026)
+https://vibuxer.com/e/xb0jwt779s3d
+#EXTINF:-1 tvg-id="tmdb_pel_1813355" tvg-name="La historia de Derry" tvg-logo="https://image.tmdb.org/t/p/w500/5P2wp3vAGnHQvzUiJQDKxhQ3jZm.jpg" group-title="Películas",La historia de Derry (2026)
+https://vibuxer.com/e/iw1rwq09yiab
+#EXTINF:-1 tvg-id="tmdb_pel_1291595" tvg-name="Insidious: Fuera del más allá" tvg-logo="https://image.tmdb.org/t/p/w500/uIMddTcnM9P6PrJiDjsXIeYp902.jpg" group-title="Películas",Insidious: Fuera del más allá (2026)
+https://morencius.com/embed/v9it49g2z5xu
