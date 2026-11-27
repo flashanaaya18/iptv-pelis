@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Deadpool y Wolverine" group-title="Películas",Deadpool y Wolverine
+https://ejemplo.com/deadpool_wolverine.m3u8
+#EXTINF:-1 tvg-name="Avatar: El Camino del Agua" group-title="Películas",Avatar: El Camino del Agua
+https://ejemplo.com/avatar_2.m3u8

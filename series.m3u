@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="tmdb_tv_None_1_1" tvg-name="The Last of Us S01E01" tvg-logo="https://i.imgur.com/8QO9y9q.png" group-title="The Last of Us (T1)",The Last of Us S01E01 - Episodio 1
+https://ejemplo.com/tlou_s01e01.m3u8
+#EXTINF:-1 tvg-id="tmdb_tv_None_1_2" tvg-name="The Last of Us S01E02" tvg-logo="https://i.imgur.com/8QO9y9q.png" group-title="The Last of Us (T1)",The Last of Us S01E02 - Episodio 2
+https://ejemplo.com/tlou_s01e02.m3u8
