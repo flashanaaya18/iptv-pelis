@@ -1,3 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-type="movie" tvg-name="Loco México Mágico" tvg-logo="https://image.tmdb.org/t/p/w500/eCUYoQP0tB5mfwVUT3NidnoQCI3.jpg" group-title="Cine",Loco México Mágico (2026)
-https://morencius.com/stream/fYOmIo_disC6j1TWUysRSA/hjkrhuihghfvu/1795855015/44094885/master.m3u8
+#EXT-X-PLAYLIST-TYPE:VOD
+#EXTINF:0 tvg-type="movie" tvg-name="Loco México Mágico" tvg-logo="https://image.tmdb.org/t/p/w500/eCUYoQP0tB5mfwVUT3NidnoQCI3.jpg" group-title="Cine",Loco México Mágico (2026)
+#EXTVLCOPT:http-referrer=https://morencius.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://morencius.com/stream/kV6GlXBBwrHM4CC3aIJQqA/hjkrhuihghfvu/1795855434/44094885/master.m3u8#/movie/video.mp4|Referer=https://morencius.com/
