@@ -4,18 +4,6 @@
 # PELICULAS (CINE)
 # ==========================================
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Las Chicas Del Cable Temporada 1 Cápitulo 3" tvg-logo="https://i.imgur.com/8QO9y9q.png" group-title="Peliculas",Las Chicas Del Cable Temporada 1 Cápitulo 3
-https://descending-vatican-preparation-attempt.trycloudflare.com/stream/33/video.mp4?vod=/movie/video.mp4
-
-#EXTINF:-1 tvg-type="movie" tvg-name="Las Chicas Del Cable Temporada 1 Cápitulo 2" tvg-logo="https://i.imgur.com/8QO9y9q.png" group-title="Peliculas",Las Chicas Del Cable Temporada 1 Cápitulo 2
-https://descending-vatican-preparation-attempt.trycloudflare.com/stream/31/video.mp4?vod=/movie/video.mp4
-
-#EXTINF:-1 tvg-type="movie" tvg-name="Las Chicas Del Cable Temporada 1 Cápitulo 1" tvg-logo="https://i.imgur.com/8QO9y9q.png" group-title="Peliculas",Las Chicas Del Cable Temporada 1 Cápitulo 1
-https://descending-vatican-preparation-attempt.trycloudflare.com/stream/29/video.mp4?vod=/movie/video.mp4
-
-#EXTINF:-1 tvg-type="movie" tvg-name="Minions & Monstruos" tvg-logo="https://image.tmdb.org/t/p/w500/uNtBRRLNsCiCcqccv3CMWPx5Xz.jpg" group-title="Peliculas | 2026",Minions & Monstruos (2026)
-https://descending-vatican-preparation-attempt.trycloudflare.com/stream/27/video.mp4?vod=/movie/video.mp4
-
 #EXTINF:-1 tvg-type="movie" tvg-name="La Odisea" tvg-logo="https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg" group-title="Peliculas | 2026",La Odisea (2026)
 https://descending-vatican-preparation-attempt.trycloudflare.com/stream/25/video.mp4?vod=/movie/video.mp4
 
