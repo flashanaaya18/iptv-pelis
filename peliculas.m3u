@@ -4,6 +4,9 @@
 # PELICULAS (CINE)
 # ==========================================
 
+#EXTINF:-1 tvg-type="movie" tvg-name="La Odisea" tvg-logo="https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg" group-title="Peliculas | 2026",La Odisea (2026)
+https://descending-vatican-preparation-attempt.trycloudflare.com/stream/25/video.mp4?vod=/movie/video.mp4
+
 #EXTINF:-1 tvg-type="movie" tvg-name="Toy Story 4" tvg-logo="https://image.tmdb.org/t/p/w500/yF1vPDuHVrAUMX5dy1tVMbAjkEL.jpg" group-title="Peliculas | 2019",Toy Story 4 (2019)
 https://archive.org/download/velox-toy-story-4-2019-m22-1ozt/video.mp4?vod=/movie/video.mp4
 
