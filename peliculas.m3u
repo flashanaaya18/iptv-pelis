@@ -4,6 +4,9 @@
 # PELICULAS (CINE)
 # ==========================================
 
+#EXTINF:-1 tvg-type="movie" tvg-name="Las Chicas Del Cable Temporada 1 Cápitulo 3" tvg-logo="https://i.imgur.com/8QO9y9q.png" group-title="Peliculas",Las Chicas Del Cable Temporada 1 Cápitulo 3
+https://descending-vatican-preparation-attempt.trycloudflare.com/stream/33/video.mp4?vod=/movie/video.mp4
+
 #EXTINF:-1 tvg-type="movie" tvg-name="Las Chicas Del Cable Temporada 1 Cápitulo 2" tvg-logo="https://i.imgur.com/8QO9y9q.png" group-title="Peliculas",Las Chicas Del Cable Temporada 1 Cápitulo 2
 https://descending-vatican-preparation-attempt.trycloudflare.com/stream/31/video.mp4?vod=/movie/video.mp4
 
