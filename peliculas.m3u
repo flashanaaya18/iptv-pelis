@@ -1,108 +1,104 @@
 #EXTM3U
 
 # ==========================================
-# PELICULAS (CINE)
+# PELICULAS
 # ==========================================
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Trolls vamos a festejar" tvg-logo="https://image.tmdb.org/t/p/w500/cYBGwGPRzSEKXECbThXdUCry70d.jpg" group-title="Peliculas | 2017",Trolls vamos a festejar (2017)
-https://archive.org/download/velox-trolls-vamos-a-festejar-2017-m47-taru/video.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Trolls vamos a festejar (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/cYBGwGPRzSEKXECbThXdUCry70d.jpg" group-title="Peliculas",Trolls vamos a festejar (2017)
+https://archive.org/download/velox-trolls-vamos-a-festejar-2017-m47-taru/video.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Minions & Monstruos" tvg-logo="https://image.tmdb.org/t/p/w500/uNtBRRLNsCiCcqccv3CMWPx5Xz.jpg" group-title="Peliculas | 2026",Minions & Monstruos (2026)
-https://archive.org/download/velox-minions-monstruos-2026-m27-hsi7/video.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Minions & Monstruos (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/uNtBRRLNsCiCcqccv3CMWPx5Xz.jpg" group-title="Peliculas",Minions & Monstruos (2026)
+https://archive.org/download/velox-minions-monstruos-2026-m27-hsi7/video.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="La Odisea" tvg-logo="https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg" group-title="Peliculas | 2026",La Odisea (2026)
-https://archive.org/download/velox-la-odisea-2026-m25-muq0/video.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="La Odisea (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg" group-title="Peliculas",La Odisea (2026)
+https://archive.org/download/velox-la-odisea-2026-m25-muq0/video.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Toy Story 4" tvg-logo="https://image.tmdb.org/t/p/w500/yF1vPDuHVrAUMX5dy1tVMbAjkEL.jpg" group-title="Peliculas | 2019",Toy Story 4 (2019)
-https://archive.org/download/velox-toy-story-4-2019-m22-1ozt/video.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Toy Story 4 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/yF1vPDuHVrAUMX5dy1tVMbAjkEL.jpg" group-title="Peliculas",Toy Story 4 (2019)
+https://archive.org/download/velox-toy-story-4-2019-m22-1ozt/video.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="La era de hielo 2" tvg-logo="https://image.tmdb.org/t/p/w500/gs84R3mH9dUz56jvE6KcosRSNub.jpg" group-title="Peliculas | 2006",La era de hielo 2 (2006)
-https://archive.org/download/velox-la-era-de-hielo-2-2006-m15-1dx3/video.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="La era de hielo 2 (2006)" tvg-logo="https://image.tmdb.org/t/p/w500/gs84R3mH9dUz56jvE6KcosRSNub.jpg" group-title="Peliculas",La era de hielo 2 (2006)
+https://archive.org/download/velox-la-era-de-hielo-2-2006-m15-1dx3/video.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Enola Holmes 2" tvg-logo="https://image.tmdb.org/t/p/w500/hulB3uxIRzerZfjwXdKSKVn2orV.jpg" group-title="Peliculas | 2022",Enola Holmes 2 (2022)
-https://archive.org/download/velox-enola-holmes-2-2022-m13-5jtd/video.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Enola Holmes 2 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/hulB3uxIRzerZfjwXdKSKVn2orV.jpg" group-title="Peliculas",Enola Holmes 2 (2022)
+https://archive.org/download/velox-enola-holmes-2-2022-m13-5jtd/video.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="El Club del Pie Izquierdo" tvg-logo="https://image.tmdb.org/t/p/w500/dcUSa8KQJvLjpdncudIIvmy6Sx8.jpg" group-title="Peliculas | 2026",El Club del Pie Izquierdo (2026)
-https://archive.org/download/el.-club.del.-pie.-izquierdo.-2026.720p-lat/El.Club.del.Pie.Izquierdo.2026.720p-Lat.mkv?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="El Club del Pie Izquierdo (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/dcUSa8KQJvLjpdncudIIvmy6Sx8.jpg" group-title="Peliculas",El Club del Pie Izquierdo (2026)
+https://archive.org/download/el.-club.del.-pie.-izquierdo.-2026.720p-lat/El.Club.del.Pie.Izquierdo.2026.720p-Lat.mkv
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Lara Croft Tomb Raider" tvg-logo="https://image.tmdb.org/t/p/w500/gIv9ur6A76vOcAmC6fZ3MsoLji4.jpg" group-title="Peliculas",Lara Croft Tomb Raider (2001)
-https://archive.org/download/lara.-croft.-tomb.-raider.-2001.720p-dual-lat/Lara.Croft.Tomb.Raider.2001.720p-Dual-Lat.mkv?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Lara Croft Tomb Raider (2001)" tvg-logo="https://image.tmdb.org/t/p/w500/gIv9ur6A76vOcAmC6fZ3MsoLji4.jpg" group-title="Peliculas",Lara Croft Tomb Raider (2001)
+https://archive.org/download/lara.-croft.-tomb.-raider.-2001.720p-dual-lat/Lara.Croft.Tomb.Raider.2001.720p-Dual-Lat.mkv
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Dragon Ball Z" tvg-logo="https://image.tmdb.org/t/p/w500/5oHgtFLCf8ZbC5Q3hgJ5fVhiE5W.jpg" group-title="Peliculas",Dragon Ball Z (1993)
-https://archive.org/download/bola-de-drac-z-03-scn/BOLA_DE_DRAC_Z_03_SCN.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Dragon Ball Z (1993)" tvg-logo="https://image.tmdb.org/t/p/w500/5oHgtFLCf8ZbC5Q3hgJ5fVhiE5W.jpg" group-title="Peliculas",Dragon Ball Z (1993)
+https://archive.org/download/bola-de-drac-z-03-scn/BOLA_DE_DRAC_Z_03_SCN.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Matrix" tvg-logo="https://image.tmdb.org/t/p/w500/iTeyYMmNqukMzJJyEz0LkD85dQU.jpg" group-title="Peliculas",Matrix (1999)
-https://archive.org/download/matrix-1999-espanol-latino-4x-3/Matrix%20%281999%29%20Espa%C3%B1ol%20Latino%204x3.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Matrix (1999)" tvg-logo="https://image.tmdb.org/t/p/w500/iTeyYMmNqukMzJJyEz0LkD85dQU.jpg" group-title="Peliculas",Matrix (1999)
+https://archive.org/download/matrix-1999-espanol-latino-4x-3/Matrix%20%281999%29%20Espa%C3%B1ol%20Latino%204x3.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Los Boxtrolls" tvg-logo="https://image.tmdb.org/t/p/w500/tFElyskZdLHcFaIhesNEPtqKSBd.jpg" group-title="Peliculas",Los Boxtrolls (2014)
-https://archive.org/download/the.boxtrolls.brrip.latino/the.boxtrolls.brrip.latino.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Los Boxtrolls (2014)" tvg-logo="https://image.tmdb.org/t/p/w500/tFElyskZdLHcFaIhesNEPtqKSBd.jpg" group-title="Peliculas",Los Boxtrolls (2014)
+https://archive.org/download/the.boxtrolls.brrip.latino/the.boxtrolls.brrip.latino.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Metegol" tvg-logo="https://image.tmdb.org/t/p/w500/JsVAm9FAw1A9qlTw3zNNR8zhLP.jpg" group-title="Peliculas",Metegol (2013)
-https://archive.org/download/metegol.-2013.-dvdrip.-xvi-d.-latino.-argentino.-sbt/Metegol.2013.DVDrip.XviD.Latino.Argentino.SBT.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Metegol (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/JsVAm9FAw1A9qlTw3zNNR8zhLP.jpg" group-title="Peliculas",Metegol (2013)
+https://archive.org/download/metegol.-2013.-dvdrip.-xvi-d.-latino.-argentino.-sbt/Metegol.2013.DVDrip.XviD.Latino.Argentino.SBT.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Zombieland: Tiro de Gracia" tvg-logo="https://image.tmdb.org/t/p/w500/aoFLsFg9qM3QhRQpVydZFXgh0SQ.jpg" group-title="Peliculas",Zombieland: Tiro de Gracia (2019)
-https://archive.org/download/zombielandtirodegracia2019dvdriplatino/Zombieland%20Tiro%20de%20gracia%20%282019%29%20DVDRip%20Latino.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Zombieland: Tiro de Gracia (2019)" tvg-logo="https://image.tmdb.org/t/p/w500/aoFLsFg9qM3QhRQpVydZFXgh0SQ.jpg" group-title="Peliculas",Zombieland: Tiro de Gracia (2019)
+https://archive.org/download/zombielandtirodegracia2019dvdriplatino/Zombieland%20Tiro%20de%20gracia%20%282019%29%20DVDRip%20Latino.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="The End of Evangelion" tvg-logo="https://image.tmdb.org/t/p/w500/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg" group-title="Peliculas",The End of Evangelion (1997)
-https://archive.org/download/evangelion-final-niki/Evangelion_Final_Latino_1080p.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="The End of Evangelion (1997)" tvg-logo="https://image.tmdb.org/t/p/w500/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg" group-title="Peliculas",The End of Evangelion (1997)
+https://archive.org/download/evangelion-final-niki/Evangelion_Final_Latino_1080p.mp4
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Super Mario Bros. La Pelicula" tvg-logo="https://image.tmdb.org/t/p/w500/zNKs1T0VZuJiVuhuL5GSCNkGdxf.jpg" group-title="Peliculas | 2023",Super Mario Bros. La Pelicula (2023)
-https://archive.org/download/super-mario-bros-la-pelicula-2023-online-latino-hd-pelisplus/Ver%20S%C3%BAper%20Mario%20Bros_%20La%20pel%C3%ADcula%20%282023%29%20Online%20Latino%20HD%20-%20PELISPLUS_2023-04-10_18-13-02.ia.mp4?vod=/movie/video.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Super Mario Bros. La Pelicula (2023)" tvg-logo="https://image.tmdb.org/t/p/w500/zNKs1T0VZuJiVuhuL5GSCNkGdxf.jpg" group-title="Peliculas",Super Mario Bros. La Pelicula (2023)
+https://archive.org/download/super-mario-bros-la-pelicula-2023-online-latino-hd-pelisplus/Ver%20S%C3%BAper%20Mario%20Bros_%20La%20pel%C3%ADcula%20%282023%29%20Online%20Latino%20HD%20-%20PELISPLUS_2023-04-10_18-13-02.ia.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Hermanastras (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg" group-title="Peliculas",Hermanastras (2026)
+https://drive.usercontent.google.com/download?id=1PlJRm11UtuSfSjheUqoVQa5N-IOW5J2J&export=download&confirm=t#video.ts
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Capitan America: El Primer Vengador (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/82ucHZ4ioVGiweT1XMl1mUZaodq.jpg" group-title="Peliculas",Capitan America: El Primer Vengador (2011)
+https://drive.usercontent.google.com/download?id=1_KSdjuxVAzFvkSixFkRA2B2fpUbRnd_v&export=download&confirm=t#video.ts
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Megamente (2010)" tvg-logo="https://image.tmdb.org/t/p/w500/fFbi7MB0JibZ149UnlnNhly9MtE.jpg" group-title="Peliculas",Megamente (2010)
+https://drive.usercontent.google.com/download?id=1yc7A2ZdASczfdAotkz4oEOQ3wNI3LNYV&export=download&confirm=t#video.ts
+
+#EXTINF:-1 tvg-type="movie" tvg-name="El corazon de la bestia (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/kVDHPDggier9ciMc8Xglinq1jWv.jpg" group-title="Peliculas",El corazon de la bestia (2026)
+https://drive.usercontent.google.com/download?id=1iZQWZPfIh4Q0Tvu9e3BQ-TSjzMDThp6M&export=download&confirm=t#video.mkv
 
 # ==========================================
 # SERIES
 # ==========================================
 
+# --- Dragon Ball Super: Beerus ---
 #EXTINF:-1 tvg-type="serie" tvg-name="Dragon Ball Super: Beerus S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg" group-title="Series | Dragon Ball Super: Beerus",Dragon Ball Super: Beerus - S01E01 - El Dios que destruye
-https://archive.org/download/velox-dragon-ball-super-beerus-s01e01-m7-hc44/video.mp4?vod=/series/video.mp4
+https://archive.org/download/velox-dragon-ball-super-beerus-s01e01-m7-hc44/video.mp4
 
 #EXTINF:-1 tvg-type="serie" tvg-name="Dragon Ball Super: Beerus S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg" group-title="Series | Dragon Ball Super: Beerus",Dragon Ball Super: Beerus - S01E02 - El Dios de la Destrucción se dirige al planeta de los Kaio
-https://archive.org/download/velox-dragon-ball-super-beerus-temporada-1-capit-m9-m2k1/video.mp4?vod=/series/video.mp4
+https://archive.org/download/velox-dragon-ball-super-beerus-temporada-1-capit-m9-m2k1/video.mp4
 
+# --- La ley de Alicia ---
 #EXTINF:-1 tvg-type="serie" tvg-name="La ley de Alicia S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg" group-title="Series | La ley de Alicia",La ley de Alicia - S01E01 - La caída
-https://archive.org/download/velox-la-ley-de-alicia-s01e01-m17-4k0t/video.mp4?vod=/series/video.mp4
+https://archive.org/download/velox-la-ley-de-alicia-s01e01-m17-4k0t/video.mp4
 
 #EXTINF:-1 tvg-type="serie" tvg-name="La ley de Alicia S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg" group-title="Series | La ley de Alicia",La ley de Alicia - S01E02 - La custodia
-https://archive.org/download/velox-la-ley-de-alicia-s01e02-m18-onqo/video.mp4?vod=/series/video.mp4
+https://archive.org/download/velox-la-ley-de-alicia-s01e02-m18-onqo/video.mp4
 
+# --- Las chicas del cable ---
 #EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E01 - Episodio 1
-https://archive.org/download/velox-las-chicas-del-cable-s01e01-m29-s51t/video.mp4?vod=/series/video.mp4
-
-#EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E01 - Episodio 1
-https://archive.org/download/velox-las-chicas-del-cable-s01e01-m29-h8hd/video.mp4?vod=/series/video.mp4
+https://archive.org/download/velox-las-chicas-del-cable-s01e01-m29-s51t/video.mp4
 
 #EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E02 - Episodio 2
-https://archive.org/download/velox-las-chicas-del-cable-s01e02-m31-hb7i/video.mp4?vod=/series/video.mp4
-
-#EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E02 - Episodio 2
-https://archive.org/download/velox-las-chicas-del-cable-s01e02-m31-8axf/video.mp4?vod=/series/video.mp4
+https://archive.org/download/velox-las-chicas-del-cable-s01e02-m31-hb7i/video.mp4
 
 #EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E03" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E03 - Episodio 3
-https://archive.org/download/velox-las-chicas-del-cable-s01e03-m33-sb04/video.mp4?vod=/series/video.mp4
+https://archive.org/download/velox-las-chicas-del-cable-s01e03-m33-sb04/video.mp4
 
+# --- Salvado por la Campana ---
 #EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E01 - El Rey de la Colina
-https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E01%20-%20El%20Rey%20de%20la%20Colina.mp4?vod=/series/video.mp4
+https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E01%20-%20El%20Rey%20de%20la%20Colina.mp4
 
-#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E02 - Distraccion Fatal
-https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E02%20-%20Distracci%C3%B3n%20Fatal.mp4?vod=/series/video.mp4
+#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E02 - Distracción Fatal
+https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E02%20-%20Distracci%C3%B3n%20Fatal.mp4
 
-#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E03" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E03 - Distraccion Fatal
-https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E03%20-%20La%20Novia%20de%20Screech.mp4?vod=/series/video.mp4
+#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E03" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E03 - La Novia de Screech
+https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E03%20-%20La%20Novia%20de%20Screech.mp4
 
-#EXTINF:-1 tvg-type="serie" tvg-name="Halo S01E01" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/m8tW2ssuqib10BUlUZfbYlfqEfd.jpg" group-title="Series | Halo",Halo S01E01
+# --- Halo ---
+#EXTINF:-1 tvg-type="serie" tvg-name="Halo S01E01" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/m8tW2ssuqib10BUlUZfbYlfqEfd.jpg" group-title="Series | Halo",Halo - S01E01 - Contacto
 https://archive.org/download/velox-halo-s01e01-m49-hqrk/video.mp4
-# ==========================================
-# GOOGLE DRIVE
-# ==========================================
-
-#EXTINF:-1 tvg-type="movie" tvg-name="Hermanastras" tvg-logo="https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg" group-title="Peliculas | 2026",Hermanastras (2026)
-https://drive.usercontent.google.com/download?id=1PlJRm11UtuSfSjheUqoVQa5N-IOW5J2J&export=download&confirm=t#video.ts
-
-#EXTINF:-1 tvg-type="movie" tvg-name="Capitan America: El Primer Vengador" tvg-logo="https://image.tmdb.org/t/p/w500/82ucHZ4ioVGiweT1XMl1mUZaodq.jpg" group-title="Peliculas | 2011",Capitan America: El Primer Vengador (2011)
-https://drive.usercontent.google.com/download?id=1_KSdjuxVAzFvkSixFkRA2B2fpUbRnd_v&export=download&confirm=t#video.ts
-
-#EXTINF:-1 tvg-type="movie" tvg-name="Megamente" tvg-logo="https://image.tmdb.org/t/p/w500/fFbi7MB0JibZ149UnlnNhly9MtE.jpg" group-title="Peliculas | 2010",Megamente (2010)
-https://drive.usercontent.google.com/download?id=1yc7A2ZdASczfdAotkz4oEOQ3wNI3LNYV&export=download&confirm=t#video.ts
-
-#EXTINF:-1 tvg-type="movie" tvg-name="El corazon de la bestia" tvg-logo="https://image.tmdb.org/t/p/w500/kVDHPDggier9ciMc8Xglinq1jWv.jpg" group-title="Peliculas | 2026",El corazon de la bestia (2026)
-https://drive.usercontent.google.com/download?id=1iZQWZPfIh4Q0Tvu9e3BQ-TSjzMDThp6M&export=download&confirm=t#video.mkv
