@@ -1,0 +1,57 @@
+name: Robot Telegram a IPTV 24-7
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: robot-telegram-iptv-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sincronizar-videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Instalar dependencias ligeras
+        run: pip install telethon cryptg requests
+
+      - name: Ejecutar Robot Telegram -> Archive.org -> peliculas.m3u
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          BOT_TOKEN_1: ${{ secrets.BOT_TOKEN_1 }}
+          BOT_TOKEN_2: ${{ secrets.BOT_TOKEN_2 }}
+          TARGET_CHAT_ID: ${{ secrets.TARGET_CHAT_ID }}
+          IAS3_ACCESS_KEY: ${{ secrets.IAS3_ACCESS_KEY }}
+          IAS3_SECRET_KEY: ${{ secrets.IAS3_SECRET_KEY }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python robot_nube_telegram_archive.py
+
+      - name: Guardar cambios en peliculas.m3u si hubo videos nuevos
+        run: |
+          git config user.name "Velox IPTV Cloud Bot"
+          git config user.email "actions@github.com"
+          git add peliculas.m3u .github/estado_telegram.json
+          if git diff --cached --quiet; then
+            echo "Sin videos nuevos por guardar."
+          else
+            git commit -m "feat(iptv): auto-publicar videos desde Telegram 24/7"
+            git pull --rebase origin main
+            git push origin main
+          fi
