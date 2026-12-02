@@ -28,6 +28,8 @@ import urllib.request
 import urllib.parse
 import subprocess
 
+from sacar_enlace_mp4 import convertir_a_enlace_directo_mp4
+
 TMDB_API_KEY = "9869fab7c867e72214c8628c6029ec74"
 TMDB_BASE_URL = "https://api.themoviedb.org/3"
 TMDB_IMAGE_BASE = "https://image.tmdb.org/t/p/w500"
@@ -132,7 +134,8 @@ def procesar_contenido():
     peliculas = contenido.get("peliculas", [])
     for p in peliculas:
         titulo_raw = p.get("titulo", "")
-        url = p.get("url", "")
+        url_raw = p.get("url", "")
+        url = convertir_a_enlace_directo_mp4(url_raw)
         anio_raw = p.get("anio")
         print(f"Buscando: {titulo_raw}...")
 
@@ -178,7 +181,8 @@ def procesar_contenido():
 
         for ep in episodios:
             cap_num = ep.get("capitulo", 1)
-            url_ep = ep.get("url", "")
+            url_ep_raw = ep.get("url", "")
+            url_ep = convertir_a_enlace_directo_mp4(url_ep_raw)
             
             nombre_cap = f"Episodio {cap_num}"
             if serie_id:

@@ -1,1 +1,58 @@
 #EXTM3U
+
+# ==========================================
+# PELICULAS (CINE)
+# ==========================================
+
+#EXTINF:-1 tvg-id="tmdb_1995" tvg-type="movie" tvg-name="Lara Croft: Tomb Raider" tvg-logo="https://image.tmdb.org/t/p/w500/gIv9ur6A76vOcAmC6fZ3MsoLji4.jpg" group-title="Peliculas",Lara Croft: Tomb Raider (2001) [Dual Latino]
+https://archive.org/download/lara.-croft.-tomb.-raider.-2001.720p-dual-lat/Lara.Croft.Tomb.Raider.2001.720p-Dual-Lat.mkv?vod=/movie/video.mkv
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Dragon Ball Z" tvg-logo="https://image.tmdb.org/t/p/w500/5oHgtFLCf8ZbC5Q3hgJ5fVhiE5W.jpg" group-title="Peliculas",Dragon Ball Z (1993)
+https://archive.org/download/bola-de-drac-z-03-scn/BOLA_DE_DRAC_Z_03_SCN.mp4?vod=/movie/video.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Matrix" tvg-logo="https://image.tmdb.org/t/p/w500/iTeyYMmNqukMzJJyEz0LkD85dQU.jpg" group-title="Peliculas",Matrix (1999)
+https://archive.org/download/matrix-1999-espanol-latino-4x-3/Matrix%20%281999%29%20Espa%C3%B1ol%20Latino%204x3.mp4?vod=/movie/video.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Los Boxtrolls" tvg-logo="https://image.tmdb.org/t/p/w500/tFElyskZdLHcFaIhesNEPtqKSBd.jpg" group-title="Peliculas",Los Boxtrolls (2014)
+https://archive.org/download/the.boxtrolls.brrip.latino/the.boxtrolls.brrip.latino.mp4?vod=/movie/video.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Metegol" tvg-logo="https://image.tmdb.org/t/p/w500/JsVAm9FAw1A9qlTw3zNNR8zhLP.jpg" group-title="Peliculas",Metegol (2013)
+https://archive.org/download/metegol.-2013.-dvdrip.-xvi-d.-latino.-argentino.-sbt/Metegol.2013.DVDrip.XviD.Latino.Argentino.SBT.mp4?vod=/movie/video.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Zombieland: Tiro de Gracia" tvg-logo="https://image.tmdb.org/t/p/w500/aoFLsFg9qM3QhRQpVydZFXgh0SQ.jpg" group-title="Peliculas",Zombieland: Tiro de Gracia (2019)
+https://archive.org/download/zombielandtirodegracia2019dvdriplatino/Zombieland%20Tiro%20de%20gracia%20%282019%29%20DVDRip%20Latino.mp4?vod=/movie/video.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="The End of Evangelion" tvg-logo="https://image.tmdb.org/t/p/w500/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg" group-title="Peliculas",The End of Evangelion (1997)
+https://archive.org/download/evangelion-final-niki/Evangelion_Final_Latino_1080p.mp4?vod=/movie/video.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Super Mario Bros. La Pelicula" tvg-logo="https://image.tmdb.org/t/p/w500/zNKs1T0VZuJiVuhuL5GSCNkGdxf.jpg" group-title="Peliculas | 2023",Super Mario Bros. La Pelicula (2023)
+https://archive.org/download/super-mario-bros-la-pelicula-2023-online-latino-hd-pelisplus/Ver%20S%C3%BAper%20Mario%20Bros_%20La%20pel%C3%ADcula%20%282023%29%20Online%20Latino%20HD%20-%20PELISPLUS_2023-04-10_18-13-02.ia.mp4?vod=/movie/video.mp4
+
+# ==========================================
+# GOOGLE DRIVE
+# ==========================================
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Hermanastras" tvg-logo="https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg" group-title="Peliculas | 2026",Hermanastras (2026)
+https://drive.usercontent.google.com/download?id=1PlJRm11UtuSfSjheUqoVQa5N-IOW5J2J&export=download&confirm=t#video.ts
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Capitan America: El Primer Vengador" tvg-logo="https://image.tmdb.org/t/p/w500/82ucHZ4ioVGiweT1XMl1mUZaodq.jpg" group-title="Peliculas | 2011",Capitan America: El Primer Vengador (2011)
+https://drive.usercontent.google.com/download?id=1_KSdjuxVAzFvkSixFkRA2B2fpUbRnd_v&export=download&confirm=t#video.ts
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Megamente" tvg-logo="https://image.tmdb.org/t/p/w500/fFbi7MB0JibZ149UnlnNhly9MtE.jpg" group-title="Peliculas | 2010",Megamente (2010)
+https://drive.usercontent.google.com/download?id=1yc7A2ZdASczfdAotkz4oEOQ3wNI3LNYV&export=download&confirm=t#video.ts
+
+#EXTINF:-1 tvg-type="movie" tvg-name="El corazon de la bestia" tvg-logo="https://image.tmdb.org/t/p/w500/kVDHPDggier9ciMc8Xglinq1jWv.jpg" group-title="Peliculas | 2026",El corazon de la bestia (2026)
+https://drive.usercontent.google.com/download?id=1iZQWZPfIh4Q0Tvu9e3BQ-TSjzMDThp6M&export=download&confirm=t#video.mkv
+
+# ==========================================
+# SERIES
+# ==========================================
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E01 - El Rey de la Colina
+https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E01%20-%20El%20Rey%20de%20la%20Colina.mp4?vod=/series/video.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E02 - Distraccion Fatal
+https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E02%20-%20Distracci%C3%B3n%20Fatal.mp4?vod=/series/video.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E03" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E03 - La Novia de Screech
+https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E03%20-%20La%20Novia%20de%20Screech.mp4?vod=/series/video.mp4
