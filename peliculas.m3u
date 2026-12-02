@@ -1,9 +1,3 @@
-#EXTM3U
-
-# ==========================================
-# PELICULAS
-# ==========================================
-
 #EXTINF:-1 tvg-type="movie" tvg-name="Trolls vamos a festejar (2017)" tvg-logo="https://image.tmdb.org/t/p/w500/cYBGwGPRzSEKXECbThXdUCry70d.jpg" group-title="Peliculas",Trolls vamos a festejar (2017)
 https://archive.org/download/velox-trolls-vamos-a-festejar-2017-m47-taru/video.mp4
 
@@ -69,6 +63,12 @@ https://archive.org/download/ira-de-titanes_202612/Ira%20de%20titanes.mp4
 
 #EXTINF:-1 tvg-type="movie" tvg-name="Intercambiados (2026)" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/i89vUDwNhAEWUZSFYITSiv1RIbK.jpg" group-title="Peliculas",Intercambiados (2026)
 https://archive.org/download/intercambiados_202612/Intercambiados.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Countdown: La hora de tu muerte (2019)" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/jYwCTKSmvAey3PDvrj7TCZuso5q.jpg" group-title="Peliculas",Countdown: La hora de tu muerte (2019)
+https://archive.org/download/countdown_202612/Countdown.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Thor (2011)" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/qFAVW4XJaxhj7PcpiUI5hhO9bOX.jpg" group-title="Peliculas",Thor (2011)
+https://archive.org/download/thor_20261202/Thor.mp4
 
 # ==========================================
 # SERIES
