@@ -4,6 +4,9 @@
 # PELICULAS (CINE)
 # ==========================================
 
+#EXTINF:-1 tvg-type="movie" tvg-name="Minions & Monstruos" tvg-logo="https://image.tmdb.org/t/p/w500/uNtBRRLNsCiCcqccv3CMWPx5Xz.jpg" group-title="Peliculas | 2026",Minions & Monstruos (2026)
+https://descending-vatican-preparation-attempt.trycloudflare.com/stream/27/video.mp4?vod=/movie/video.mp4
+
 #EXTINF:-1 tvg-type="movie" tvg-name="La Odisea" tvg-logo="https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg" group-title="Peliculas | 2026",La Odisea (2026)
 https://descending-vatican-preparation-attempt.trycloudflare.com/stream/25/video.mp4?vod=/movie/video.mp4
 
