@@ -219,10 +219,9 @@ def importar_pelicula_archive(archive_link: str, titulo_manual: str = "") -> Non
 
     base_dir = os.path.dirname(os.path.abspath(__file__))
     marcador = "# ==========================================\n# PELICULAS (CINE)\n# =========================================="
-    for nombre_m3u in ("peliculas.m3u", "iptv_completo.m3u"):
-        insertar_en_m3u(os.path.join(base_dir, nombre_m3u), marcador, bloque, stream_url)
+    insertar_en_m3u(os.path.join(base_dir, "peliculas.m3u"), marcador, bloque, stream_url)
 
-    print(f"[OK] Película agregada: {etiqueta_visible}")
+    print(f"[OK] Película agregada en peliculas.m3u: {etiqueta_visible}")
     print(f"     Stream: {stream_url}")
 
 
@@ -275,17 +274,13 @@ def importar_serie_archive(nombre_serie: str, archive_link: str, temporada_forza
     bloque_uni = "\n".join(lineas_unificadas)
     primera_url = f"https://archive.org/download/{ident}/"
 
-    for nombre_m3u in ("peliculas.m3u", "iptv_completo.m3u"):
-        insertar_en_m3u(os.path.join(base_dir, nombre_m3u), marcador_series, bloque_uni, primera_url)
-
-    ruta_series = os.path.join(base_dir, "series.m3u")
-    insertar_en_m3u(ruta_series, "#EXTM3U", "\n".join(lineas_solo_series), primera_url)
-    print(f"\n[OK] Serie '{oficial_safe}' importada ({len(caps_detectados)} capítulos ordenados).")
+    insertar_en_m3u(os.path.join(base_dir, "peliculas.m3u"), marcador_series, bloque_uni, primera_url)
+    print(f"\n[OK] Serie '{oficial_safe}' agregada en peliculas.m3u ({len(caps_detectados)} capítulos ordenados).")
 
 
 def hacer_git_push() -> None:
     base_dir = os.path.dirname(os.path.abspath(__file__))
-    subprocess.run(["git", "add", "peliculas.m3u", "series.m3u", "iptv_completo.m3u"], cwd=base_dir, check=False)
+    subprocess.run(["git", "add", "peliculas.m3u"], cwd=base_dir, check=False)
     subprocess.run(["git", "commit", "-m", "Actualizar catalogo IPTV desde Archive.org"], cwd=base_dir, check=False)
     subprocess.run(["git", "push", "origin", "main"], cwd=base_dir, check=True)
     print("[OK] Subido a GitHub (flashanaaya18/iptv-pelis) correctamente.")
