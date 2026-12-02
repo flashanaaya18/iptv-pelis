@@ -64,6 +64,12 @@ https://drive.usercontent.google.com/download?id=1iZQWZPfIh4Q0Tvu9e3BQ-TSjzMDThp
 #EXTINF:-1 tvg-type="movie" tvg-name="M3GAN (2022)" tvg-logo="https://image.tmdb.org/t/p/w500/d9nBoowhjiiYc4FBNtQkPY7c11H.jpg" group-title="Peliculas",M3GAN (2022)
 https://archive.org/download/velox-m3gan-2022-m61-i3gq/video.mp4
 
+#EXTINF:-1 tvg-type="movie" tvg-name="Ira de Titanes (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/5l5S1gS2Z3e4y5T6u7v8w9x0z1A.jpg" group-title="Peliculas",Ira de Titanes (2026)
+https://archive.org/download/ira-de-titanes_202612/Ira%20de%20titanes.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Intercambiados (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/3q4r5s6t7u8v9w0x1y2z3a4b5c6d.jpg" group-title="Peliculas",Intercambiados (2026)
+https://archive.org/download/intercambiados_202612/Intercambiados.mp4
+
 # ==========================================
 # SERIES
 # ==========================================
@@ -105,3 +111,6 @@ https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E03%20-%20
 # --- Halo ---
 #EXTINF:-1 tvg-type="serie" tvg-name="Halo S01E01" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/m8tW2ssuqib10BUlUZfbYlfqEfd.jpg" group-title="Series | Halo",Halo - S01E01 - Contacto
 https://archive.org/download/velox-halo-s01e01-m49-hqrk/video.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="The Falcon and the Winter Soldier S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/6kbAMLteGO8yyewYau6bJ683sw7.jpg" group-title="Series | The Falcon and the Winter Soldier",The Falcon and the Winter Soldier - S01E01 - New World Order
+https://archive.org/download/the-falcon-and-the-winter-soldier-s-01-e-01/The%20Falcon%20and%20the%20Winter%20Soldier%20S01E01.mp4
