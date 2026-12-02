@@ -4,6 +4,9 @@
 # PELICULAS (CINE)
 # ==========================================
 
+#EXTINF:-1 tvg-type="movie" tvg-name="Toy Story 4" tvg-logo="https://image.tmdb.org/t/p/w500/yF1vPDuHVrAUMX5dy1tVMbAjkEL.jpg" group-title="Peliculas | 2019",Toy Story 4 (2019)
+https://archive.org/download/velox-toy-story-4-2019-m22-1ozt/video.mp4?vod=/movie/video.mp4
+
 #EXTINF:-1 tvg-type="movie" tvg-name="La era de hielo 2" tvg-logo="https://image.tmdb.org/t/p/w500/gs84R3mH9dUz56jvE6KcosRSNub.jpg" group-title="Peliculas | 2006",La era de hielo 2 (2006)
 https://archive.org/download/velox-la-era-de-hielo-2-2006-m15-1dx3/video.mp4?vod=/movie/video.mp4
 
