@@ -4,6 +4,9 @@
 # PELICULAS (CINE)
 # ==========================================
 
+#EXTINF:-1 tvg-type="movie" tvg-name="El Club del Pie Izquierdo" tvg-logo="https://image.tmdb.org/t/p/w500/dcUSa8KQJvLjpdncudIIvmy6Sx8.jpg" group-title="Peliculas | 2026",El Club del Pie Izquierdo (2026)
+https://archive.org/download/el.-club.del.-pie.-izquierdo.-2026.720p-lat/El.Club.del.Pie.Izquierdo.2026.720p-Lat.mkv?vod=/movie/video.mp4
+
 #EXTINF:-1 tvg-type="movie" tvg-name="Lara Croft Tomb Raider" tvg-logo="https://image.tmdb.org/t/p/w500/gIv9ur6A76vOcAmC6fZ3MsoLji4.jpg" group-title="Peliculas",Lara Croft Tomb Raider (2001)
 https://archive.org/download/lara.-croft.-tomb.-raider.-2001.720p-dual-lat/Lara.Croft.Tomb.Raider.2001.720p-Dual-Lat.mkv?vod=/movie/video.mp4
 
