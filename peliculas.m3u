@@ -4,8 +4,14 @@
 # PELICULAS (CINE)
 # ==========================================
 
+#EXTINF:-1 tvg-type="movie" tvg-name="Trolls vamos a festejar" tvg-logo="https://image.tmdb.org/t/p/w500/cYBGwGPRzSEKXECbThXdUCry70d.jpg" group-title="Peliculas | 2017",Trolls vamos a festejar (2017)
+https://archive.org/download/velox-trolls-vamos-a-festejar-2017-m47-taru/video.mp4?vod=/movie/video.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Minions & Monstruos" tvg-logo="https://image.tmdb.org/t/p/w500/uNtBRRLNsCiCcqccv3CMWPx5Xz.jpg" group-title="Peliculas | 2026",Minions & Monstruos (2026)
+https://archive.org/download/velox-minions-monstruos-2026-m27-hsi7/video.mp4?vod=/movie/video.mp4
+
 #EXTINF:-1 tvg-type="movie" tvg-name="La Odisea" tvg-logo="https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg" group-title="Peliculas | 2026",La Odisea (2026)
-https://descending-vatican-preparation-attempt.trycloudflare.com/stream/25/video.mp4?vod=/movie/video.mp4
+https://archive.org/download/velox-la-odisea-2026-m25-muq0/video.mp4?vod=/movie/video.mp4
 
 #EXTINF:-1 tvg-type="movie" tvg-name="Toy Story 4" tvg-logo="https://image.tmdb.org/t/p/w500/yF1vPDuHVrAUMX5dy1tVMbAjkEL.jpg" group-title="Peliculas | 2019",Toy Story 4 (2019)
 https://archive.org/download/velox-toy-story-4-2019-m22-1ozt/video.mp4?vod=/movie/video.mp4
@@ -59,6 +65,21 @@ https://archive.org/download/velox-la-ley-de-alicia-s01e01-m17-4k0t/video.mp4?vo
 #EXTINF:-1 tvg-type="serie" tvg-name="La ley de Alicia S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg" group-title="Series | La ley de Alicia",La ley de Alicia - S01E02 - La custodia
 https://archive.org/download/velox-la-ley-de-alicia-s01e02-m18-onqo/video.mp4?vod=/series/video.mp4
 
+#EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E01 - Episodio 1
+https://archive.org/download/velox-las-chicas-del-cable-s01e01-m29-s51t/video.mp4?vod=/series/video.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E01 - Episodio 1
+https://archive.org/download/velox-las-chicas-del-cable-s01e01-m29-h8hd/video.mp4?vod=/series/video.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E02 - Episodio 2
+https://archive.org/download/velox-las-chicas-del-cable-s01e02-m31-hb7i/video.mp4?vod=/series/video.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E02 - Episodio 2
+https://archive.org/download/velox-las-chicas-del-cable-s01e02-m31-8axf/video.mp4?vod=/series/video.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E03" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E03 - Episodio 3
+https://archive.org/download/velox-las-chicas-del-cable-s01e03-m33-sb04/video.mp4?vod=/series/video.mp4
+
 #EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E01 - El Rey de la Colina
 https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E01%20-%20El%20Rey%20de%20la%20Colina.mp4?vod=/series/video.mp4
 
@@ -67,16 +88,6 @@ https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E02%20-%20
 
 #EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E03" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E03 - Distraccion Fatal
 https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E03%20-%20La%20Novia%20de%20Screech.mp4?vod=/series/video.mp4
-
-#EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E01 - Episodio 1
-https://archive.org/download/velox-las-chicas-del-cable-s01e01-m29-h8hd/video.mp4?vod=/series/video.mp4
-
-#EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E02 - Episodio 2
-https://archive.org/download/velox-las-chicas-del-cable-s01e02-m31-8axf/video.mp4?vod=/series/video.mp4
-
-#EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E03" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",Las chicas del cable - S01E03 - Episodio 3
-https://archive.org/download/velox-las-chicas-del-cable-s01e03-m33-sb04/video.mp4?vod=/series/video.mp4
-
 
 # ==========================================
 # GOOGLE DRIVE
