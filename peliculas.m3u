@@ -4,9 +4,6 @@
 # PELICULAS (CINE)
 # ==========================================
 
-#EXTINF:-1 tvg-type="movie" tvg-name="Dragon Ball Super Beerus Temporada 1 Cápitulo 2" tvg-logo="https://i.imgur.com/8QO9y9q.png" group-title="Peliculas",Dragon Ball Super Beerus Temporada 1 Cápitulo 2
-https://archive.org/download/velox-dragon-ball-super-beerus-temporada-1-capit-m9-m2k1/video.mp4?vod=/movie/video.mp4
-
 #EXTINF:-1 tvg-type="movie" tvg-name="El Club del Pie Izquierdo" tvg-logo="https://image.tmdb.org/t/p/w500/dcUSa8KQJvLjpdncudIIvmy6Sx8.jpg" group-title="Peliculas | 2026",El Club del Pie Izquierdo (2026)
 https://archive.org/download/el.-club.del.-pie.-izquierdo.-2026.720p-lat/El.Club.del.Pie.Izquierdo.2026.720p-Lat.mkv?vod=/movie/video.mp4
 
@@ -40,6 +37,9 @@ https://archive.org/download/super-mario-bros-la-pelicula-2023-online-latino-hd-
 
 #EXTINF:-1 tvg-type="serie" tvg-name="Dragon Ball Super: Beerus S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg" group-title="Series | Dragon Ball Super: Beerus",Dragon Ball Super: Beerus - S01E01 - El Dios que destruye
 https://archive.org/download/velox-dragon-ball-super-beerus-s01e01-m7-hc44/video.mp4?vod=/series/video.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Dragon Ball Super: Beerus S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg" group-title="Series | Dragon Ball Super: Beerus",Dragon Ball Super: Beerus - S01E02 - El Dios de la Destrucción se dirige al planeta de los Kaio
+https://archive.org/download/velox-dragon-ball-super-beerus-temporada-1-capit-m9-m2k1/video.mp4?vod=/series/video.mp4
 
 #EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",Salvado por la Campana - S01E01 - El Rey de la Colina
 https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E01%20-%20El%20Rey%20de%20la%20Colina.mp4?vod=/series/video.mp4

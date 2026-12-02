@@ -36,6 +36,7 @@ jobs:
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
           BOT_TOKEN_1: ${{ secrets.BOT_TOKEN_1 }}
           BOT_TOKEN_2: ${{ secrets.BOT_TOKEN_2 }}
+          BOT_TOKEN_3: ${{ secrets.BOT_TOKEN_3 }}
           TARGET_CHAT_ID: ${{ secrets.TARGET_CHAT_ID }}
           IAS3_ACCESS_KEY: ${{ secrets.IAS3_ACCESS_KEY }}
           IAS3_SECRET_KEY: ${{ secrets.IAS3_SECRET_KEY }}

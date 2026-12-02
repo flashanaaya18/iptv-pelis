@@ -38,6 +38,8 @@ TG_API_ID = int(os.environ["TG_API_ID"])
 TG_API_HASH = os.environ["TG_API_HASH"].strip()
 BOT_TOKEN_1 = os.environ["BOT_TOKEN_1"].strip()
 BOT_TOKEN_2 = os.environ["BOT_TOKEN_2"].strip()
+BOT_TOKEN_3 = os.getenv("BOT_TOKEN_3", "").strip()
+MTPROTO_TOKENS = [t for t in (BOT_TOKEN_1, BOT_TOKEN_3) if t]
 TARGET_CHAT_ID = int(os.environ["TARGET_CHAT_ID"])
 IAS3_ACCESS_KEY = os.environ["IAS3_ACCESS_KEY"].strip()
 IAS3_SECRET_KEY = os.environ["IAS3_SECRET_KEY"].strip()
@@ -141,14 +143,17 @@ def analizar_texto_media(raw_text: str) -> dict:
     sin_ext = re.sub(r"\.(mkv|mp4|avi|mov|ts|webm|m4v)$", "", raw_text.strip(), flags=re.IGNORECASE)
     limpio = re.sub(r"[._]+", " ", sin_ext)
     limpio = re.sub(r"\s+", " ", limpio).strip()
+    sin_tildes = "".join(
+        c for c in unicodedata.normalize("NFD", limpio) if unicodedata.category(c) != "Mn"
+    )
 
     patrones_se = [
         r"^(.*?)\b[Ss](\d{1,2})[\s._-]*[Ee](\d{1,3})\b",
-        r"^(.*?)\b[Tt](?:emp(?:orada)?)?[\s._-]*(\d{1,2})[\s._-]*(?:[Ee]p?|[Cc]ap(?:itulo)?)[\s._-]*(\d{1,3})\b",
+        r"^(.*?)\b[Tt](?:emp(?:orada)?)?[\s._-]*(\d{1,2})[\s._:-]*(?:[Ee]p?(?:isodio)?|[Cc](?:ap(?:itulo)?)?)[\s._#-]*(\d{1,3})\b",
         r"^(.*?)\b(\d{1,2})[xX](\d{1,3})\b",
     ]
     for pat in patrones_se:
-        m = re.search(pat, limpio, flags=re.IGNORECASE)
+        m = re.search(pat, sin_tildes, flags=re.IGNORECASE)
         if m:
             serie_raw = m.group(1).strip(" -:|")
             serie_raw = re.sub(r"\b(720p|1080p|latino|dual|lat|hd)\b.*", "", serie_raw, flags=re.IGNORECASE).strip(" -:|")
@@ -159,8 +164,8 @@ def analizar_texto_media(raw_text: str) -> dict:
                 "capitulo": int(m.group(3)),
             }
 
-    pat_solo_cap = r"^(.*?)\b(?:[Cc]ap(?:itulo)?|[Ee]pisodio|[Ee]p)\s*(\d{1,3})\b"
-    m_cap = re.search(pat_solo_cap, limpio, flags=re.IGNORECASE)
+    pat_solo_cap = r"^(.*?)\b(?:[Cc]ap(?:itulo)?|[Ee]pisodio|[Ee]p)[\s._#-]*(\d{1,3})\b"
+    m_cap = re.search(pat_solo_cap, sin_tildes, flags=re.IGNORECASE)
     if m_cap and m_cap.group(1).strip(" -:|"):
         return {
             "tipo": "serie",
@@ -444,9 +449,21 @@ async def ejecutar_robot() -> None:
     ids_a_consultar = sorted(set(range(last_id + 1, scan_end + 1)) | set(re_subir.keys()))
 
     os.makedirs(TMP_DIR, exist_ok=True)
-    session_path = os.path.join(TMP_DIR, "cloud_mtproto_bot")
-    client = TelegramClient(session_path, TG_API_ID, TG_API_HASH, request_retries=5, connection_retries=5)
-    await client.start(bot_token=BOT_TOKEN_1)
+    clients: list[TelegramClient] = []
+    for idx, tok in enumerate(MTPROTO_TOKENS, 1):
+        sp = os.path.join(TMP_DIR, f"cloud_mtproto_bot_{idx}")
+        c = TelegramClient(sp, TG_API_ID, TG_API_HASH, request_retries=5, connection_retries=5)
+        try:
+            await c.start(bot_token=tok)
+            clients.append(c)
+        except Exception as exc:
+            print(f"[WARN] No pudo conectar worker bot #{idx}: {exc}")
+
+    if not clients:
+        raise RuntimeError("Ningun bot MTProto disponible")
+
+    client = clients[0]
+    dl_turn = 0
 
     try:
         mensajes = await client.get_messages(TARGET_CHAT_ID, ids=ids_a_consultar)
@@ -481,7 +498,13 @@ async def ejecutar_robot() -> None:
 
             local_video = os.path.join(TMP_DIR, f"tg_{msg.id}{ext}")
             try:
-                await client.download_media(msg, file=local_video)
+                worker = clients[dl_turn % len(clients)]
+                dl_turn += 1
+                msg_worker = msg if worker is client else await worker.get_messages(TARGET_CHAT_ID, ids=msg.id)
+                if not msg_worker:
+                    msg_worker = msg
+                    worker = client
+                await worker.download_media(msg_worker, file=local_video)
                 info = analizar_texto_media(texto_base)
 
                 if info["tipo"] == "serie":
@@ -545,7 +568,8 @@ async def ejecutar_robot() -> None:
             estado["last_scanned_msg_id"] = max_real_id
             hubo_cambios = True
     finally:
-        await client.disconnect()
+        for c in clients:
+            await c.disconnect()
 
     if hubo_cambios or int(estado.get("last_update_id", 0)) > 0:
         guardar_estado(estado)
