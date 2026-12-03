@@ -76,6 +76,13 @@ https://archive.org/download/countdown_202612/Countdown.mp4
 #EXTINF:-1 tvg-type="movie" tvg-name="Thor (2011)" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/qFAVW4XJaxhj7PcpiUI5hhO9bOX.jpg" group-title="Peliculas",Thor (2011)
 https://archive.org/download/thor_20261202/Thor.mp4
 
+#EXTINF:-1 tvg-type="movie" tvg-name="Una historia de Derry" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/5P2wp3vAGnHQvzUiJQDKxhQ3jZm.jpg" group-title="Peliculas",Una historia de Derry
+https://archive.org/download/una-historia-de-derry/Una%20historia%20de%20Derry.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Finch (2021)" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/eEJtzD1F05xDipFEDY98CTH5yZn.jpg" group-title="Peliculas",Finch (2021)
+https://archive.org/download/finch_202612/Finch.mp4
+
+
 # ==========================================
 # SERIES
 # ==========================================
