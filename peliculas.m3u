@@ -82,6 +82,12 @@ https://archive.org/download/una-historia-de-derry/Una%20historia%20de%20Derry.m
 #EXTINF:-1 tvg-type="movie" tvg-name="Finch (2021)" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/eEJtzD1F05xDipFEDY98CTH5yZn.jpg" group-title="Peliculas",Finch (2021)
 https://archive.org/download/finch_202612/Finch.mp4
 
+#EXTINF:-1 tvg-type="movie" tvg-name="La Lego Ninjago Película (2017)" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/k3KdTPZcZ2ZcnLEXyc651Tgyz3M.jpg" group-title="Peliculas",La Lego Ninjago Película (2017)
+https://archive.org/download/la-lego-ninjago-pelicula/La%20Lego%20Ninjago%20pel%C3%ADcula.mp4
+
+#EXTINF:-1 tvg-type="movie" tvg-name="Gringo: Se busca vivo o muerto (2018)" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/492tyQrvVPPbwuFJu1cr54N3tlq.jpg" group-title="Peliculas",Gringo: Se busca vivo o muerto (2018)
+https://archive.org/download/gringo-se-busca-vivo-o-muerto/Gringo%20se%20busca%20vivo%20o%20muerto.mp4
+
 
 # ==========================================
 # SERIES
@@ -131,4 +137,10 @@ https://archive.org/download/the-falcon-and-the-winter-soldier-s-01-e-01/The%20F
 
 #EXTINF:-1 tvg-type="serie" tvg-name="Linternas S01E01" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/20ZcwtRQ4zMczKg3eBcIpC3FAuW.jpg" group-title="Series | Linternas",S01E01 - Episodio 1
 https://archive.org/download/linternas-s-01-e-01/Linternas%20S01E01.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Linternas S01E02" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/20ZcwtRQ4zMczKg3eBcIpC3FAuW.jpg" group-title="Series | Linternas",S01E02 - Salto de Fe
+https://archive.org/download/linternas-s-01-e-02/Linternas%20S01E02.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Linternas S01E03" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/20ZcwtRQ4zMczKg3eBcIpC3FAuW.jpg" group-title="Series | Linternas",S01E03 - Marginado
+https://archive.org/download/linternas-s-01-e-03/Linternas%20S01E03.mp4
 
