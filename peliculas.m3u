@@ -88,26 +88,28 @@ https://archive.org/download/la-lego-ninjago-pelicula/La%20Lego%20Ninjago%20pel%
 #EXTINF:-1 tvg-type="movie" tvg-name="Gringo: Se busca vivo o muerto (2018)" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/492tyQrvVPPbwuFJu1cr54N3tlq.jpg" group-title="Peliculas",Gringo: Se busca vivo o muerto (2018)
 https://archive.org/download/gringo-se-busca-vivo-o-muerto/Gringo%20se%20busca%20vivo%20o%20muerto.mp4
 
-
 # ==========================================
 # SERIES
 # ==========================================
 
-# --- Dragon Ball Super: Beerus ---
 #EXTINF:-1 tvg-type="serie" tvg-name="Dragon Ball Super: Beerus S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg" group-title="Series | Dragon Ball Super: Beerus",S01E01 - El Dios que destruye
 https://archive.org/download/velox-dragon-ball-super-beerus-s01e01-m7-hc44/video.mp4
 
 #EXTINF:-1 tvg-type="serie" tvg-name="Dragon Ball Super: Beerus S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg" group-title="Series | Dragon Ball Super: Beerus",S01E02 - El Dios de la Destrucción
 https://archive.org/download/velox-dragon-ball-super-beerus-temporada-1-capit-m9-m2k1/video.mp4
 
-# --- La ley de Alicia ---
+#EXTINF:-1 tvg-type="serie" tvg-name="Halo S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/m8tW2ssuqib10BUlUZfbYlfqEfd.jpg" group-title="Series | Halo",Halo - S01E01 - Contacto
+https://archive.org/download/velox-halo-s01e01-m49-t65f/video.mp4?vod=/series/video.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Halo S01E01" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/m8tW2ssuqib10BUlUZfbYlfqEfd.jpg" group-title="Series | Halo",S01E01 - Contacto
+https://archive.org/download/velox-halo-s01e01-m49-hqrk/video.mp4
+
 #EXTINF:-1 tvg-type="serie" tvg-name="La ley de Alicia S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg" group-title="Series | La ley de Alicia",S01E01 - La caída
 https://archive.org/download/velox-la-ley-de-alicia-s01e01-m17-4k0t/video.mp4
 
 #EXTINF:-1 tvg-type="serie" tvg-name="La ley de Alicia S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg" group-title="Series | La ley de Alicia",S01E02 - La custodia
 https://archive.org/download/velox-la-ley-de-alicia-s01e02-m18-onqo/video.mp4
 
-# --- Las chicas del cable ---
 #EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",S01E01 - Episodio 1
 https://archive.org/download/velox-las-chicas-del-cable-s01e01-m29-s51t/video.mp4
 
@@ -116,24 +118,6 @@ https://archive.org/download/velox-las-chicas-del-cable-s01e02-m31-hb7i/video.mp
 
 #EXTINF:-1 tvg-type="serie" tvg-name="Las chicas del cable S01E03" tvg-logo="https://image.tmdb.org/t/p/w500/vOaiWhBzT6PPC9AXhBq8VOOzOF1.jpg" group-title="Series | Las chicas del cable",S01E03 - Episodio 3
 https://archive.org/download/velox-las-chicas-del-cable-s01e03-m33-sb04/video.mp4
-
-# --- Salvado por la Campana ---
-#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",S01E01 - El Rey de la Colina
-https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E01%20-%20El%20Rey%20de%20la%20Colina.mp4
-
-#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",S01E02 - Distracción Fatal
-https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E02%20-%20Distracci%C3%B3n%20Fatal.mp4
-
-#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E03" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",S01E03 - La Novia de Screech
-https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E03%20-%20La%20Novia%20de%20Screech.mp4
-
-# --- Halo ---
-#EXTINF:-1 tvg-type="serie" tvg-name="Halo S01E01" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/m8tW2ssuqib10BUlUZfbYlfqEfd.jpg" group-title="Series | Halo",S01E01 - Contacto
-https://archive.org/download/velox-halo-s01e01-m49-hqrk/video.mp4
-
-# --- The Falcon and the Winter Soldier ---
-#EXTINF:-1 tvg-type="serie" tvg-name="The Falcon and the Winter Soldier S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/6kbAMLteGO8yyewYau6bJ683sw7.jpg" group-title="Series | The Falcon and the Winter Soldier",S01E01 - New World Order
-https://archive.org/download/the-falcon-and-the-winter-soldier-s-01-e-01/The%20Falcon%20and%20the%20Winter%20Soldier%20S01E01.mp4
 
 #EXTINF:-1 tvg-type="serie" tvg-name="Linternas S01E01" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/20ZcwtRQ4zMczKg3eBcIpC3FAuW.jpg" group-title="Series | Linternas",S01E01 - Episodio 1
 https://archive.org/download/linternas-s-01-e-01/Linternas%20S01E01.mp4
@@ -144,3 +128,21 @@ https://archive.org/download/linternas-s-01-e-02/Linternas%20S01E02.mp4
 #EXTINF:-1 tvg-type="serie" tvg-name="Linternas S01E03" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/20ZcwtRQ4zMczKg3eBcIpC3FAuW.jpg" group-title="Series | Linternas",S01E03 - Marginado
 https://archive.org/download/linternas-s-01-e-03/Linternas%20S01E03.mp4
 
+#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",S01E01 - El Rey de la Colina
+https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E01%20-%20El%20Rey%20de%20la%20Colina.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E02" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",S01E02 - Distracción Fatal
+https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E02%20-%20Distracci%C3%B3n%20Fatal.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="Salvado por la Campana S01E03" tvg-logo="https://image.tmdb.org/t/p/w500/lG8owi6s5Cy6rYMLuUGjyyxWPrL.jpg" group-title="Series | Salvado por la Campana",S01E03 - La Novia de Screech
+https://archive.org/download/salvado-por-la-campana-espanol-latino/S01E03%20-%20La%20Novia%20de%20Screech.mp4
+
+#EXTINF:-1 tvg-type="serie" tvg-name="The Falcon and the Winter Soldier S01E01" tvg-logo="https://image.tmdb.org/t/p/w500/6kbAMLteGO8yyewYau6bJ683sw7.jpg" group-title="Series | The Falcon and the Winter Soldier",S01E01 - New World Order
+https://archive.org/download/the-falcon-and-the-winter-soldier-s-01-e-01/The%20Falcon%20and%20the%20Winter%20Soldier%20S01E01.mp4
+
+# ==========================================
+# PELICULAS (CINE)
+# ==========================================
+
+#EXTINF:-1 tvg-type="movie" tvg-name="M3GAN" tvg-logo="https://image.tmdb.org/t/p/w500/tv3Yjn78U8hFGFrkSypiIhHNUh3.jpg" group-title="Peliculas | 2022",M3GAN (2022)
+https://archive.org/download/velox-m3gan-2022-m61-zo41/video.mp4?vod=/movie/video.mp4

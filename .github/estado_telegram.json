@@ -1,6 +1,6 @@
 {
-  "last_scanned_msg_id": 47,
-  "last_update_id": 618918378,
+  "last_scanned_msg_id": 66,
+  "last_update_id": 618918383,
   "items": {
     "7": {
       "etiqueta": "Dragon Ball Super: Beerus - S01E01 - El Dios que destruye",
@@ -61,6 +61,16 @@
       "etiqueta": "Trolls vamos a festejar (2017)",
       "stream_url": "https://archive.org/download/velox-trolls-vamos-a-festejar-2017-m47-taru/video.mp4?vod=/movie/video.mp4",
       "fecha": 1796238409
+    },
+    "49": {
+      "etiqueta": "Halo - S01E01 - Contacto",
+      "stream_url": "https://archive.org/download/velox-halo-s01e01-m49-t65f/video.mp4?vod=/series/video.mp4",
+      "fecha": 1796324630
+    },
+    "61": {
+      "etiqueta": "M3GAN (2022)",
+      "stream_url": "https://archive.org/download/velox-m3gan-2022-m61-zo41/video.mp4?vod=/movie/video.mp4",
+      "fecha": 1796325286
     }
   }
 }
